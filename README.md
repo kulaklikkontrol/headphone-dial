@@ -50,6 +50,8 @@ There is also a battery history, low battery alerts, light and dark appearance, 
 
 Only one model has been tested on real hardware by this project: the **Sony WH-1000XM5**. Everything else is experimental, and reports are very welcome.
 
+The last build we tried on it is 1.8 (44). The code here is 1.8 (45), which changes what "Connect" does when macOS refuses the control channel. So far only the automated tests have checked that change.
+
 | Headphones | Status | From your Mac |
 |---|---|---|
 | Sony WH-1000XM5 | ✅ Tested | Noise mode, EQ, Speak-to-Chat, devices, buttons, battery |

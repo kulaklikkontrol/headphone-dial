@@ -50,6 +50,8 @@ Ayrıca pil geçmişi, düşük pil uyarısı, açık ve koyu görünüm ve seki
 
 Bu projede gerçek cihazda test edilen tek model **Sony WH-1000XM5**. Diğer her şey deneysel; geri bildiriminiz çok işe yarar.
 
+Bu kulaklıkta en son 1.8 (44) denendi. Buradaki kod 1.8 (45): macOS kontrol kanalını reddettiğinde "Bağlan" düğmesinin yaptığı değişti. Bu değişikliği şimdilik yalnız otomatik testler sınadı.
+
 | Kulaklık | Durum | Mac'ten |
 |---|---|---|
 | Sony WH-1000XM5 | ✅ Test edildi | Gürültü modu, EQ, Konuşarak Sohbet, cihazlar, tuşlar, pil |
