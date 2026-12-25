@@ -1,0 +1,386 @@
+{
+  "id": "beyerdynamic",
+  "displayName": "beyerdynamic",
+  "accentHex": "#FF5900",
+  "bluetoothCompanyIDs": [
+    "0x0D81"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "beyerdynamic",
+    "aventho",
+    "amiron",
+    "free byrd"
+  ],
+  "companionApp": {
+    "name": "beyerdynamic app",
+    "ios": "https://apps.apple.com/us/app/beyerdynamic/id6477286323",
+    "android": "https://play.google.com/store/apps/details?id=com.beyerdynamic.app",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise cancellation (ANC)",
+      "tr": "Gürültü engelleme (ANC)",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency mode",
+      "tr": "Şeffaflık modu",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Adaptive ANC",
+        "tr": "Uyarlanabilir ANC",
+        "note": "AVENTHO 300: beyerdynamic describes its ANC as adaptive (separate left/right processing that adjusts automatically); it is how the ANC mode works, not a separate selectable mode."
+      },
+      {
+        "en": "Passive mode",
+        "tr": "Pasif mod",
+        "note": "Free BYRD: MIY app lets you switch between ANC / Transparency Mode / passive mode (both off); German support article wording 'passivem Modus'."
+      }
+    ],
+    "off": {
+      "en": "OFF mode",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official, public, freely licensed headphone control protocol specification found on beyerdynamic.com; control is via the proprietary beyerdynamic app (current models) or MIY app (older models)."
+  },
+  "pairingMode": {
+    "en": "Put the headphones into pairing mode (see model steps) and select \"beyerdynamic <model>\" in the playback device's Bluetooth list.",
+    "tr": "Kulaklığı eşleştirme moduna alın (modele özel adımlara bakın) ve oynatma cihazının Bluetooth listesinden \"beyerdynamic <model>\" öğesini seçin.",
+    "source": "https://api.beyerdynamic.de/amfile/file/download/file/1780/"
+  },
+  "multipointHowTo": {
+    "en": "Multipoint needs no switch: pair the second device by putting the headphones back into pairing mode; afterwards they connect to both devices (max. two active at a time).",
+    "tr": "Multipoint için ayrı bir ayar gerekmez: kulaklığı yeniden eşleştirme moduna alıp ikinci cihazı eşleştirin; ardından kulaklık iki cihaza birden bağlanır (aynı anda en fazla iki etkin).",
+    "source": "https://api.beyerdynamic.de/amfile/file/download/file/1780/"
+  },
+  "models": [
+    {
+      "id": "beyerdynamic-aventho-300",
+      "name": "AVENTHO 300",
+      "btNamePatterns": [
+        "beyerdynamic aventho 300",
+        "aventho 300"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive",
+        "aptX Lossless",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ANC button once to cycle Transparency mode, ANC and OFF (press it twice to cycle ANC, Transparency mode and OFF).",
+          "tr": "Şeffaflık modu, ANC ve KAPALI arasında geçiş için ANC düğmesine bir kez basın (iki kez basarsanız sıra ANC, Şeffaflık modu, KAPALI olur)."
+        },
+        "pairing": {
+          "en": "With the headphones switched off, press and hold the on/off button for 6 seconds until the status LED flashes blue and red alternately.",
+          "tr": "Kulaklık kapalıyken açma/kapama düğmesini durum LED'i sırayla mavi ve kırmızı yanıp sönene kadar 6 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair the first device, turn its Bluetooth off, switch the headphones off and hold the on/off button for 6 seconds to pair the second device, then turn Bluetooth on again on the first device.",
+          "tr": "İlk cihazı eşleştirin, Bluetooth'unu kapatın, kulaklığı kapatıp açma/kapama düğmesini 6 saniye basılı tutarak ikinci cihazı eşleştirin, sonra ilk cihazın Bluetooth'unu yeniden açın."
+        }
+      },
+      "sources": [
+        "https://north-america.beyerdynamic.com/p/aventho-300",
+        "https://europe.beyerdynamic.com/p/aventho-300",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1780/",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1791/",
+        "https://support.beyerdynamic.com/hc/en-us/articles/16457380739356-How-does-the-Transparency-mode-and-ANC-mode-work-on-the-AVENTHO-300",
+        "https://support.beyerdynamic.com/hc/en-us/articles/16458264314780-What-is-special-about-the-adaptive-ANC-of-the-AVENTHO-300"
+      ]
+    },
+    {
+      "id": "beyerdynamic-amiron-300",
+      "name": "AMIRON 300",
+      "btNamePatterns": [
+        "beyerdynamic amiron 300",
+        "amiron 300"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 38,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Double-tap the touch pad to switch between ANC on, Transparency on and ANC off.",
+          "tr": "ANC açık, Şeffaflık açık ve ANC kapalı arasında geçiş için dokunmatik yüzeye iki kez dokunun."
+        },
+        "pairing": {
+          "en": "Put both earphones in the open charging case and press and hold the case button next to the USB port for 5 seconds until the earphone LEDs flash red and white alternately.",
+          "tr": "İki kulaklığı da açık şarj kutusuna koyun ve kulaklık LED'leri sırayla kırmızı ve beyaz yanıp sönene kadar USB girişinin yanındaki kutu düğmesini 5 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "To add a second device, place the earphones in the case with the lid open, hold the case button for 5 seconds and select \"beyerdynamic AMIRON 300\" on the new device; two devices can be connected at the same time.",
+          "tr": "İkinci cihaz eklemek için kulaklıkları kapağı açık kutuya koyun, kutu düğmesini 5 saniye basılı tutun ve yeni cihazda \"beyerdynamic AMIRON 300\" öğesini seçin; aynı anda iki cihaz bağlanabilir."
+        }
+      },
+      "sources": [
+        "https://europe.beyerdynamic.com/p/amiron-300",
+        "https://north-america.beyerdynamic.com/p/amiron-300",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1774/",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1794/",
+        "https://support.beyerdynamic.com/hc/en-us/articles/16320029008668-How-does-the-transparency-mode-and-ANC-mode-work-on-the-AMIRON-300"
+      ]
+    },
+    {
+      "id": "beyerdynamic-free-byrd",
+      "name": "Free BYRD",
+      "btNamePatterns": [
+        "free byrd"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap twice to switch between ANC and Transparency mode; turning both off is done in the MIY app.",
+          "tr": "ANC ile Şeffaflık modu arasında geçiş için iki kez dokunun; ikisini birden kapatmak MIY uygulamasından yapılır."
+        },
+        "pairing": {
+          "en": "With the earphones in the charging case, tap the left or right touch surface twice and hold on the second tap until the LEDs flash orange and blue alternately.",
+          "tr": "Kulaklıklar şarj kutusundayken sol veya sağ dokunmatik yüzeye iki kez dokunun ve ikincide LED'ler sırayla turuncu ve mavi yanıp sönene kadar basılı tutun."
+        }
+      },
+      "sources": [
+        "https://north-america.beyerdynamic.com/p/free-byrd-black",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1599/",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1602/",
+        "https://support.beyerdynamic.com/hc/de/articles/8145524006556-Welche-MIY-Features-sind-f%C3%BCr-Free-BYRD-verf%C3%BCgbar",
+        "https://apps.apple.com/us/app/miy/id1288555674",
+        "https://play.google.com/store/apps/details?id=com.beyerdynamic.android"
+      ]
+    },
+    {
+      "id": "beyerdynamic-amiron-100",
+      "name": "AMIRON 100",
+      "btNamePatterns": [
+        "amiron 100",
+        "beyerdynamic amiron 100"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/amiron-100"
+      ]
+    },
+    {
+      "id": "beyerdynamic-amiron-200",
+      "name": "AMIRON 200",
+      "btNamePatterns": [
+        "amiron 200",
+        "beyerdynamic amiron 200"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 11,
+      "caseHours": 36,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/amiron-200"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "beyerdynamic-aventho-100",
+      "name": "AVENTHO 100",
+      "btNamePatterns": [
+        "aventho 100",
+        "beyerdynamic aventho 100"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/aventho-100"
+      ]
+    },
+    {
+      "id": "beyerdynamic-aventho-200",
+      "name": "AVENTHO 200",
+      "btNamePatterns": [
+        "aventho 200",
+        "beyerdynamic aventho 200"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/aventho-200"
+      ]
+    },
+    {
+      "id": "beyerdynamic-mmx-150-wireless",
+      "name": "MMX 150 wireless",
+      "btNamePatterns": [
+        "mmx 150 wireless",
+        "beyerdynamic mmx 150"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/mmx-150-wireless"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "beyerdynamic-mmx-230-wireless",
+      "name": "MMX 230 wireless",
+      "btNamePatterns": [
+        "mmx 230 wireless",
+        "beyerdynamic mmx 230"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/mmx-230-wireless"
+      ]
+    },
+    {
+      "id": "beyerdynamic-amiron-wireless-copper",
+      "name": "Amiron wireless copper",
+      "btNamePatterns": [
+        "amiron wireless copper",
+        "amiron wireless"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD",
+        "aptX LL"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://global.beyerdynamic.com/p/amiron-wireless-copper"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://europe.beyerdynamic.com/",
+    "https://apps.apple.com/us/app/beyerdynamic/id6477286323",
+    "https://play.google.com/store/apps/details?id=com.beyerdynamic.app",
+    "https://apps.apple.com/us/app/miy/id1288555674",
+    "https://play.google.com/store/apps/details?id=com.beyerdynamic.android",
+    "https://api.beyerdynamic.de/amfile/file/download/file/1780/",
+    "https://support.beyerdynamic.com/hc/en-us/articles/360023724993-How-can-I-update-the-software-of-my-product-with-the-update-hub"
+  ],
+  "notes": "Companion app: current models (AVENTHO 300, AMIRON 300) use the 'beyerdynamic app'; older models (Free BYRD, Blue BYRD 2nd gen, LAGOON ANC, Aventho/Amiron wireless) use the 'MIY' app (iOS id1288555674, Android com.beyerdynamic.android). No Turkish manuals exist (manuals cover EN/DE/FR/ES/IT/PT/NL/Nordic/etc. but not TR), so all TR strings are translations. 'Free BYRD 2nd gen' does not exist per official site: '2nd generation' applies only to Blue BYRD / Blue BYRD ANC; the original Free BYRD is included instead. LAGOON ANC skipped: its official product pages now redirect to a category listing and its support/manual pages are no longer reachable on beyerdynamic.com, so specs could not be confirmed from a live official source (it is still listed as MIY-app / Update Hub compatible). Years left null: official pages give no launch year (AVENTHO 300/AMIRON 300 official pages show reviews dated from late 2024 and a Red Dot 2025 award). AVENTHO 300: battery up to 50 h with ANC (support article: 50 h at 80 dB, up to 60 h without ANC); default BT name per manual 'beyerdynamic AVENTHO 300'; temporary transparency by placing a palm on the right touch pad; pairs up to 8 devices, 2 active; Google Fast Pair not mentioned. AMIRON 300: 7 h with ANC per EU product page; caseHours 38 is the official total (10 h + 28 h from case) without ANC; Google Fast Pair not mentioned. Free BYRD: typ. 11 h per charge (ANC state not specified, so batteryHours null), case total not stated; in-ear detection added via firmware 1.2.0 (MIY feature list); multipoint not stated (pairing list max. 6). USB vendor ID not published on official pages."
+}

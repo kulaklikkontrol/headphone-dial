@@ -1,0 +1,120 @@
+{
+  "id": "microsoft",
+  "displayName": "Microsoft Surface",
+  "accentHex": "#0078D4",
+  "bluetoothCompanyIDs": [
+    "0x0006"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "surface headphones",
+    "surface earbuds"
+  ],
+  "companionApp": {
+    "name": "Surface Audio",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "microsoft-surface-headphones-2",
+      "name": "Surface Headphones 2",
+      "btNamePatterns": [
+        "surface headphones 2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.microsoft.com/en-us/p/surface-headphones-2/8wq0bsx7g523"
+      ]
+    },
+    {
+      "id": "microsoft-surface-headphones-2-plus",
+      "name": "Surface Headphones 2+",
+      "btNamePatterns": [
+        "surface headphones 2+"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "aptX"
+      ],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://learn.microsoft.com/en-us/surface/surface-headphones"
+      ]
+    },
+    {
+      "id": "microsoft-surface-earbuds",
+      "name": "Surface Earbuds",
+      "btNamePatterns": [
+        "surface earbuds"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.microsoft.com/en-us/d/product/8sv14cf5hpmj"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://learn.microsoft.com/en-us/surface/surface-headphones",
+    "https://www.microsoft.com/en-us/d/product/8sv14cf5hpmj",
+    "https://www.microsoft.com/en-us/p/surface-headphones-2/8wq0bsx7g523"
+  ],
+  "notes": ""
+}

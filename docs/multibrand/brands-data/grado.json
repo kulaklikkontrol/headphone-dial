@@ -1,0 +1,60 @@
+{
+  "id": "grado",
+  "displayName": "Grado",
+  "accentHex": "#8B5A2B",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "grado"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "grado-gw200",
+      "name": "Grado GW200",
+      "btNamePatterns": [
+        "grado gw200",
+        "gw200"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD",
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://gradolabs.com/products/gw200"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://gradolabs.com/products/gw200"
+  ],
+  "notes": "Only one wireless model found on the official store."
+}

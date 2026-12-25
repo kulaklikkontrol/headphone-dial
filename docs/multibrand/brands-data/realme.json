@@ -1,0 +1,201 @@
+{
+  "id": "realme",
+  "displayName": "realme",
+  "accentHex": "#FFC915",
+  "bluetoothCompanyIDs": [
+    "0x08A4"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "realme"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "realme-buds-air7-pro",
+      "name": "realme Buds Air7 Pro",
+      "btNamePatterns": [
+        "realme buds air7 pro",
+        "realme buds air 7 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.realme.com/global/more-products/realme-buds-air-7-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "realme-buds-air-6-pro",
+      "name": "realme Buds Air 6 Pro",
+      "btNamePatterns": [
+        "realme buds air 6 pro",
+        "realme buds air6 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.realme.com/global/more-products/realme-buds-air-6-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "realme-buds-air-6",
+      "name": "realme Buds Air 6",
+      "btNamePatterns": [
+        "realme buds air 6",
+        "realme buds air6"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.realme.com/in/realme-buds-air-6"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "realme-buds-air-5-pro",
+      "name": "realme Buds Air 5 Pro",
+      "btNamePatterns": [
+        "realme buds air 5 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.realme.com/in/realme-buds-air-5-pro"
+      ]
+    },
+    {
+      "id": "realme-buds-air-5",
+      "name": "realme Buds Air 5",
+      "btNamePatterns": [
+        "realme buds air 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.realme.com/in/realme-buds-air-5"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "realme-buds-t300",
+      "name": "realme Buds T300",
+      "btNamePatterns": [
+        "realme buds t300"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.realme.com/in/realme-buds-t300"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "realme-buds-air-pro",
+      "name": "realme Buds Air Pro",
+      "btNamePatterns": [
+        "realme buds air pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.realme.com/global/realme-buds-air-pro"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.realme.com/global/more-products/realme-buds-air-6-pro",
+    "https://www.realme.com/global/realme-buds-air-pro",
+    "https://www.realme.com/in/realme-buds-air-5",
+    "https://www.realme.com/in/realme-buds-air-5-pro",
+    "https://www.realme.com/in/realme-buds-air-6",
+    "https://www.realme.com/in/realme-buds-t300"
+  ],
+  "notes": ""
+}

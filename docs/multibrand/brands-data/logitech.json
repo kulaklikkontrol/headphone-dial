@@ -1,0 +1,129 @@
+{
+  "id": "logitech",
+  "displayName": "Logitech",
+  "accentHex": "#00B8FC",
+  "bluetoothCompanyIDs": [
+    "0x01DA"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "logitech",
+    "logi zone",
+    "zone vibe"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "logitech-zone-vibe-wireless",
+      "name": "Logitech Zone Vibe Wireless",
+      "btNamePatterns": [
+        "logitech zone vibe wireless",
+        "zone vibe wireless"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.logitech.com/en-us/business/shop/p/zone-vibe-wireless"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "logitech-zone-vibe-100",
+      "name": "Logitech Zone Vibe 100",
+      "btNamePatterns": [
+        "logitech zone vibe 100",
+        "zone vibe 100"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 20,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.logitech.com/en-us/shop/p/zone-vibe-100-refurbished",
+        "https://www.logitech.com/assets/66237/logitech-zone-vibe-100-setup-guide.pdf"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "logitech-zone-300",
+      "name": "Logitech Zone 300",
+      "btNamePatterns": [
+        "logitech zone 300",
+        "zone 300"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 20,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.logitech.com/en-us/shop/p/zone-300-wireless-headset"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "logitech-g735",
+      "name": "Logitech G735",
+      "btNamePatterns": [
+        "logitech g735",
+        "g735"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.logitechg.com/en-us/shop/p/g735-wireless-bluetooth-headset"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.logitech.com/assets/66237/logitech-zone-vibe-100-setup-guide.pdf",
+    "https://www.logitech.com/en-us/business/shop/p/zone-vibe-wireless",
+    "https://www.logitech.com/en-us/shop/p/zone-300-wireless-headset",
+    "https://www.logitech.com/en-us/shop/p/zone-vibe-100-refurbished",
+    "https://www.logitechg.com/en-us/shop/p/g735-wireless-bluetooth-headset"
+  ],
+  "notes": ""
+}

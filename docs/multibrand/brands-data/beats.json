@@ -1,0 +1,485 @@
+{
+  "id": "beats",
+  "displayName": "Beats",
+  "accentHex": "#E01E37",
+  "bluetoothCompanyIDs": [
+    "0x00CC",
+    "0x004C"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "beats",
+    "powerbeats"
+  ],
+  "companionApp": {
+    "name": "Beats (Android)",
+    "ios": null,
+    "android": "https://play.google.com/store/apps/details?id=com.apple.bnd",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation (ANC)",
+      "tr": "Aktif Gürültü Engelleme (ANC)",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaf Mod",
+      "trSource": "official"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Adaptive EQ",
+        "tr": "Uyarlanabilir EQ",
+        "note": "Adaptive EQ activates with ANC and Transparency off on Beats Fit Pro, Powerbeats Fit, Powerbeats Pro 2 and Beats 360. Turkish term translated."
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "Beats/Apple publish no open control-protocol spec. Some models officially support Google Fast Pair, whose spec is public: https://developers.google.com/nearby/fast-pair (pairing only, not mode control)."
+  },
+  "pairingMode": {
+    "en": "Earbuds: put them in the case, keep the case open and press and hold the system button until the light flashes white; headphones: press and hold the system/power button on the right earcup.",
+    "tr": "Kulaklıklar: kulaklıkları kutuya yerleştirin, kutu açıkken beyaz ışık yanıp sönene kadar sistem düğmesini basılı tutun; kulak üstü modeller: sağ kulaklık başlığındaki sistem/açma-kapama düğmesini basılı tutun.",
+    "source": "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26"
+  },
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "beats-studio-pro",
+      "name": "Beats Studio Pro",
+      "btNamePatterns": [
+        "beats studio pro"
+      ],
+      "form": "overEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": false,
+      "batteryHours": 24,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the system button twice to switch between Active Noise Cancellation and Transparency.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaf Mod arasında geçiş yapmak için sistem düğmesine iki kez basın."
+        },
+        "pairing": {
+          "en": "Press and hold the system button on the right earcup.",
+          "tr": "Sağ kulaklık başlığındaki sistem düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/headphones/studio-pro-wireless",
+        "https://support.apple.com/guide/beats/use-beatsstudiopro-dev9148780ba/26/web/26",
+        "https://support.apple.com/tr-tr/guide/beats/use-beatsstudiopro-dev9148780ba/26/web/26",
+        "https://support.apple.com/guide/beats/devc8a939c17/web",
+        "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26",
+        "https://support.apple.com/guide/beats/aside/dev48cd72543/26/web/26",
+        "https://support.apple.com/guide/beats/dev1695611e8/web"
+      ]
+    },
+    {
+      "id": "beats-solo-4",
+      "name": "Beats Solo 4",
+      "btNamePatterns": [
+        "beats solo 4",
+        "beats solo4"
+      ],
+      "form": "onEar",
+      "year": 2024,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": false,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Press and hold the power button on the right earcup.",
+          "tr": "Sağ kulaklık başlığındaki açma/kapama düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/headphones/solo4-wireless",
+        "https://support.apple.com/guide/beats/use-beatssolo4-dev484e78f99/26/web/26",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26",
+        "https://support.apple.com/guide/beats/devc8a939c17/web",
+        "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26"
+      ]
+    },
+    {
+      "id": "beats-solo-buds",
+      "name": "Beats Solo Buds",
+      "btNamePatterns": [
+        "beats solo buds"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": false,
+      "batteryHours": 18,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "With the case open, press and hold the button above the \"b\" logo on either earbud until a tone repeats.",
+          "tr": "Kutu açıkken kulaklıklardan birinde \"b\" logosunun üst tarafındaki düğmeye basın ve bir ses yinelenene kadar basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/earbuds/solo-buds",
+        "https://support.apple.com/guide/beats/use-beatssolobuds-dev9529a95f9/26/web/26",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26",
+        "https://support.apple.com/tr-tr/guide/beats/pair-beats-dev46c519179/26/web/26",
+        "https://support.apple.com/guide/beats/devc8a939c17/web",
+        "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26"
+      ]
+    },
+    {
+      "id": "beats-studio-buds-plus",
+      "name": "Beats Studio Buds +",
+      "btNamePatterns": [
+        "beats studio buds +",
+        "beats studio buds+"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": false,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the button above the \"b\" logo on either earbud to switch between Active Noise Cancellation and Transparency.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaf Mod arasında geçiş yapmak için kulaklıklardan birinde \"b\" logosunun üstündeki düğmeyi basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case and, with the case open, press and hold the system button until the light flashes white.",
+          "tr": "Kulaklıkları kutuya yerleştirin ve kutu açıkken beyaz ışık yanıp sönene kadar sistem düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/earbuds/studio-buds-plus-wireless-noise-cancelling",
+        "https://support.apple.com/guide/beats/use-beats-studiobuds-dev9b90b5e73/26/web/26",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26",
+        "https://support.apple.com/guide/beats/devc8a939c17/web",
+        "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26",
+        "https://support.apple.com/guide/beats/aside/dev48cd72543/26/web/26"
+      ]
+    },
+    {
+      "id": "beats-powerbeats-pro-2",
+      "name": "Powerbeats Pro 2",
+      "btNamePatterns": [
+        "powerbeats pro 2"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 36,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the \"b\" button on either earbud to switch between Active Noise Cancellation and Transparency.",
+          "tr": "Aktif Gürültü Engelleme (ANC) ve Şeffaf Mod arasında geçiş yapmak için kulaklıklardan birinde \"b\" düğmesini basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case and, with the case open, press and hold the system button until the light flashes white.",
+          "tr": "Kulaklıkları kutuya yerleştirin ve kutu açıkken beyaz ışık yanıp sönene kadar sistem düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/earbuds/powerbeats-pro-2",
+        "https://support.apple.com/guide/beats/use-powerbeatspro2-dev1b2a821db/26/web/26",
+        "https://support.apple.com/tr-tr/guide/beats/use-powerbeatspro2-dev1b2a821db/26/web/26",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26",
+        "https://support.apple.com/guide/beats/devc8a939c17/web",
+        "https://support.apple.com/guide/beats/aside/dev48cd72543/26/web/26",
+        "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26"
+      ]
+    },
+    {
+      "id": "beats-fit-pro",
+      "name": "Beats Fit Pro",
+      "btNamePatterns": [
+        "beats fit pro"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the \"b\" button on either earbud to switch between Active Noise Cancellation and Transparency.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaf Mod arasında geçiş yapmak için kulaklıklardan birinde \"b\" düğmesini basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case and, with the case open, press and hold the system button until the light flashes white.",
+          "tr": "Kulaklıkları kutuya yerleştirin ve kutu açıkken beyaz ışık yanıp sönene kadar sistem düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/earbuds/beats-fit-pro",
+        "https://support.apple.com/guide/beats/use-beatsfitpro-or-powerbeatsfit-dev6f7b5266d/26/web/26",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26",
+        "https://support.apple.com/guide/beats/devc8a939c17/web",
+        "https://support.apple.com/guide/beats/aside/dev48cd72543/26/web/26",
+        "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26"
+      ]
+    },
+    {
+      "id": "beats-powerbeats-fit",
+      "name": "Powerbeats Fit",
+      "btNamePatterns": [
+        "powerbeats fit"
+      ],
+      "form": "inEar",
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "wearDetection": true,
+      "caseHours": 27,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Hold the b button on either earbud to cycle between noise cancelling and transparency.",
+          "tr": "Gürültü engelleme ve şeffaf mod arasında geçmek için kulaklıklardan birindeki b düğmesini basılı tutun."
+        },
+        "pairing": {
+          "en": "Put both earbuds in the case, leave the lid open and hold the system button until the light flashes.",
+          "tr": "İki kulaklığı kutuya koyun, kapağı açık bırakın ve ışık yanıp sönene kadar sistem düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.beatsbydre.com/earbuds/powerbeats-fit",
+        "https://support.apple.com/guide/beats/use-beatsfitpro-or-powerbeatsfit-dev6f7b5266d/web",
+        "https://support.apple.com/guide/beats/about-charging-and-playback-time-devc8a939c17/web",
+        "https://support.apple.com/guide/beats/switch-beats-between-apple-devices-devee8a2c156/web",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/web"
+      ]
+    },
+    {
+      "id": "beats-360",
+      "name": "Beats 360",
+      "btNamePatterns": [
+        "beats 360"
+      ],
+      "form": "overEar",
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "batteryHours": 32,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the listening mode button to cycle the enabled modes.",
+          "tr": "Etkin dinleme modları arasında geçmek için dinleme modu düğmesine basın."
+        },
+        "pairing": {
+          "en": "Hold the power button on the back of the left earcup until the status light flashes white.",
+          "tr": "Durum ışığı beyaz yanıp sönene kadar sol kulaklığın arkasındaki güç düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://support.apple.com/guide/beats/use-beats-360-ew8rpn8weury/web",
+        "https://support.apple.com/guide/beats/about-charging-and-playback-time-devc8a939c17/web",
+        "https://support.apple.com/guide/beats/switch-beats-between-apple-devices-devee8a2c156/web",
+        "https://support.apple.com/guide/beats/pair-beats-dev46c519179/web"
+      ]
+    },
+    {
+      "id": "beats-studio3-wireless",
+      "name": "Beats Studio3 Wireless",
+      "btNamePatterns": [
+        "beats studio3",
+        "beats studio³"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.beatsbydre.com/support/headphones/studio-wireless",
+        "https://www.beatsbydre.com/content/dam/beats-support/apac/studio3-wireless-quick-start-guide-apac.pdf",
+        "https://www.beatsbydre.com/headphones/studio3-wireless"
+      ]
+    },
+    {
+      "id": "beats-solo3-wireless",
+      "name": "Beats Solo3 Wireless",
+      "btNamePatterns": [
+        "beats solo3"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.apple.com/en-us/102326"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "beats-solo-pro",
+      "name": "Beats Solo Pro",
+      "btNamePatterns": [
+        "beats solo pro"
+      ],
+      "form": "onEar",
+      "year": 2019,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.beatsbydre.com/support/headphones/solo-pro",
+        "https://www.apple.com/ie/shop/product/MRJ82ZM/A/beats-solo-pro-wireless-noise-cancelling-headphones-grey"
+      ]
+    },
+    {
+      "id": "beats-studio-buds",
+      "name": "Beats Studio Buds",
+      "btNamePatterns": [
+        "beats studio buds"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 5,
+      "caseHours": 15,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.beatsbydre.com/support/earbuds/studio-buds"
+      ]
+    },
+    {
+      "id": "beats-powerbeats-pro",
+      "name": "Powerbeats Pro",
+      "btNamePatterns": [
+        "powerbeats pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.beatsbydre.com/support/earbuds/powerbeats-pro",
+        "https://support.apple.com/en-ca/102258"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "beats-flex",
+      "name": "Beats Flex",
+      "btNamePatterns": [
+        "beats flex"
+      ],
+      "form": "inEar",
+      "year": 2020,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 12,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.beatsbydre.com/au/earbuds/beats-flex",
+        "https://support.apple.com/guide/beats/which-beats-do-i-have-dev1695611e8/web"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://support.apple.com/guide/beats/dev1695611e8/web",
+    "https://support.apple.com/guide/beats/switch-between-listening-modes-dev273c5ef5f/26/web/26",
+    "https://support.apple.com/tr-tr/guide/beats/switch-between-listening-modes-dev273c5ef5f/26/web/26",
+    "https://support.apple.com/guide/beats/pair-beats-dev46c519179/26/web/26",
+    "https://support.apple.com/tr-tr/guide/beats/pair-beats-dev46c519179/26/web/26",
+    "https://support.apple.com/guide/beats/aside/dev77a53661e/26/web/26",
+    "https://support.apple.com/guide/beats/aside/dev48cd72543/26/web/26",
+    "https://support.apple.com/tr-tr/guide/beats/turn-automatic-ear-detection-on-or-off-dev82c456e13/26/web/26",
+    "https://beatsbydre.com/mobile-apps",
+    "https://developers.google.com/nearby/fast-pair",
+    "https://support.apple.com/guide/beats/switch-beats-between-apple-devices-devee8a2c156/web"
+  ],
+  "notes": "Bluetooth SIG: 0x00CC = 'Beats Electronics' (legacy Beats registration), 0x004C = 'Apple, Inc.' (current Beats are Apple products, Apple H1/H2-chip models use Apple's ID); which ID a given model advertises is not stated in official material. usbVendorIDs left empty (not officially documented for Beats). accentHex is an approximate Beats red, not an official value. Codecs not listed on any official Beats spec page -> null. Multipoint not documented officially for any of these models -> null (Apple documents only automatic switching between devices on the same Apple/Google account). Google Fast Pair per official list (Solo 4, Solo Buds, Studio Buds +, Studio Pro, Beats 360); Fit Pro and Powerbeats Pro 2 are not on it. Ear detection per official list (Fit Pro, Powerbeats Fit, Powerbeats Pro 2). Off listening mode exists but is not enabled by default (must be added in press-and-hold settings). Battery: batteryHours = earbud/headphone hours with ANC on where the model has ANC; caseHours = total with case, ANC on. Studio Buds + conflict: beatsbydre.com says up to 24 h total with ANC on, while Apple's charging article says up to 30 h with ANC on (36 h off); product-page value used. Powerbeats Pro 2 earbud ANC-on value (8 h) from beatsbydre.com breakdown (8 + 28 = 36). Solo Buds and Solo 4 have no ANC/Transparency (no listening modes); Solo Buds 18 h is earbud playback and the case has no battery (caseHours null). Turkish switchMode sentences for Studio Buds + and Fit Pro are adapted from the official Turkish Powerbeats Pro 2 wording; 'Adaptive EQ' Turkish is a translation. btNamePatterns are the official product names lowercased; default advertised names are not explicitly documented. Beats Fit Pro conflict: beatsbydre.com says up to 24 h total with ANC on (6 h earbuds), Apple's charging article says up to 27 h with ANC on (30 h off); product-page value used. Powerbeats Fit has 27 h total with ANC on. The product page lists 7 h per charge without specifying ANC, so the ANC-on earbud figure is left blank. Beats 360 has 32 h with ANC on per Apple."
+}

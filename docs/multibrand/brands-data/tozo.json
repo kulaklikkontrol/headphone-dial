@@ -1,0 +1,120 @@
+{
+  "id": "tozo",
+  "displayName": "TOZO",
+  "accentHex": "#111111",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "tozo"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "tozo-golden-x1",
+      "name": "TOZO Golden X1",
+      "btNamePatterns": [
+        "tozo golden x1"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.tozostore.com/products/golden-x1"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "tozo-openwear",
+      "name": "TOZO OpenWear",
+      "btNamePatterns": [
+        "tozo openwear"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 35,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.tozostore.com/products/openwear"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "tozo-openorb",
+      "name": "TOZO OpenOrb",
+      "btNamePatterns": [
+        "tozo openorb"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.tozostore.com/products/openorb"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "tozo-openreal",
+      "name": "TOZO OpenReal",
+      "btNamePatterns": [
+        "tozo openreal"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.tozostore.com/products/openreal"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://www.tozostore.com/products/golden-x1",
+    "https://www.tozostore.com/products/openorb",
+    "https://www.tozostore.com/products/openreal",
+    "https://www.tozostore.com/products/openwear"
+  ],
+  "notes": "SIG lists \"Tozoa LLC\" (0x0DDD); not confirmed to be TOZO, so left out."
+}

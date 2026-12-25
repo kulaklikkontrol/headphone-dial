@@ -1,0 +1,204 @@
+{
+  "id": "master-dynamic",
+  "displayName": "Master & Dynamic",
+  "accentHex": "#3B2F2F",
+  "bluetoothCompanyIDs": [
+    "0x099A"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "master & dynamic"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "master-dynamic-mw75",
+      "name": "MW75",
+      "btNamePatterns": [
+        "master & dynamic mw75",
+        "m&d mw75",
+        "mw75"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 28,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.masterdynamic.com/products/mw75-active-noise-cancelling-wireless-headphones"
+      ]
+    },
+    {
+      "id": "master-dynamic-mw09",
+      "name": "MW09",
+      "btNamePatterns": [
+        "master & dynamic mw09",
+        "m&d mw09",
+        "mw09"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.masterdynamic.com/products/mw09"
+      ]
+    },
+    {
+      "id": "master-dynamic-mw08-sport",
+      "name": "MW08 Sport",
+      "btNamePatterns": [
+        "master & dynamic mw08 sport",
+        "m&d mw08 sport",
+        "mw08 sport"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.masterdynamic.com/products/mw08-sport-active-noise-cancelling-true-wireless-earphones"
+      ]
+    },
+    {
+      "id": "master-dynamic-mh40-wireless",
+      "name": "MH40 Wireless",
+      "btNamePatterns": [
+        "master & dynamic mh40",
+        "m&d mh40",
+        "mh40 wireless"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.masterdynamic.com/products/mh40-wireless-over-ear-headphones-v2"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "master-dynamic-mg20",
+      "name": "MG20",
+      "btNamePatterns": [
+        "master & dynamic mg20",
+        "m&d mg20"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "AAC",
+        "aptX HD",
+        "aptX LL"
+      ],
+      "wearDetection": null,
+      "batteryHours": 22,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.masterdynamic.com/products/mg20-wireless-gaming-headphones"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "master-dynamic-mw50-plus",
+      "name": "MW50+",
+      "btNamePatterns": [
+        "master & dynamic mw50",
+        "m&d mw50",
+        "mw50+"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": 16,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.masterdynamic.com/products/mw50-wireless-on-and-over-ear-headphones"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.masterdynamic.com/products/mg20-wireless-gaming-headphones",
+    "https://www.masterdynamic.com/products/mh40-wireless-over-ear-headphones-v2",
+    "https://www.masterdynamic.com/products/mw08-sport-active-noise-cancelling-true-wireless-earphones",
+    "https://www.masterdynamic.com/products/mw09",
+    "https://www.masterdynamic.com/products/mw50-wireless-on-and-over-ear-headphones",
+    "https://www.masterdynamic.com/products/mw75-active-noise-cancelling-wireless-headphones"
+  ],
+  "notes": ""
+}

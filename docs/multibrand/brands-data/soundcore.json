@@ -1,0 +1,676 @@
+{
+  "id": "soundcore",
+  "displayName": "soundcore",
+  "accentHex": null,
+  "bluetoothCompanyIDs": [
+    "0x0CC2"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "soundcore"
+  ],
+  "companionApp": {
+    "name": "soundcore app",
+    "ios": "https://apps.apple.com/app/id1331876603",
+    "android": "https://play.google.com/store/apps/details?id=com.oceanwing.soundcore",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise Cancelling",
+      "tr": "Gürültü Önleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Adaptive Noise Cancelling",
+      "tr": "Adaptif Gürültü Önleme",
+      "trSource": "official"
+    },
+    "extra": [
+      {
+        "en": "Easy Chat",
+        "tr": "Kolay Sohbet",
+        "note": "Space One / Liberty 4 Pro: lowers music and turns on Transparency for conversations (official TR from Space One manual)"
+      },
+      {
+        "en": "Talk Mode",
+        "tr": "Konuşma Modu",
+        "note": "Space Q45 / Space A40 transparency sub-mode that makes voices stand out (TR from Space Q45 manual)"
+      },
+      {
+        "en": "Fully Transparent",
+        "tr": "Tam Geçirgenlik",
+        "note": "Space A40 transparency sub-mode (official TR from Space A40 manual)"
+      },
+      {
+        "en": "Transport",
+        "tr": "Ulaşım",
+        "note": "Life Q30 ANC sub-mode for engine/road noise (official TR from Life Q30 manual)"
+      },
+      {
+        "en": "Outdoor",
+        "tr": "Açık Alan",
+        "note": "Life Q30 ANC sub-mode (official TR from Life Q30 manual)"
+      },
+      {
+        "en": "Indoor",
+        "tr": "Kapalı Alan",
+        "note": "Life Q30 ANC sub-mode (official TR from Life Q30 manual)"
+      }
+    ],
+    "off": {
+      "en": "Normal",
+      "tr": "Normal"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official, public, freely licensed headphone control protocol spec from Anker/soundcore found on official sites; control is via the proprietary soundcore app only."
+  },
+  "pairingMode": {
+    "en": "Earbuds: put them in the open case and hold the case button for 3 s until the LEDs flash; headphones: with them off, hold the power button for 5 s until the LED flashes blue.",
+    "tr": "Kulak içi: kulaklıkları açık kutuya koyup LED'ler yanıp sönene kadar kutu düğmesini 3 saniye basılı tutun; kulak üstü: kulaklık kapalıyken LED mavi yanıp sönene kadar güç düğmesini 5 saniye basılı tutun.",
+    "source": "https://service.soundcore.com/article-description/A3947-Liberty-4-NC-User-Manual"
+  },
+  "multipointHowTo": {
+    "en": "In the soundcore app go to Settings > Dual Connections and choose Connect New Device (on some models first enable Dual Connections).",
+    "tr": "soundcore uygulamasında ayarlara gidin ve Çift Bağlantılar > Yeni Cihaz Bağlayın'ı seçin (bazı modellerde önce Çift Bağlantılar'ı etkinleştirin).",
+    "source": "https://service.soundcore.com/article-description/A3947-Liberty-4-NC-User-Manual"
+  },
+  "models": [
+    {
+      "id": "soundcore-liberty-4-pro",
+      "name": "Liberty 4 Pro",
+      "btNamePatterns": [
+        "soundcore liberty 4 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Easy Chat"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 7.5,
+      "caseHours": 30,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap and hold either earbud stem for 2 seconds to switch between ANC and Transparency.",
+          "tr": "ANC ve Şeffaflık arasında geçiş yapmak için kulaklıklardan birinin sapına 2 saniye dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "Tap and hold the case touch bar for 5 seconds, slide to Bluetooth Pairing and double-tap to confirm.",
+          "tr": "Kutunun dokunmatik çubuğuna 5 saniye basılı tutun, Bluetooth Eşleştirme'ye kaydırın ve onaylamak için çift dokunun."
+        },
+        "multipoint": {
+          "en": "With one device connected, pinch both earbud stems for 3 seconds until the pairing prompt, then pair the second device.",
+          "tr": "Bir cihaz bağlıyken eşleştirme uyarısı gelene kadar her iki kulaklığın sapını 3 saniye sıkın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/article-description/soundcore-Liberty-4-Pro-User-Guide-A3954",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000021411/en_US/000021411.pdf",
+        "https://service.soundcore.com/product-description/a08J1000000YCVxIAO"
+      ]
+    },
+    {
+      "id": "soundcore-liberty-4-nc",
+      "name": "Liberty 4 NC",
+      "btNamePatterns": [
+        "soundcore liberty 4 nc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap and hold either earbud for 2 seconds to switch between ANC and Transparency.",
+          "tr": "Ortam ses modlarını (ANC/Şeffaflık) değiştirmek için kulaklıklardan birine 2 saniye basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case, leave it open and hold the case button for 3 seconds until the LEDs flash white rapidly.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin, kutuyu açık bırakın ve LED'ler hızlıca beyaz yanıp sönene kadar kutu düğmesini 3 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Wear the earbuds and hold the touch areas on both earbuds for 3 seconds to pair another device.",
+          "tr": "Başka bir cihazla eşleştirmek için kulaklıkları takın ve her iki kulaklığın dokunmatik yüzeyine aynı anda 3 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/eu/product-description/a085g0000050HmJAAU",
+        "https://service.soundcore.com/article-description/A3947-Liberty-4-NC-User-Manual",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000012513/en_US/000012513.pdf",
+        "https://service.soundcore.com/article-description/Liberty-4-NC",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000012512/en_US/000012512.pdf"
+      ]
+    },
+    {
+      "id": "soundcore-space-one",
+      "name": "Space One",
+      "btNamePatterns": [
+        "soundcore space one"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Easy Chat"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC button once to switch between ANC and Transparency (Normal can be added in the app).",
+          "tr": "Ortam sesi modlarını (ANC/Şeffaflık) değiştirmek için NC düğmesine bir kez basın (Normal uygulamadan eklenebilir)."
+        },
+        "pairing": {
+          "en": "With the headphones off, hold the power button for 5 seconds to enter pairing mode.",
+          "tr": "Kulaklıklar kapalıyken eşleştirme moduna girmek için güç düğmesine 5 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "While connected to one device, press the power button twice to pair another device.",
+          "tr": "Bir cihaza zaten bağlıyken başka bir cihazla eşleştirmek için güç düğmesine iki kez basın."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/product-description/a085g0000050T0bAAE",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000014218/en_US/000014218.pdf",
+        "https://service.soundcore.com/article-description/A3035-Space-One-User-Manual",
+        "https://service.soundcore.com/article-description/How-to-Enable-Multipoint-Connection-Feature-of-Space-One",
+        "https://service.soundcore.com/article-description/How-to-Switch-Ambient-Sound-Modes"
+      ]
+    },
+    {
+      "id": "soundcore-space-q45",
+      "name": "Space Q45",
+      "btNamePatterns": [
+        "soundcore space q45"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Talk Mode"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC button once to cycle ANC, Transparency and Normal.",
+          "tr": "ANC / Geçirgenlik / Normal arasında geçiş yapmak için NC düğmesine bir kez basın."
+        },
+        "pairing": {
+          "en": "With the headphones off, hold the power button for 5 seconds until the LED flashes blue.",
+          "tr": "Kulaklıklar kapalıyken LED mavi yanıp sönene kadar güç düğmesini 5 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "While connected to one device, press the power button twice to pair another device.",
+          "tr": "Bir cihaza zaten bağlıyken başka bir cihazla eşleştirmek için güç düğmesine iki kez basın."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/product-description/a085g000004xixSAAQ",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000009263/en_US/000009263.pdf",
+        "https://service.soundcore.com/article-description/User-Manual-for-Space-Q45",
+        "https://service.soundcore.com/eu/article-description/soundcore-Space-Q45-Headphones-FAQ"
+      ]
+    },
+    {
+      "id": "soundcore-life-q30",
+      "name": "Life Q30",
+      "btNamePatterns": [
+        "soundcore life q30"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Transport",
+        "extra:Outdoor",
+        "extra:Indoor"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC button to turn noise cancellation on or off; touch the right ear cup for 1 second for Transparency.",
+          "tr": "Gürültü önlemeyi açıp kapatmak için NC düğmesine basın; Geçirgenlik modu için sağ panele 1 saniye dokunun."
+        },
+        "pairing": {
+          "en": "With the headphones off, hold the power button for 5 seconds until the LED flashes blue.",
+          "tr": "Kulaklık kapalıyken LED mavi yanıp sönene kadar güç düğmesini 5 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "After connecting the first device, press the power button twice to pair another device.",
+          "tr": "İlk cihazla bağlantı kurulduktan sonra başka bir cihazla eşleştirmek için güç düğmesine iki kez basın."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/product-description/a085g000000NlxKAAS",
+        "https://service.soundcore.com/article-description/A3930-Life-Q30",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000004670/en_US/000004670.pdf"
+      ]
+    },
+    {
+      "id": "soundcore-space-a40",
+      "name": "Space A40",
+      "btNamePatterns": [
+        "soundcore space a40"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Fully Transparent",
+        "extra:Talk Mode"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap and hold either earbud for 2 seconds to cycle ANC, Transparency and Normal.",
+          "tr": "ANC / Geçirgenlik / Normal arasında geçiş yapmak için kulaklıklardan birine 2 saniye basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the open case and hold the case button for 3 seconds until the LEDs flash white in sequence.",
+          "tr": "Kulaklıkları açık kutuya yerleştirin ve LED'ler sırayla beyaz yanıp sönene kadar kutu düğmesini 3 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Wear the earbuds and hold both touch areas for 3 seconds to pair another device.",
+          "tr": "Başka bir cihazla eşleştirmek için kulaklıkları takın ve her iki dokunmatik yüzeye 3 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/product-description/a085g000004xit5AAA",
+        "https://service.soundcore.com/article-description/User-manual-for-A3936",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000009262/en_US/000009262.pdf"
+      ]
+    },
+    {
+      "id": "soundcore-aerofit-pro",
+      "name": "AeroFit Pro",
+      "btNamePatterns": [
+        "soundcore aerofit pro"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Put the earbuds in the case and hold the case button for 3 seconds until the LEDs flash three times.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin ve LED'ler üç kez yanıp sönene kadar kutu düğmesini 3 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "In the soundcore app go to Settings > Dual Connections > Enable Dual Connections > Connect New Device (off by default).",
+          "tr": "soundcore uygulamasında Ayarlar > Çift Bağlantılar > Çift Bağlantıları Etkinleştir > Yeni Cihaz Bağla'yı seçin (varsayılan olarak kapalıdır)."
+        }
+      },
+      "sources": [
+        "https://service.soundcore.com/product-description/a085g00000BdDZOAA3",
+        "https://service.soundcore.com/article-description/A3871-soundcore-AeroFit-Pro-Multilingual-User-Manual",
+        "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000014657/en_US/000014657.pdf"
+      ]
+    },
+    {
+      "id": "soundcore-liberty-5",
+      "name": "Liberty 5",
+      "btNamePatterns": [
+        "soundcore liberty 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": 32,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/a3957-liberty-5-tws-earbuds",
+        "https://service.soundcore.com/article-description/soundcore-Liberty-5-User-Guide-A3957",
+        "https://service.soundcore.com/article-description/soundcore-Liberty-5-Earbuds-FAQ"
+      ]
+    },
+    {
+      "id": "soundcore-liberty-4",
+      "name": "Liberty 4",
+      "btNamePatterns": [
+        "soundcore liberty 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/liberty-4-a3953z11"
+      ]
+    },
+    {
+      "id": "soundcore-space-one-pro",
+      "name": "Space One Pro",
+      "btNamePatterns": [
+        "soundcore space one pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/a3062-noise-cancelling-headphones",
+        "https://service.soundcore.com/article-description/soundcore-Space-One-Pro-User-Guide-A3062"
+      ]
+    },
+    {
+      "id": "soundcore-life-q20",
+      "name": "Life Q20",
+      "btNamePatterns": [
+        "soundcore life q20"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/eu/products/a3025"
+      ]
+    },
+    {
+      "id": "soundcore-q20i",
+      "name": "Q20i",
+      "btNamePatterns": [
+        "soundcore q20i"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/q20i-a3004z31"
+      ]
+    },
+    {
+      "id": "soundcore-life-q35",
+      "name": "Life Q35",
+      "btNamePatterns": [
+        "soundcore life q35"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/eu/products/a3027g11"
+      ]
+    },
+    {
+      "id": "soundcore-q31i",
+      "name": "Q31i",
+      "btNamePatterns": [
+        "soundcore q31i"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": true,
+      "sources": [
+        "https://www.soundcore.com/products/d1404-q31i-active-noise-cancelling-headphones"
+      ]
+    },
+    {
+      "id": "soundcore-p40i",
+      "name": "P40i",
+      "btNamePatterns": [
+        "soundcore p40i"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 10,
+      "caseHours": 50,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/p40i-a3955011"
+      ]
+    },
+    {
+      "id": "soundcore-p30i",
+      "name": "P30i",
+      "btNamePatterns": [
+        "soundcore p30i"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/soundcore-p30i"
+      ]
+    },
+    {
+      "id": "soundcore-r50i-nc",
+      "name": "R50i NC",
+      "btNamePatterns": [
+        "soundcore r50i nc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://service.soundcore.com/product-description/a085g00000GjIPnAAN/p30ir50i",
+        "https://service.soundcore.com/article-description/How-to-Power-the-soundcore-P30i-R50i-NC-Earbuds-On-and-Off"
+      ]
+    },
+    {
+      "id": "soundcore-p20i",
+      "name": "P20i",
+      "btNamePatterns": [
+        "soundcore p20i"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 10,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/p20i"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "soundcore-aerofit-2",
+      "name": "AeroFit 2",
+      "btNamePatterns": [
+        "soundcore aerofit 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 10,
+      "caseHours": 42,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.soundcore.com/products/a3874-aerofit-2-open-earbuds"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://service.soundcore.com/product-description/a085g0000050T0bAAE",
+    "https://service.soundcore.com/article-description/A3947-Liberty-4-NC-User-Manual",
+    "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000012513/en_US/000012513.pdf",
+    "https://service.soundcore.com/article-description/A3035-Space-One-User-Manual",
+    "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000014218/en_US/000014218.pdf",
+    "https://service.soundcore.com/article-description/User-Manual-for-Space-Q45",
+    "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000009263/en_US/000009263.pdf",
+    "https://us.soundcore.com/"
+  ],
+  "notes": "SIG company ID 0x0CC2 = 'Anker Innovations Limited'. nameMarkers only 'soundcore' (the default BT names all start with 'soundcore '); 'anker' omitted to avoid collisions with other Anker products (chargers, eufy). Life Q30 manual writes 'Soundcore Life Q30' (case-insensitive match). Official TR alternates: ambient is 'Şeffaflık' in Space One/Liberty 4 NC manuals but 'Geçirgenlik' in Space Q45/A40/Life Q30; adaptive is 'Adaptif Gürültü Önleme' (Space One), 'Uyarlanabilir Gürültü Önleme' (Q45), 'Adaptif ANC' (Liberty 4 NC). Liberty 4 Pro ANC is described as adapting to ears/environment but no separate Adaptive mode is listed, so 'adaptive' is omitted for it. Multipoint is called 'Dual Connections' in the app. Unverified (null): accentHex (no clear brand primary color on us.soundcore.com CSS), release years (not stated on official pages used), Google Fast Pair for models whose manuals do not mention it, SBC/AAC for models whose manuals list only LDAC (codecs listed = only what official pages state), Life Q30 codecs, AeroFit Pro playtime (not in manual) and wear detection for Q45/A40/Q30/AeroFit Pro. AeroFit Pro is open-ear with no ANC/transparency modes in the manual and no Turkish manual (TR steps are translations). Space A40 TR text extracted poorly from the PDF, so its TR steps are natural translations; Liberty 4 Pro TR steps are also translations (only the EN guide was used). Life Q30 can be connected to two devices but plays from one at a time."
+}

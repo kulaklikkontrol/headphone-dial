@@ -1,0 +1,93 @@
+{
+  "id": "ugreen",
+  "displayName": "UGREEN",
+  "accentHex": "#00A651",
+  "bluetoothCompanyIDs": [
+    "0x0FA6"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "ugreen",
+    "hitune",
+    "clipbuds"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "ugreen-hitune-max-5c",
+      "name": "UGREEN HiTune Max5c",
+      "btNamePatterns": [
+        "ugreen hitune max5c",
+        "ugreen hitune max 5c",
+        "hitune max5c"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.ugreen.com/products/hitune-max-5c-bluetooth-headphones-over-ear-noise-canceling-hi-res"
+      ]
+    },
+    {
+      "id": "ugreen-clipbuds-pro-2",
+      "name": "UGREEN ClipBuds Pro 2",
+      "btNamePatterns": [
+        "ugreen clipbuds pro 2",
+        "ugreen clipbuds pro2",
+        "clipbuds pro 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.ugreen.com/products/ugreen-clipbuds-pro2-open-ear-earbuds"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://us.ugreen.com/products/hitune-max-5c-bluetooth-headphones-over-ear-noise-canceling-hi-res",
+    "https://us.ugreen.com/products/ugreen-clipbuds-pro2-open-ear-earbuds",
+    "https://www.ugreen.com/products/au-45785"
+  ],
+  "notes": ""
+}

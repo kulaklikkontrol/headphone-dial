@@ -1,0 +1,681 @@
+{
+  "id": "skullcandy",
+  "displayName": "Skullcandy",
+  "accentHex": "#0081FF",
+  "bluetoothCompanyIDs": [
+    "0x07C9"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "skullcandy",
+    "crusher",
+    "hesh",
+    "rail anc",
+    "dime",
+    "method 360",
+    "sesh",
+    "indy"
+  ],
+  "companionApp": {
+    "name": "Skullcandy App",
+    "ios": "https://apps.apple.com/us/app/skullcandy/id1466689851",
+    "android": "https://play.google.com/store/apps/details?id=app.skullcandy",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Canceling (ANC)",
+      "tr": "Aktif Gürültü Engelleme (ANC)",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Stay-Aware Mode",
+      "tr": "Farkındalık Modu",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Ambient Mode",
+        "tr": "Ortam Modu",
+        "note": "Hesh ANC's name for its transparency mode (other current models call it Stay-Aware Mode)"
+      },
+      {
+        "en": "Adjustable Stay-Aware Mode",
+        "tr": "Ayarlanabilir Farkındalık Modu",
+        "note": "Stay-Aware intensity slider in the Skullcandy App (Crusher ANC 2, Rail ANC, Method 360 ANC); a level setting, not a separate mode"
+      },
+      {
+        "en": "Adjustable ANC",
+        "tr": "Ayarlanabilir ANC",
+        "note": "ANC level adjustable in the app / via Crusher ANC 2 toggle; a level setting, not a separate mode"
+      }
+    ],
+    "off": {
+      "en": "ANC OFF",
+      "tr": "ANC Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification found; control is only via the proprietary Skullcandy App."
+  },
+  "pairingMode": {
+    "en": "Press and hold the button / touch sensor (earbuds: either earbud) for 3 seconds until the LEDs pulse red/blue and you hear \"Ready to pair\".",
+    "tr": "Düğmeyi / dokunmatik sensörü (kulaklıklarda herhangi bir kulakiçi) LED'ler kırmızı/mavi yanıp sönene ve \"Ready to pair\" sesli uyarısını duyana kadar 3 saniye basılı tutun.",
+    "source": "https://www.skullcandy.com/blogs/product-help/rail-anc"
+  },
+  "multipointHowTo": {
+    "en": "While connected to the first device: earbuds - press either earbud one time, then press and hold for 1 second; headphones - press the MFB one time, then press and hold the same button for 1 second. The product enters pairing mode; select it in the second device's Bluetooth settings.",
+    "tr": "İlk cihaza bağlıyken: kulakiçi modellerde herhangi bir kulakiçine bir kez basın, ardından 1 saniye basılı tutun; kulak üstü modellerde çok işlevli düğmeye (MFB) bir kez basın, ardından aynı düğmeyi 1 saniye basılı tutun. Ürün eşleştirme moduna geçer; ikinci cihazın Bluetooth ayarlarından seçin.",
+    "source": "https://www.skullcandy.com/blogs/product-help/all-about-multipoint-pairing"
+  },
+  "models": [
+    {
+      "id": "skullcandy-crusher-anc-2",
+      "name": "Crusher ANC 2",
+      "btNamePatterns": [
+        "crusher anc 2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Use the dedicated ANC toggle switch to turn ANC or Stay-Aware Mode on or off; pressing the toggle cycles the adjustable levels.",
+          "tr": "ANC veya Farkındalık Modu'nu açıp kapatmak için özel ANC geçiş anahtarını kullanın; anahtara basmak ayarlanabilir seviyeler arasında geçiş yapar."
+        },
+        "pairing": {
+          "en": "With the headphones off, press and hold the power button for 6 seconds until the LEDs pulse red/blue and you hear \"Ready to Pair\"; select \"Crusher ANC 2\" on your device.",
+          "tr": "Kulaklık kapalıyken güç düğmesini LED'ler kırmızı/mavi yanıp sönene ve \"Ready to Pair\" uyarısını duyana kadar 6 saniye basılı tutun; cihazınızda \"Crusher ANC 2\"yi seçin."
+        },
+        "multipoint": {
+          "en": "While on and connected, press the power button once, then press and hold it for 1 second to re-enter pairing mode, and select the headphones on the second device.",
+          "tr": "Açık ve bağlıyken güç düğmesine bir kez basın, ardından eşleştirme moduna yeniden girmek için 1 saniye basılı tutun ve ikinci cihazda kulaklığı seçin."
+        }
+      },
+      "sources": [
+        "https://www.skullcandy.com/products/crusher-anc-2-sensory-bass-headphones-with-active-noise-canceling",
+        "https://www.skullcandy.com/blogs/product-help/crusher-anc-2",
+        "https://www.skullcandy.com/blogs/product-help/all-about-multipoint-pairing"
+      ]
+    },
+    {
+      "id": "skullcandy-hesh-anc",
+      "name": "Hesh ANC",
+      "btNamePatterns": [
+        "hesh anc"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 22,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Double press the top button to cycle ANC ON -> Ambient Mode -> ANC OFF (powers on in ANC ON).",
+          "tr": "ANC Açık -> Ortam Modu -> ANC Kapalı arasında geçiş için üst düğmeye iki kez basın (açılışta ANC Açık modundadır)."
+        },
+        "pairing": {
+          "en": "Remove Hesh ANC from your device's Bluetooth list, then press and hold the main button and volume down for 3 seconds (LEDs flash purple, \"Disconnected\"); it enters pairing mode (LEDs flash blue/red, \"Pairing\"). Select \"Hesh ANC\".",
+          "tr": "Hesh ANC'yi cihazınızın Bluetooth listesinden kaldırın, ardından ana düğme ile ses azaltma düğmesini 3 saniye basılı tutun (LED'ler mor yanıp söner, \"Disconnected\"); eşleştirme moduna geçer (LED'ler mavi/kırmızı yanıp söner, \"Pairing\"). \"Hesh ANC\"yi seçin."
+        }
+      },
+      "sources": [
+        "https://www.skullcandy.com/blogs/product-help/hesh-anc",
+        "https://www.skullcandy.com/blogs/product-help/skullcandy-app"
+      ]
+    },
+    {
+      "id": "skullcandy-rail-anc",
+      "name": "Rail ANC",
+      "btNamePatterns": [
+        "rail anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 27,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Triple tap the touch sensor on either earbud to toggle between ANC ON, Stay-Aware ON and ANC OFF.",
+          "tr": "ANC Açık, Farkındalık Açık ve ANC Kapalı arasında geçiş için herhangi bir kulakiçinin dokunmatik sensörüne üç kez dokunun."
+        },
+        "pairing": {
+          "en": "Touch and hold the sensor on either earbud for 3 seconds until the LEDs pulse red/blue and you hear \"Ready to pair\"; select \"Rail ANC\" on your device.",
+          "tr": "LED'ler kırmızı/mavi yanıp sönene ve \"Ready to pair\" uyarısını duyana kadar herhangi bir kulakiçinin sensörüne 3 saniye dokunup basılı tutun; cihazınızda \"Rail ANC\"yi seçin."
+        },
+        "multipoint": {
+          "en": "While connected to the first device, touch and hold either earbud for 3 seconds to enter pairing mode, then select Rail ANC on the second device. It reconnects to the 2 most recent devices.",
+          "tr": "İlk cihaza bağlıyken eşleştirme moduna girmek için herhangi bir kulakiçine 3 saniye dokunup basılı tutun, ardından ikinci cihazda Rail ANC'yi seçin. Son bağlanan 2 cihaza otomatik yeniden bağlanır."
+        }
+      },
+      "sources": [
+        "https://www.skullcandy.com/blogs/product-help/rail-anc",
+        "https://www.skullcandy.com/blogs/product-help/all-about-multipoint-pairing"
+      ]
+    },
+    {
+      "id": "skullcandy-dime-3",
+      "name": "Dime 3",
+      "btNamePatterns": [
+        "dime 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 20,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the button on either earbud 1 time, then press and hold for 1 second to toggle Stay-Aware Mode (stereo mode only).",
+          "tr": "Farkındalık Modu'nu açıp kapatmak için herhangi bir kulakiçindeki düğmeye 1 kez basın, ardından 1 saniye basılı tutun (yalnızca stereo modda)."
+        },
+        "pairing": {
+          "en": "Press and hold the button on either earbud for 3 seconds until the LEDs pulse red/blue and you hear \"Ready to Pair\"; select \"Dime 3\" on your device.",
+          "tr": "LED'ler kırmızı/mavi yanıp sönene ve \"Ready to Pair\" uyarısını duyana kadar herhangi bir kulakiçindeki düğmeyi 3 saniye basılı tutun; cihazınızda \"Dime 3\"ü seçin."
+        },
+        "multipoint": {
+          "en": "While connected, press and hold the button on either earbud for 3 seconds to enter pairing mode and pair a second device. It auto-connects to the 2 most recent devices.",
+          "tr": "Bağlıyken ikinci bir cihazı eşleştirmek için herhangi bir kulakiçindeki düğmeyi 3 saniye basılı tutarak eşleştirme moduna girin. Son bağlanan 2 cihaza otomatik bağlanır."
+        }
+      },
+      "sources": [
+        "https://www.skullcandy.com/products/dime-3-true-wireless-earbuds",
+        "https://www.skullcandy.com/blogs/product-help/dime-3"
+      ]
+    },
+    {
+      "id": "skullcandy-method-360-anc",
+      "name": "Method 360 ANC",
+      "btNamePatterns": [
+        "method 360 anc"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 9,
+      "caseHours": 32,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Triple tap either earbud to cycle ANC On -> Stay Aware Mode on -> ANC Off.",
+          "tr": "ANC Açık -> Farkındalık Modu Açık -> ANC Kapalı arasında geçiş için herhangi bir kulakiçine üç kez dokunun."
+        },
+        "pairing": {
+          "en": "Press and hold either earbud for 3 seconds until both pulse blue and you hear \"Ready to pair\"; select \"METHOD 360 ANC\" on your device.",
+          "tr": "Her iki kulakiçi mavi yanıp sönene ve \"Ready to pair\" uyarısını duyana kadar herhangi bir kulakiçini 3 saniye basılı tutun; cihazınızda \"METHOD 360 ANC\"yi seçin."
+        },
+        "multipoint": {
+          "en": "While connected, enter pairing mode (hold either earbud 3 seconds) and select the earbuds on the second device. They auto-reconnect to the two most recent devices; multipoint can be turned off in the Skullcandy App (Multipoint Pairing tile).",
+          "tr": "Bağlıyken eşleştirme moduna girin (herhangi bir kulakiçini 3 saniye basılı tutun) ve ikinci cihazda kulaklığı seçin. Son bağlanan iki cihaza otomatik yeniden bağlanır; çoklu bağlantı Skullcandy App'teki Multipoint Pairing kutucuğundan kapatılabilir."
+        }
+      },
+      "sources": [
+        "https://www.skullcandy.com/products/method-360-anc-noise-canceling-earbuds",
+        "https://www.skullcandy.com/blogs/product-help/method-360-anc",
+        "https://www.skullcandy.com/blogs/the-feed/skullcandy-just-dropped-the-method-360-anc-featuring-sound-by-bose"
+      ]
+    },
+    {
+      "id": "skullcandy-crusher-1080-anc",
+      "name": "Crusher 1080 ANC",
+      "btNamePatterns": [
+        "skullcandy crusher 1080 anc",
+        "crusher 1080 anc"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/crusher-1080-anc-headphones"
+      ]
+    },
+    {
+      "id": "skullcandy-crusher-720",
+      "name": "Crusher 720",
+      "btNamePatterns": [
+        "skullcandy crusher 720",
+        "crusher 720"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/crusher-720-headphones"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-crusher-evo",
+      "name": "Crusher Evo",
+      "btNamePatterns": [
+        "skullcandy crusher evo",
+        "crusher evo"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/crusher-evo-sensory-bass-headphones-with-personal-sound"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-crusher-540-active",
+      "name": "Crusher 540 Active",
+      "btNamePatterns": [
+        "skullcandy crusher 540 active",
+        "crusher 540 active"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/crusher-540-active"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-hesh-540-anc",
+      "name": "Hesh 540 ANC",
+      "btNamePatterns": [
+        "skullcandy hesh 540 anc",
+        "hesh 540 anc"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/hesh-540-anc-noise-canceling-headphones"
+      ]
+    },
+    {
+      "id": "skullcandy-hesh-360",
+      "name": "Hesh 360",
+      "btNamePatterns": [
+        "skullcandy hesh 360",
+        "hesh 360"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/hesh-360-wireless-headphones"
+      ]
+    },
+    {
+      "id": "skullcandy-aviator-900-anc",
+      "name": "Aviator 900 ANC",
+      "btNamePatterns": [
+        "skullcandy aviator 900 anc",
+        "aviator 900 anc"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/aviator-900-anc-headphones"
+      ]
+    },
+    {
+      "id": "skullcandy-icon-anc",
+      "name": "Icon ANC",
+      "btNamePatterns": [
+        "skullcandy icon anc",
+        "icon anc"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/icon-anc"
+      ]
+    },
+    {
+      "id": "skullcandy-riff-wireless-2",
+      "name": "Riff Wireless 2",
+      "btNamePatterns": [
+        "skullcandy riff wireless 2",
+        "riff wireless 2"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 34,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/riff-wireless-2-on-ear-headphones"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-method-540-anc",
+      "name": "Method 540 ANC",
+      "btNamePatterns": [
+        "skullcandy method 540 anc",
+        "method 540 anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/method-540-anc-noise-canceling-earbuds"
+      ]
+    },
+    {
+      "id": "skullcandy-smokin-buds-360",
+      "name": "Smokin' Buds 360",
+      "btNamePatterns": [
+        "skullcandy smokin' buds 360",
+        "smokin' buds 360"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/smokin-buds-360"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-dime-360",
+      "name": "Dime 360",
+      "btNamePatterns": [
+        "skullcandy dime 360",
+        "dime 360"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/dime-360"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-dime-evo",
+      "name": "Dime Evo",
+      "btNamePatterns": [
+        "skullcandy dime evo",
+        "dime evo"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/dime-evo"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-sesh-anc-active",
+      "name": "Sesh ANC Active",
+      "btNamePatterns": [
+        "skullcandy sesh anc active",
+        "sesh anc active"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/sesh-anc-active"
+      ]
+    },
+    {
+      "id": "skullcandy-push-anc-active",
+      "name": "Push ANC Active",
+      "btNamePatterns": [
+        "skullcandy push anc active",
+        "push anc active"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/push-anc-active"
+      ]
+    },
+    {
+      "id": "skullcandy-push-play-active",
+      "name": "Push Play Active",
+      "btNamePatterns": [
+        "skullcandy push play active",
+        "push play active"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/push-play-active"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-push-540-open",
+      "name": "Push 540 Open",
+      "btNamePatterns": [
+        "skullcandy push 540 open",
+        "push 540 open"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/push-540-open-earbuds"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "skullcandy-push-720-open",
+      "name": "Push 720 Open",
+      "btNamePatterns": [
+        "skullcandy push 720 open",
+        "push 720 open"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.skullcandy.com/products/push-720-open-earbuds"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.skullcandy.com/blogs/product-help/skullcandy-app",
+    "https://www.skullcandy.com/pages/qsg-app-download",
+    "https://www.skullcandy.com/blogs/product-help/all-about-multipoint-pairing",
+    "https://www.skullcandy.com/blogs/product-help/rail-anc",
+    "https://apps.apple.com/us/app/skullcandy/id1466689851",
+    "https://play.google.com/store/apps/details?id=app.skullcandy",
+    "https://www.skullcandy.com"
+  ],
+  "notes": "Companion app is the 'Skullcandy App' (App Store v5.0.0 notes: Skull-iQ features merged into it; the old standalone Skull-iQ app's Play listing is gone, though some official pages still say 'Skull-iQ app'). iOS listing is 'Only for iPhone'; it appears for M1+ Macs but is 'Not verified for macOS', so mac=null. Hesh ANC and Dime 3 are officially NOT supported by the Skullcandy App. Skull-iQ voice control, Tile finding, Personal Sound by Mimi and EQ presets are features, not listening modes. Adjustable ANC/Stay-Aware levels are not an adaptive mode (adaptive=null). accentHex #0081FF taken from skullcandy.com web UI (button/link color). support.skullcandy.com is login-gated; the official skullcandy.com/blogs/product-help mirrors were used instead. Codecs are not stated on any official page for these models (null). Year unknown except Method 360 ANC (announced April 15, 2025). Crusher ANC 2: 50 h ANC on / 60 h ANC off; Fast Pair and wear detection not mentioned. Hesh ANC: no current product page (help page only); 22+ h ANC on / 30+ h ANC off; multipoint not mentioned and not on the official multipoint list (null). Rail ANC: product page now 404 (help page only); buds 7 h ANC on / 10 h off, total with case 27 h ANC on / 38 h off; Bluetooth 5.2. Dime 3: no ANC, so batteryHours=null (buds 8 h, case +12 h, total 20 h - no ANC condition applies); Bluetooth 5.3. Method 360 ANC: 9 h buds + 23 h case = 32 h with ANC on (40 h ANC off); Google Fast Pair and Wear Detection listed on the official product page; default BT name 'METHOD 360 ANC'. Brand pairingMode is generalized from the earbud help pages; Hesh ANC and Crusher ANC 2 differ (see model buttonSteps). nameMarkers like 'dime', 'rail anc', 'indy', 'sesh', 'crusher' may collide with other brands' names."
+}

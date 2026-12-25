@@ -1,0 +1,60 @@
+{
+  "id": "amazfit",
+  "displayName": "Amazfit (Zepp)",
+  "accentHex": "#E02020",
+  "bluetoothCompanyIDs": [
+    "0x0157"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "amazfit"
+  ],
+  "companionApp": {
+    "name": "Zepp",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "amazfit-up",
+      "name": "Amazfit Up",
+      "btNamePatterns": [
+        "amazfit up"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 18,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.amazfit.com/products/amazfit-up"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://us.amazfit.com/products/amazfit-up"
+  ],
+  "notes": "Only one audio product on the official store."
+}

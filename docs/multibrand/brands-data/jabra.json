@@ -1,0 +1,629 @@
+{
+  "id": "jabra",
+  "displayName": "Jabra",
+  "accentHex": "#FFD100",
+  "bluetoothCompanyIDs": [
+    "0x0067"
+  ],
+  "usbVendorIDs": [
+    "0x0B0E"
+  ],
+  "nameMarkers": [
+    "jabra"
+  ],
+  "companionApp": {
+    "name": "Jabra Sound+",
+    "ios": "https://apps.apple.com/us/app/jabra-sound/id1320805565",
+    "android": "https://play.google.com/store/apps/details?id=com.jabra.moments",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "ANC (Active Noise Cancellation)",
+      "tr": "ANC (Aktif Gürültü Önleme)",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "HearThrough",
+      "tr": "HearThrough",
+      "trSource": "official"
+    },
+    "adaptive": null,
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": "https://developer.jabra.com/legal/license-agreement",
+    "note": "Jabra/GN Audio publishes developer SDKs (developer.jabra.com), but they are proprietary: GN Audio grants a nonexclusive, nontransferable, revocable license only for use with GN Audio products, forbids modification/derivative works and forbids reverse engineering. That is not a public, freely licensed protocol spec, so the value is false."
+  },
+  "pairingMode": {
+    "en": "With the earbuds powered on, press and hold the Left and Right buttons together for 3 seconds until the earbud LED flashes blue, then select the headset in your phone's Bluetooth settings.",
+    "tr": "Kulaklık LED'i mavi renkte yanıp sönünceye kadar Sol ve Sağ düğmeleri aynı anda 3 saniye basılı tutun. Eşleştirmeyi tamamlamak için telefonunuzun Bluetooth ayarlarına gidin ve bulunan cihazlar listesinden kulaklığı seçin.",
+    "source": "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/User-Manuals/RevA/Jabra-Elite-5-User-Manual_EN_English_RevB_TCO.pdf"
+  },
+  "multipointHowTo": {
+    "en": "There is no multipoint switch. Pair each device separately using the normal pairing process; the headset then stays connected to two devices at once. On Elite 5, after pairing both phones, select the Jabra Elite 5 again in the first phone's Bluetooth settings to complete multipoint pairing.",
+    "tr": "İki cihaz ile eşleştirmek için normal eşleştirme işlemini her cihaz için ayrı ayrı uygulayın. Elite 5'te her iki telefonla eşleştirdikten sonra işlemi tamamlamak için ilk mobil cihazda Bluetooth ayarlarından Jabra Elite 5'i tekrar seçmeniz gerekir.",
+    "source": "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/User-Manuals/RevA/Jabra-Elite-5-User-Manual_TR_Turkish_RevA.pdf"
+  },
+  "models": [
+    {
+      "id": "jabra-elite-10-gen-2",
+      "name": "Jabra Elite 10 Gen 2",
+      "btNamePatterns": [
+        "jabra elite 10 gen 2"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 27,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Left button when not on a call to switch between HearThrough and ANC. To add Off as a sound mode option, go to Headset settings > General in the Jabra Sound+ app and select the HearThrough, ANC & Off option.",
+          "tr": "Görüşme yapmadığınız bir sırada Sol düğmeye basın: HearThrough ile ANC arasında geçiş. Off (Kapalı) seçeneğini Ses modu seçeneklerine dahil etmek için Jabra Sound+ uygulamasında Headset settings > General (Kulaklık ayarları > Genel) konumuna gidin ve HearThrough, ANC & Off (HearThrough, ANC ve Kapalı) seçeneğini belirleyin."
+        },
+        "pairing": {
+          "en": "Wear the earbuds and press and hold the Left and Right buttons simultaneously (3 sec) until you hear the pairing notification. Alternatively, with the earbuds in the Smart Case, press and hold the Smart Case button for 3 seconds until the LED flashes blue.",
+          "tr": "Kulaklıkları takın ve eşleştirme bildirimini duyana kadar Sol ile Sağ düğmeleri aynı anda basılı tutun (3 saniye). Alternatif olarak, eşleştirme moduna girmek için Akıllı kutu düğmesini 3 saniye boyunca basılı tutun; LED mavi renkte yanıp sönecektir."
+        }
+      },
+      "sources": [
+        "https://www.jabra.com/supportpages/jabra-elite-10-gen-2",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10-Gen2/User-Manuals/RevD/Jabra-Elite10-Gen2-User-Manual_EN_English_RevD.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10-Gen2/User-Manuals/RevD/Jabra-Elite10-Gen2-User-Manual_TR_Turkish_RevD.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10-Gen2/Technical-specifications/RevA/EN-Jabra-Elite-10-G2-Tech-Specs-A4-WEB-240524.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10-Gen2/Technical-specifications/RevA/TR-Jabra-Elite-10-G2-Tech-Specs-A4-WEB-240524.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10-Gen2/Datasheets/RevB/EN-Jabra-Elite-10-Gen-2-Data-sheet-A4-180225_WEB.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-8-active-gen-2",
+      "name": "Jabra Elite 8 Active Gen 2",
+      "btNamePatterns": [
+        "jabra elite 8 active gen 2"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 32,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Left button when not on a call to switch between HearThrough and ANC. To add Off as a sound mode option, go to Headset settings > General in the Jabra Sound+ app and select the HearThrough, ANC & Off option.",
+          "tr": "Görüşme yapmadığınız bir sırada Sol düğmeye basın: HearThrough ile ANC arasında geçiş. Off (Kapalı) seçeneğini Ses modu seçeneklerine dahil etmek için Jabra Sound+ uygulamasında Headset settings>General (Kulaklık ayarları>Genel) konumuna gidin ve HearThrough, ANC & Off (HearThrough, ANC ve Kapalı) seçeneğini belirleyin."
+        },
+        "pairing": {
+          "en": "Wear the earbuds and press and hold the Left and Right buttons simultaneously (3 sec) until you hear the pairing notification, then follow the voice-guided pairing instructions.",
+          "tr": "Kulaklıkları takın ve eşleştirme bildirimini duyana kadar Sol ile Sağ düğmeleri aynı anda basılı tutun (3 saniye). Kulaklıklar artık eşleştirmeye hazır olacak."
+        }
+      },
+      "sources": [
+        "https://www.jabra.com/en-sg/supportpages/jabra-elite-8-active-gen-2",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-8-Active-Gen2/User-Manuals/RevD/Jabra-Elite8-Active-Gen2-User-Manual_EN_English_RevD.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-8-Active-Gen2/User-Manuals/RevD/Jabra-Elite8-Active-Gen2-User-Manual_TR_Turkish_RevD.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-8-Active-Gen2/Technical-specifications/RevA/EN-Jabra-Elite-8-Active-G2-Tech-Specs-A4-WEB-240524.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-8-Active-Gen2/Datasheets/RevB/EN-Jabra-Elite-8-Active-Gen-2-Data-sheet-A4-180225_WEB.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-5",
+      "name": "Jabra Elite 5",
+      "btNamePatterns": [
+        "jabra elite 5"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX"
+      ],
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 28,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Left button when not on a call to cycle between HearThrough, ANC and Off.",
+          "tr": "Görüşme yapmadığınız bir sırada Sol düğmeye basın: HearThrough, ANC ve Kapalı arasında geçiş."
+        },
+        "pairing": {
+          "en": "Press and hold (3 sec) the Left and Right buttons simultaneously until the earbud LED flashes blue, then select the Jabra Elite 5 in your phone's Bluetooth settings.",
+          "tr": "Kulaklık LED'i mavi renkte yanıp sönünceye kadar Sol ve Sağ düğmeleri aynı anda 3 saniye basılı tutun. Eşleştirmeyi tamamlamak için telefonunuzun Bluetooth ayarlarına gidin ve bulunan cihazlar listesinden Jabra Elite 5'i seçin."
+        },
+        "multipoint": {
+          "en": "To pair with two phones, use the normal pairing process separately for each phone. After pairing to both phones, select the Jabra Elite 5 again on the first mobile device in the Bluetooth settings to complete the multipoint pairing.",
+          "tr": "İki telefon ile eşleştirmek için, normal eşleştirme işlemini her telefon için ayrı ayrı uygulayın. Her iki telefonla eşleştirdikten sonra işlemi tamamlamak için ilk mobil cihazda Bluetooth ayarlarından Jabra Elite 5'i tekrar seçmeniz gerekir."
+        }
+      },
+      "sources": [
+        "https://www.jabra.com/en-gb/supportpages/jabra-elite-5",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/User-Manuals/RevA/Jabra-Elite-5-User-Manual_EN_English_RevB_TCO.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/User-Manuals/RevA/Jabra-Elite-5-User-Manual_TR_Turkish_RevA.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/Technical-specifications/RevA/EN-Jabra-Elite-5-Tech-sheet-A4-Web-200622.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/Datasheets/RevA/EN-Jabra-Elite-5-Data-sheet-A4-WEB-150822.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-4",
+      "name": "Jabra Elite 4",
+      "btNamePatterns": [
+        "jabra elite 4"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": 5.5,
+      "caseHours": 22,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Left button when not on a call to cycle between ANC and HearThrough.",
+          "tr": "Görüşme yapmadığınız bir sırada Sol düğmeye basın: ANC ve HearThrough arasında geçiş."
+        },
+        "pairing": {
+          "en": "Press and hold (3 sec) the Left and Right buttons simultaneously until the earbud LED flashes blue, then select the Jabra Elite 4 in your smartphone's Bluetooth settings.",
+          "tr": "Kulaklık LED'i mavi renkte yanıp sönünceye kadar Sol ve Sağ düğmeleri aynı anda 3 saniye basılı tutun. Eşleştirmeyi tamamlamak için akıllı telefonunuzun Bluetooth ayarlarına gidin ve bulunan cihazlar listesinden Jabra Elite 4'ü seçin."
+        }
+      },
+      "sources": [
+        "https://www.jabra.com/supportpages/jabra-elite-4",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-4/User-Manuals/RevC/Jabra-Elite-4-User-Manual_EN_English_RevC.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-4/User-Manuals/RevC/Jabra-Elite-4-User-Manual_TR_Turkish_RevC.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-4/Technical-specifications/RevA/EN-Jabra-Elite-4-tech-sheets-070323-Web.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-4/Datasheets/RevB/EN-Jabra-Elite-4-Data-Sheet-A4-231123-WEB.pdf"
+      ]
+    },
+    {
+      "id": "jabra-evolve2-85",
+      "name": "Jabra Evolve2 85",
+      "btNamePatterns": [
+        "jabra evolve2 85"
+      ],
+      "form": "overEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 32,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Sound modes button (left earcup) to cycle between the sound modes ANC, Off and HearThrough.",
+          "tr": "Ses modları düğmesine basın: Ses modları arasında geçiş yapma: ANC, Kapalı, HearThrough."
+        },
+        "pairing": {
+          "en": "Slide the On/Off switch to the Bluetooth position and hold it there until the LED flashes blue and you hear an announcement in the headset, then select the Jabra Evolve2 85 in your smartphone's Bluetooth menu.",
+          "tr": "Açma/Kapama şalterini Bluetooth konumuna getirin ve LED mavi renkte yanıp sönene ve kulaklıkta bildirim duyana kadar bu konumda tutun. Akıllı telefonunuzun Bluetooth menüsüne gidin ve bulunan cihazlar listesinden Evolve2 85'i seçin."
+        },
+        "multipoint": {
+          "en": "The headset can be paired to up to eight Bluetooth devices and connected to two at once. To pair to two Bluetooth devices, use the normal pairing process separately for each device.",
+          "tr": "Sekiz adet Bluetooth cihaz ile eşleştirilebilen kulaklık, aynı anda 2 adet Bluetooth cihaza bağlı olabilir. İki Bluetooth cihaz ile eşleştirmek için, normal eşleştirme işlemini her Bluetooth cihaz için ayrı ayrı uygulayın."
+        }
+      },
+      "sources": [
+        "https://www.jabra.com/supportpages/jabra-evolve2-85",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-85/User-Manuals/RevI/Jabra-Evolve2-85-User-manual_EN_English_RevI.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-85/User-Manuals/RevI/Jabra-Evolve2-85-User-manual_TR_Turkish_RevI.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-85/Technical-specifications/RevE/EN-Jabra-Evolve2-85-Techsheet-A4-WEB-270624.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-85h",
+      "name": "Jabra Elite 85h",
+      "btNamePatterns": [
+        "jabra elite 85h"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 36,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-85h/Technical-specifications/RevE/Jabra-Elite-85h-Techsheet-A4-WEB.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-documentation/Jabra-elite-85H/User-Manuals/RevC/Jabra-Elite-85h-User-Manual_EN_English_revC.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-85t",
+      "name": "Jabra Elite 85t",
+      "btNamePatterns": [
+        "jabra elite 85t"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 5.5,
+      "caseHours": 25,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-85t/Standard/Technical-specifications/RevD/Jabra-Elite-85t-Tech-sheet-A4-EN-Web-310321.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-85t/User-Manuals/RevC/Jabra-Elite-85t-User-Manual_EN_English_RevC.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-75t",
+      "name": "Jabra Elite 75t",
+      "btNamePatterns": [
+        "jabra elite 75t"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 7.5,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-75t/Standard/Technical-specifications/RevB/Jabra-Elite-75t-Techsheet-A4-130520.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-75t/User-Manuals/RevB/Jabra-Elite-75t-WLC-User-Manual_ANC_EN_English_RevB.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-active-75t",
+      "name": "Jabra Elite Active 75t",
+      "btNamePatterns": [
+        "jabra elite active 75t"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-Active-75t/Standard/Technical-specifications/RevC/Jabra-Elite-Active-75t-Techspec-A4-MySound-Screen-270220.pdf"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "jabra-elite-7-pro",
+      "name": "Jabra Elite 7 Pro",
+      "btNamePatterns": [
+        "jabra elite 7 pro"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-7-Pro/User-Manuals/RevA/Jabra-Elite7-Pro-User-Manual_EN_English_RevA.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-7-Pro/Standard/Technical-specifications/RevC/EN-Jabra-Elite-7-Pro-Tech-sheet-A4-Web-070222.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-7-active",
+      "name": "Jabra Elite 7 Active",
+      "btNamePatterns": [
+        "jabra elite 7 active"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-7-Active/Standard/Technical-specifications/RevB/Elite-7-Active-Tech-sheet-A4-Print-231121.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-3",
+      "name": "Jabra Elite 3",
+      "btNamePatterns": [
+        "jabra elite 3"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-3/Technical-specifications/RevB/EN-Jabra-Elite-3-Tech-Specs-A4-Web-090222.pdf",
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-3/Datasheets/RevB/EN-Jabra-Elite-3-Data-Sheet-A4-Web-041121.pdf"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "jabra-elite-4-active",
+      "name": "Jabra Elite 4 Active",
+      "btNamePatterns": [
+        "jabra elite 4 active"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-4-Active/Technical-specifications/RevA/tech_specs,-d-,jabra_elite_4_active,-d-,en-us,-d-,20211112.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-10",
+      "name": "Jabra Elite 10",
+      "btNamePatterns": [
+        "jabra elite 10"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 27,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10/Datasheets/RevA/EN-Jabra-Elite-10-Data-sheet-A4-WEB-090823.pdf"
+      ]
+    },
+    {
+      "id": "jabra-elite-8-active",
+      "name": "Jabra Elite 8 Active",
+      "btNamePatterns": [
+        "jabra elite 8 active"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 32,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-8-Active/Technical-specifications/RevA/EN-Jabra-Elite-8-Active-Tech-Sheet-A4-Web-160823.pdf"
+      ]
+    },
+    {
+      "id": "jabra-evolve2-75",
+      "name": "Jabra Evolve2 75",
+      "btNamePatterns": [
+        "jabra evolve2 75"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 33,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-75/Technical-specifications/RevD/Jabra-Evolve2-75-Tech-Spechs-230924.pdf"
+      ]
+    },
+    {
+      "id": "jabra-evolve2-65",
+      "name": "Jabra Evolve2 65",
+      "btNamePatterns": [
+        "jabra evolve2 65"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 37,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-65/Technical-specifications/RevD/EN-Jabra-Evolve2-65-Techsheet-A4-291021_WEB.pdf"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "jabra-evolve2-65-flex",
+      "name": "Jabra Evolve2 65 Flex",
+      "btNamePatterns": [
+        "jabra evolve2 65 flex"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-65-Flex/User-Manuals/RevD/Jabra-Evolve2-65-Flex_User-Manual_EN_English_RevD.pdf"
+      ]
+    },
+    {
+      "id": "jabra-evolve2-55",
+      "name": "Jabra Evolve2 55",
+      "btNamePatterns": [
+        "jabra evolve2 55"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-55/Technical-specifications/RevC/Jabra-Evolve2-55-Tech-Spechs-230924.pdf"
+      ]
+    },
+    {
+      "id": "jabra-evolve2-buds",
+      "name": "Jabra Evolve2 Buds",
+      "btNamePatterns": [
+        "jabra evolve2 buds"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 33,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-Buds/User-Manuals/RevC/Jabra-Evolve2-Buds-User-Manual_EN_English_RevD_TCO.pdf"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://developer.jabra.com/",
+    "https://developer.jabra.com/sdks-and-tools",
+    "https://developer.jabra.com/legal/license-agreement",
+    "https://developer.jabra.com/sdks-and-tools/javascript/transport-mode",
+    "https://www.jabra.com/supportpages/jabra-elite-10-gen-2",
+    "https://www.jabra.com/en-sg/supportpages/jabra-elite-8-active-gen-2",
+    "https://www.jabra.com/en-gb/supportpages/jabra-elite-5",
+    "https://www.jabra.com/supportpages/jabra-elite-4",
+    "https://www.jabra.com/supportpages/jabra-evolve2-65",
+    "https://www.jabra.com/supportpages/jabra-evolve2-85",
+    "https://apps.apple.com/us/app/jabra-sound/id1320805565",
+    "https://play.google.com/store/apps/details?id=com.jabra.moments",
+    "https://apps.apple.com/us/app/id6464466113",
+    "https://play.google.com/store/apps/details?id=com.jabra.plus",
+    "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/User-Manuals/RevA/Jabra-Elite-5-User-Manual_EN_English_RevB_TCO.pdf",
+    "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-5/User-Manuals/RevA/Jabra-Elite-5-User-Manual_TR_Turkish_RevA.pdf",
+    "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Elite-10-Gen2/Technical-specifications/RevA/TR-Jabra-Elite-10-G2-Tech-Specs-A4-WEB-240524.pdf",
+    "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-65/User-Manuals/RevF/Jabra-Evolve2-65_User-Manual_EN_English_RevF.pdf",
+    "https://www.jabra.com/_/media/Jabra_VXi_Product-Documentation/Jabra-Evolve2-65/Technical-specifications/RevE/EN-Jabra-Evolve2-65-Techsheet-A4-020424-WEB.pdf"
+  ],
+  "notes": "Company IDs: 0x0067 is listed in the Bluetooth SIG assigned numbers as 'GN Hearing' (historically GN Netcom, the Jabra parent), so it is the primary ID. 0x0089 'GN Hearing A/S' also belongs to GN but is likely the hearing-aid side (ReSound); it is left out to avoid false matches. USB VID 0x0B0E = 2830 decimal; the Jabra developer docs (WebHID transport-mode page) state 'all Jabra devices (vendor ID 2830)'. accentHex #FFD100 is the Jabra yellow used on jabra.com UI banners. Terms: Jabra has no separate user-selectable adaptive mode. 'Adaptive Hybrid ANC' (Elite 8 Active Gen 2) and 'Advanced ANC' (Elite 10 Gen 2; TR 'Gelişmiş ANC') adapt automatically inside ANC, so terms.adaptive is null and 'adaptive' is not in any modes list. Model-specific ambient names: 'Natural HearThrough' (TR official 'Doğal HearThrough') on Elite 10 Gen 2 and Elite 8 Active Gen 2; Elite 5 tech sheet uses 'Adjustable HearThrough' / 'Ayarlanabilir Aktif Gürültü Önleme' for ANC. All Turkish button steps are copied from the official TR manuals (trSource official); brand-level pairingMode/multipointHowTo TR are condensed from the official Elite 5 TR manual. Off mode: on Elite 10 Gen 2 and Elite 8 Active Gen 2, Off is only in the Left-button cycle after enabling 'HearThrough, ANC & Off' in Jabra Sound+. The Elite 4 manual documents only an ANC/HearThrough cycle, so 'off' is not listed for Elite 4. Codecs: 'LC3' on Elite 10 Gen 2 / 8 Active Gen 2 comes from the LE Audio spec (manual: LE Audio on Android 15+ and Windows 11 22H2+); 'aptX' = Qualcomm aptX. Battery is with ANC on; with ANC off: Elite 10 Gen 2 8 h / 36 h, Elite 8 Active Gen 2 14 h / 56 h, Elite 5 36 h total, Elite 4 7 h / 28 h, Evolve2 85 37 h. Multipoint: the Elite 10 Gen 2, Elite 8 Active Gen 2 and Elite 4 manuals have no multipoint how-to section; the tech sheets/data sheets only say 'stay connected to two devices at the same time', so buttonSteps.multipoint is omitted for those models. wearDetection: Elite 4 official docs do not mention auto-pause or wear sensors, so it is null. Google Fast Pair: official spec/data sheets say Fast Pair (Android 6.0+) and Microsoft Swift Pair for Elite 10 Gen 2, 8 Active Gen 2, 5 and 4; the Evolve2 85 docs do not mention it (null). Pairing list size: Elite 10 Gen 2 up to 10, Elite 5/4 up to 6, Evolve2 85 up to 8. Evolve2: these are enterprise/office headsets. Evolve2 85 is included because it has consumer-relevant ANC/HearThrough and is sold at retail; it is also used with the Jabra Link 380/390 USB dongle. Desktop app is Jabra Direct (Windows/macOS), not Jabra Sound+, and the current jabra.com Evolve2 support pages now link the newer 'Jabra Plus' app (iOS id6464466113, Android com.jabra.plus). Evolve2 65 is not included: its tech sheet lists ANC 'N/A' (noise-isolating only) and codec SBC only, so it has no listening modes to control. companionApp.mac is null because no Mac app exists for the Elite range (Jabra Direct for macOS targets Evolve/enterprise devices). Not verified: news reports say GN announced in June 2024 that Jabra would exit consumer earbuds (Elite/Talk) while supporting existing products for several years, but no jabra.com/gn.com page confirming this was found, so it is not stated as fact."
+}

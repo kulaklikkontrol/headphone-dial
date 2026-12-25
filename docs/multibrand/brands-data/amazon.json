@@ -1,0 +1,65 @@
+{
+  "id": "amazon",
+  "displayName": "Amazon (Echo Buds)",
+  "accentHex": "#FF9900",
+  "bluetoothCompanyIDs": [
+    "0x0171"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "echo buds"
+  ],
+  "companionApp": {
+    "name": "Alexa",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "amazon-echo-buds-2023",
+      "name": "Echo Buds (2023)",
+      "btNamePatterns": [
+        "echo buds"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://press.aboutamazon.com/2023/5/amazon-introduces-four-all-new-echo-devices-sales-of-alexa-enabled-devices-surpass-half-a-billion"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://press.aboutamazon.com/2021/4/amazon-introduces-all-new-echo-buds-smaller-lighter-even-better-sound-just-119-99",
+    "https://press.aboutamazon.com/2023/5/amazon-introduces-four-all-new-echo-devices-sales-of-alexa-enabled-devices-surpass-half-a-billion"
+  ],
+  "notes": "Both generations may advertise the same \"Echo Buds\" name; needs a device check."
+}

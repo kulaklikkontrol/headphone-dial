@@ -1,0 +1,193 @@
+{
+  "id": "qcy",
+  "displayName": "QCY",
+  "accentHex": "#E60012",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "melobuds"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "qcy-melobuds-n70",
+      "name": "QCY MeloBuds N70",
+      "btNamePatterns": [
+        "qcy melobuds n70"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.qcy.com/products/qcy-melobuds-n70"
+      ]
+    },
+    {
+      "id": "qcy-melobuds-n65",
+      "name": "QCY MeloBuds N65",
+      "btNamePatterns": [
+        "qcy melobuds n65"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.qcy.com/products/melobuds-n65"
+      ]
+    },
+    {
+      "id": "qcy-melobuds-n60",
+      "name": "QCY MeloBuds N60",
+      "btNamePatterns": [
+        "qcy melobuds n60"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.qcy.com/products/qcy-melobuds-n60"
+      ]
+    },
+    {
+      "id": "qcy-melobuds-n50",
+      "name": "QCY MeloBuds N50",
+      "btNamePatterns": [
+        "qcy melobuds n50"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.qcy.com/products/qcy-melobuds-n50"
+      ]
+    },
+    {
+      "id": "qcy-melobuds-a30",
+      "name": "QCY MeloBuds A30",
+      "btNamePatterns": [
+        "qcy melobuds a30"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.qcy.com/products/melobuds-a30"
+      ]
+    },
+    {
+      "id": "qcy-melobuds-pro",
+      "name": "QCY MeloBuds Pro",
+      "btNamePatterns": [
+        "qcy melobuds pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.qcy.com/products/qcy-melobuds-pro"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.qcy.com/products/melobuds-a30",
+    "https://www.qcy.com/products/melobuds-n65",
+    "https://www.qcy.com/products/qcy-melobuds-n50",
+    "https://www.qcy.com/products/qcy-melobuds-n60",
+    "https://www.qcy.com/products/qcy-melobuds-n70",
+    "https://www.qcy.com/products/qcy-melobuds-pro"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,579 @@
+{
+  "id": "bose",
+  "displayName": "Bose",
+  "accentHex": "#1A1A1A",
+  "bluetoothCompanyIDs": [
+    "0x009E"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "bose",
+    "quietcomfort",
+    "qc ultra",
+    "qcii earbuds"
+  ],
+  "companionApp": {
+    "name": "Bose app",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Quiet",
+      "tr": "Sessiz",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Aware",
+      "tr": "Farkında",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Immersion",
+        "tr": "Sürükleyici",
+        "trSource": "translation",
+        "note": "QC Ultra mode: noise cancellation with Bose Immersive Audio (spatial)."
+      },
+      {
+        "en": "Cinema",
+        "tr": "Sinema",
+        "trSource": "translation",
+        "note": "QC Ultra 2nd Gen headphones/earbuds preset mode."
+      },
+      {
+        "en": "ActiveSense",
+        "tr": "ActiveSense",
+        "trSource": "translation",
+        "note": "Feature inside Aware mode that adds noise cancellation on sudden loud sounds (Ultra models, QC Earbuds II); not a separate mode."
+      },
+      {
+        "en": "Conversation mode",
+        "tr": "Konuşma modu",
+        "trSource": "translation",
+        "note": "NC 700: press and hold the Noise Control button for 1 s to pause audio and allow full awareness."
+      },
+      {
+        "en": "Custom modes",
+        "tr": "Özel modlar",
+        "trSource": "translation",
+        "note": "User-created modes in the Bose app (noise cancellation level, wind block etc.)."
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı",
+      "note": "Off ANC setting listed only on QC Ultra Headphones (2nd Gen)."
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public spec of the Bose headphone control protocol. Ultra models officially support Google Fast Pair (Android 6.0+), whose public spec is https://developers.google.com/nearby/fast-pair (pairing only, not mode control)."
+  },
+  "pairingMode": {
+    "en": "Headphones: press and hold the Power/Bluetooth button (QC45/QC Headphones: slide and hold the switch for 3 s) until the light blinks blue. Earbuds: with the earbuds in the open case, press and hold the case button until the light slowly blinks blue.",
+    "tr": "Kulaklık: ışık mavi yanıp sönene kadar Güç/Bluetooth düğmesini basılı tutun (QC45/QC Headphones: anahtarı kaydırıp 3 sn tutun). Kulakiçi: kulakiçleri kapağı açık kutudayken ışık yavaşça mavi yanıp sönene kadar kutu düğmesini basılı tutun.",
+    "trSource": "translation",
+    "source": "https://assets.bosecreative.com/m/25e14a61f0feef02/original/897194_OG_QCUH2-HEADPHONEARN_EN.pdf"
+  },
+  "multipointHowTo": {
+    "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+    "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz.",
+    "trSource": "translation",
+    "source": "https://assets.bosecreative.com/m/25e14a61f0feef02/original/897194_OG_QCUH2-HEADPHONEARN_EN.pdf"
+  },
+  "models": [
+    {
+      "id": "bose-qc-ultra-headphones-2nd-gen",
+      "name": "QuietComfort Ultra Headphones (2nd Gen)",
+      "btNamePatterns": [
+        "bose qc ultra 2 hp",
+        "qc ultra 2 hp"
+      ],
+      "form": "overEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Immersion",
+        "extra:Cinema"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the Multi-function button; a voice prompt announces each mode in turn, then release when you hear the one you want.",
+          "tr": "Çok işlevli düğmeyi basılı tutun; sesli uyarı modları sırayla duyurur, istediğiniz modu duyunca düğmeyi bırakın."
+        },
+        "pairing": {
+          "en": "With the headphones on, press and hold the Power/Bluetooth button until the status light pulses blue and you hear \"Ready to connect\".",
+          "tr": "Kulaklık takılıyken, durum ışığı mavi renkte yanıp sönene ve \"Ready to connect\" uyarısını duyana kadar Güç/Bluetooth düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+          "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz."
+        }
+      },
+      "sources": [
+        "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html",
+        "https://assets.bosecreative.com/m/25e14a61f0feef02/original/897194_OG_QCUH2-HEADPHONEARN_EN.pdf",
+        "https://www.bose.com/pressroom/bose-unveils-the-next-generation-of-the-quietcomfort-ultra-headphones"
+      ]
+    },
+    {
+      "id": "bose-qc-ultra-headphones",
+      "name": "QuietComfort Ultra Headphones",
+      "btNamePatterns": [
+        "bose qc ultra headphones",
+        "qc ultra headphones"
+      ],
+      "form": "overEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:Immersion"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 24,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the Multi-function button; a voice prompt announces each mode in turn, then release when you hear the one you want.",
+          "tr": "Çok işlevli düğmeyi basılı tutun; sesli uyarı modları sırayla duyurur, istediğiniz modu duyunca düğmeyi bırakın."
+        },
+        "pairing": {
+          "en": "With the headphones on, press and hold the Power/Bluetooth button until the status light pulses blue and you hear \"Ready to connect\".",
+          "tr": "Kulaklık takılıyken, durum ışığı mavi renkte yanıp sönene ve \"Ready to connect\" uyarısını duyana kadar Güç/Bluetooth düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+          "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz."
+        }
+      },
+      "sources": [
+        "https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones/QCUH-HEADPHONEARN.html",
+        "https://assets.bosecreative.com/m/8f024ac3c0159c1/original/884885_OG_QCUH-HEADPHONEARN_en.pdf",
+        "https://www.bose.com/pressroom/bose-announces-new-quietcomfort-ultra-headphones-and-earbuds"
+      ]
+    },
+    {
+      "id": "bose-qc-ultra-earbuds-2nd-gen",
+      "name": "QuietComfort Ultra Earbuds (2nd Gen)",
+      "btNamePatterns": [
+        "bose qc ultra 2 earbuds",
+        "qc ultra 2 earbuds"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:Immersion",
+        "extra:Cinema"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Set Modes as the touch-and-hold shortcut in the Bose app, then touch and hold an earbud to cycle through your favorite modes.",
+          "tr": "Bose uygulamasında dokun-ve-basılı-tut kısayolunu Modlar olarak ayarlayın, ardından favori modlar arasında geçmek için bir kulakiçine dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "With the earbuds in the open case, press and hold the button on the back of the case until the status light slowly blinks blue.",
+          "tr": "Kulakiçleri kapağı açık şarj kutusundayken, durum ışığı yavaşça mavi yanıp sönene kadar kutunun arkasındaki düğmeyi basılı tutun."
+        },
+        "multipoint": {
+          "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+          "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz."
+        }
+      },
+      "sources": [
+        "https://www.bose.com/p/earbuds/bose-quietcomfort-ultra-earbuds-2nd-gen/QCUE2-HEADPHONEIN.html",
+        "https://assets.bosecreative.com/m/36b7ddda21b6edfd/original/898447_OG_QCUE2-HEADPHONEIN_EN.pdf",
+        "https://www.bose.com/pressroom/bose-announces-the-quietcomfort-ultra-earbuds-2nd-gen"
+      ]
+    },
+    {
+      "id": "bose-qc-ultra-earbuds",
+      "name": "QuietComfort Ultra Earbuds",
+      "btNamePatterns": [
+        "bose qc ultra earbuds",
+        "qc ultra earbuds"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:Immersion"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Set Modes as the touch-and-hold shortcut in the Bose app, then touch and hold an earbud to cycle through your favorite modes.",
+          "tr": "Bose uygulamasında dokun-ve-basılı-tut kısayolunu Modlar olarak ayarlayın, ardından favori modlar arasında geçmek için bir kulakiçine dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "With the earbuds in the open case, press and hold the button on the back of the case until the status light slowly blinks blue.",
+          "tr": "Kulakiçleri kapağı açık şarj kutusundayken, durum ışığı yavaşça mavi yanıp sönene kadar kutunun arkasındaki düğmeyi basılı tutun."
+        },
+        "multipoint": {
+          "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+          "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz."
+        }
+      },
+      "sources": [
+        "https://www.bose.co.uk/p/earbuds/bose-quietcomfort-ultra-earbuds/QCUE-HEADPHONEIN.html",
+        "https://assets.bosecreative.com/m/51931c9822b3f4f4/original/885502_OG_QCUE-HEADPHONEIN_ml.pdf",
+        "https://www.bose.com/pressroom/bose-announces-new-quietcomfort-ultra-headphones-and-earbuds"
+      ]
+    },
+    {
+      "id": "bose-qc-headphones",
+      "name": "QuietComfort Headphones",
+      "btNamePatterns": [
+        "bose qc headphones",
+        "qc headphones"
+      ],
+      "form": "overEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": false,
+      "batteryHours": 24,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Action button to switch between your modes; a voice prompt announces the mode.",
+          "tr": "Modlar arasında geçmek için Eylem düğmesine basın; sesli uyarı seçilen modu duyurur."
+        },
+        "pairing": {
+          "en": "Slide the Power/Bluetooth switch to the Bluetooth position and hold it for 3 seconds until you hear \"Ready to connect\" and the light blinks blue.",
+          "tr": "Güç/Bluetooth anahtarını Bluetooth konumuna kaydırıp \"Ready to connect\" uyarısını duyana ve ışık mavi yanıp sönene kadar 3 saniye tutun."
+        },
+        "multipoint": {
+          "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+          "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz."
+        }
+      },
+      "sources": [
+        "https://www.bose.com/p/headphones/quietcomfort-acoustic-noise-cancelling-headphones/QC-HEADPHONEARN.html",
+        "https://assets.bosecreative.com/m/4579082941b4e207/original/885443_OG_QC-HEADPHONEARN_en.pdf",
+        "https://www.bose.com/pressroom/bose-announces-new-quietcomfort-ultra-headphones-and-earbuds"
+      ]
+    },
+    {
+      "id": "bose-qc45",
+      "name": "QuietComfort 45",
+      "btNamePatterns": [
+        "bose quietcomfort 45",
+        "quietcomfort 45",
+        "bose qc45",
+        "qc45"
+      ],
+      "form": "overEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 24,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Action button to switch between your modes; a voice prompt announces the mode.",
+          "tr": "Modlar arasında geçmek için Eylem düğmesine basın; sesli uyarı seçilen modu duyurur."
+        },
+        "pairing": {
+          "en": "Slide the Power/Bluetooth switch to the Bluetooth position and hold it for 3 seconds until you hear \"Ready to connect\" and the light blinks blue.",
+          "tr": "Güç/Bluetooth anahtarını Bluetooth konumuna kaydırıp \"Ready to connect\" uyarısını duyana ve ışık mavi yanıp sönene kadar 3 saniye tutun."
+        },
+        "multipoint": {
+          "en": "Multipoint is on by default; manage or turn it off in the Bose app under Settings.",
+          "tr": "Çoklu bağlantı varsayılan olarak açıktır; Bose uygulamasında Ayarlar bölümünden yönetebilir veya kapatabilirsiniz."
+        }
+      },
+      "sources": [
+        "https://www.bose.com/p/headphones/bose-quietcomfort-45-headphones/QC45-HEADPHONEARN.html",
+        "https://assets.bosecreative.com/m/59a9456630858ca6/original/869288_og_quietcomfort-45_ml.pdf",
+        "https://www.bose.com/pressroom/bose-introduces-quietcomfort-45"
+      ]
+    },
+    {
+      "id": "bose-nc700",
+      "name": "Bose Noise Cancelling Headphones 700",
+      "btNamePatterns": [
+        "bose nc headphones 700",
+        "nc headphones 700",
+        "bose nc 700"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:Conversation mode"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": false,
+      "batteryHours": 20,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and release the Noise Control button to cycle through your three noise cancellation favorites (default: full, some awareness, full transparency).",
+          "tr": "Üç gürültü engelleme favoriniz arasında geçmek için Gürültü Kontrol düğmesine basıp bırakın (varsayılan: tam engelleme, kısmi farkındalık, tam şeffaflık)."
+        },
+        "pairing": {
+          "en": "Press and hold the Power/Bluetooth button until you hear \"Ready to connect another device\" and the light slowly pulses blue.",
+          "tr": "\"Ready to connect another device\" uyarısını duyana ve ışık yavaşça mavi yanıp sönene kadar Güç/Bluetooth düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair a second device with the same steps; two devices can be connected at once and up to eight are remembered.",
+          "tr": "İkinci cihazı aynı adımlarla eşleştirin; aynı anda iki cihaz bağlanabilir, sekize kadar cihaz hatırlanır."
+        }
+      },
+      "sources": [
+        "https://assets.bosecreative.com/m/49261efac1f18f33/original/827452_OG_NC700-HEADPHONEARN_enUS.pdf"
+      ]
+    },
+    {
+      "id": "bose-qc-earbuds-ii",
+      "name": "QuietComfort Earbuds II",
+      "btNamePatterns": [
+        "bose qcii earbuds",
+        "qcii earbuds"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Set Modes as the touch-and-hold shortcut in the Bose app, then touch and hold an earbud to cycle through your favorite modes.",
+          "tr": "Bose uygulamasında dokun-ve-basılı-tut kısayolunu Modlar olarak ayarlayın, ardından favori modlar arasında geçmek için bir kulakiçine dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "With the earbuds in the open case, press and hold the button on the back of the case until the status light slowly blinks blue.",
+          "tr": "Kulakiçleri kapağı açık şarj kutusundayken, durum ışığı yavaşça mavi yanıp sönene kadar kutunun arkasındaki düğmeyi basılı tutun."
+        }
+      },
+      "sources": [
+        "https://assets.bosecreative.com/m/745107c24879581d/original/875097_og_bose-quietcomfort-earbuds-ii_ml.pdf",
+        "https://www.bose.com/pressroom/quietcomfort-earbuds-ii"
+      ]
+    },
+    {
+      "id": "bose-qc35-ii",
+      "name": "QuietComfort 35 II",
+      "btNamePatterns": [
+        "bose qc35 ii",
+        "qc35 ii"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.bose.com/article/quietcomfort-35-ii-specifications"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "bose-qc35",
+      "name": "QuietComfort 35 (I)",
+      "btNamePatterns": [
+        "bose qc35",
+        "qc35",
+        "quietcomfort 35"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.bose.com/article/qc35-headphonearn-charging-your-headphones---ka08c000001bujtaaa"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "bose-qc-earbuds",
+      "name": "QuietComfort Earbuds (2020)",
+      "btNamePatterns": [
+        "bose qc earbuds"
+      ],
+      "form": "inEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.bose.com/pressroom/bose-introduces-quietcomfort-earbuds-and-sport-earbuds"
+      ]
+    },
+    {
+      "id": "bose-sport-earbuds",
+      "name": "Sport Earbuds",
+      "btNamePatterns": [
+        "bose sport earbuds"
+      ],
+      "form": "inEar",
+      "year": 2020,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 5,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.bose.com/pressroom/bose-introduces-quietcomfort-earbuds-and-sport-earbuds"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "bose-ultra-open-earbuds",
+      "name": "Ultra Open Earbuds",
+      "btNamePatterns": [
+        "bose ultra open earbuds",
+        "bose ultra open"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.bose.com/p/earbuds/bose-ultra-open-earbuds/ULT-HEADPHONEOPN.html"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "bose-ultra-open-earbuds-2nd-gen",
+      "name": "Ultra Open Earbuds (2nd Gen)",
+      "btNamePatterns": [
+        "bose ultra open earbuds (2nd gen)",
+        "bose ultra open 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 9,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.bose.com/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "bose-qc-sc",
+      "name": "QuietComfort SC Headphones",
+      "btNamePatterns": [
+        "bose qc sc",
+        "bose qc sc headphones"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 24,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.bose.com/p/headphones/bose-quietcomfort-sc-headphones/QCSC-HEADPHONEARN.html"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.bose.com/pressroom/bose-announces-new-quietcomfort-ultra-headphones-and-earbuds",
+    "https://assets.bosecreative.com/m/25e14a61f0feef02/original/897194_OG_QCUH2-HEADPHONEARN_EN.pdf",
+    "https://developers.google.com/nearby/fast-pair"
+  ],
+  "notes": "No official Turkish Bose manuals exist (multilingual PDFs lack TUR), so all TR text is translation. usbVendorIDs empty: no official source found for 0x05A7. accentHex is a neutral UI choice, not an official brand value. App store URLs not verified (null). Codecs: QC Ultra Headphones/Earbuds 1st gen list only aptX Adaptive (Snapdragon Sound) officially; SBC/AAC not stated on fetched pages. QC45/QC Headphones/NC700/QC Earbuds II codecs not on official pages (null). caseHours = earbuds 6 h + case 3 additional full charges (official) = 24 total (calculated). QC45 battery: 24 h at launch press release; current spec page shows 22 h. QC Headphones (2023) Bluetooth 5.1, spec 'Automatic sensors: No'. NC700 year not confirmed on an official page (null); auto-off uses motion detection, not on-head detection; noise cancelling has 11 levels (0-10) in the app. QC Earbuds II multipoint not documented in official manual/press (null). Out of scope but exists: QuietComfort Headphones (2nd Gen) (QC2G-HEADPHONEARN)."
+}

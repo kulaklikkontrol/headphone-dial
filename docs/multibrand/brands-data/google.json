@@ -1,0 +1,257 @@
+{
+  "id": "google",
+  "displayName": "Google Pixel Buds",
+  "accentHex": "#1A73E8",
+  "bluetoothCompanyIDs": [
+    "0x00E0",
+    "0x018E"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "pixel buds"
+  ],
+  "companionApp": {
+    "name": "Google Pixel Buds app",
+    "ios": null,
+    "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.wearables.maestro.companion",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise Cancellation",
+      "tr": "Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [
+      {
+        "en": "Conversation Detection",
+        "tr": "Konuşma Algılama",
+        "note": "Pixel Buds Pro and Pro 2 only: automatically switches from Noise Cancellation to Transparency and pauses media when you speak. An automatic feature, not a selectable mode. The overall feature group is called 'Active Noise Control' in Google help."
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": true,
+    "url": "https://developers.google.com/nearby/fast-pair/specifications/extensions/hearablecontrols",
+    "note": "The Google Fast Pair Service (GFPS) spec is published openly at https://developers.google.com/nearby/fast-pair. Its pages are licensed CC BY 4.0, with code samples under Apache 2.0, per the site footer. It covers pairing, Personalized Name, Battery Notifications, Audio Switch, and a 'Hearable Controls' extension. Hearable Controls defines get/set/notify of Active Noise Control state (ANC, transparent, adaptive, off). Caveats: shipping a GFPS device needs Google partner approval, model ID registration and certification, and some early-access parts may be under NDA. Google's Pixel Buds help pages do not say that Pixel Buds expose Hearable Controls. EQ, multipoint toggles, gestures and other Pixel Buds app settings are not covered by any public spec."
+  },
+  "pairingMode": {
+    "en": "Open the charging case with the earbuds inside, then press and hold the pairing button on the back of the case until the status light pulses white.",
+    "tr": "Kulaklıklar içindeyken şarj kutusunu açın, ardından durum ışığı beyaz yanıp sönene kadar kutunun arkasındaki eşleme düğmesini basılı tutun.",
+    "source": "https://support.google.com/googlepixelbuds/answer/7558528?hl=en"
+  },
+  "multipointHowTo": {
+    "en": "Multipoint is off by default. Turn it on in Settings > Connected devices > Pixel Buds settings on a Pixel phone, or in the Google Pixel Buds app under More settings > Multipoint > Use Multipoint.",
+    "tr": "Multipoint varsayılan olarak kapalıdır. Pixel telefonda Ayarlar > Bağlı cihazlar > Pixel Buds ayarları bölümünden, diğer Android cihazlarda ise Google Pixel Buds uygulamasında Diğer ayarlar > Multipoint > Multipoint'i kullan seçeneğinden açın.",
+    "source": "https://support.google.com/googlepixelbuds/answer/12319417?hl=en"
+  },
+  "models": [
+    {
+      "id": "google-pixel-buds-pro",
+      "name": "Pixel Buds Pro",
+      "btNamePatterns": [
+        "pixel buds pro"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 20,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold either earbud to switch between Noise Cancellation and Transparency (default gesture, can be reassigned in settings).",
+          "tr": "Gürültü Engelleme ile Şeffaflık arasında geçiş yapmak için kulaklıklardan birine dokunup basılı tutun (varsayılan hareket, ayarlardan değiştirilebilir)."
+        },
+        "pairing": {
+          "en": "With the case open, press and hold the pairing button on the back of the case until the status light pulses white.",
+          "tr": "Kutu açıkken, durum ışığı beyaz yanıp sönene kadar kutunun arkasındaki eşleme düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "There is no button for this. Turn on Use Multipoint in Pixel Buds settings or the Google Pixel Buds app (More settings > Multipoint).",
+          "tr": "Bunun için düğme yoktur. Pixel Buds ayarlarından veya Google Pixel Buds uygulamasından (Diğer ayarlar > Multipoint) Multipoint'i kullan seçeneğini açın."
+        }
+      },
+      "sources": [
+        "https://support.google.com/googlepixelbuds/answer/7544332?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12312672?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12319417?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/7558528?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/9642984?hl=en",
+        "https://blog.google/products-and-platforms/devices/pixel/pixel-buds-pro-io-2022/"
+      ]
+    },
+    {
+      "id": "google-pixel-buds-pro-2",
+      "name": "Pixel Buds Pro 2",
+      "btNamePatterns": [
+        "pixel buds pro 2"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 30,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold either earbud to switch between Noise Cancellation and Transparency (default gesture, can be reassigned to include Adaptive in settings).",
+          "tr": "Gürültü Engelleme ile Şeffaflık arasında geçiş yapmak için kulaklıklardan birine dokunup basılı tutun (varsayılan hareket, ayarlardan Uyarlanabilir modu içerecek şekilde değiştirilebilir)."
+        },
+        "pairing": {
+          "en": "With the case open, press and hold the pairing button on the back of the case until the status light pulses white.",
+          "tr": "Kutu açıkken, durum ışığı beyaz yanıp sönene kadar kutunun arkasındaki eşleme düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "There is no button for this. Turn on Use Multipoint in Pixel Buds settings or the Google Pixel Buds app (More settings > Multipoint).",
+          "tr": "Bunun için düğme yoktur. Pixel Buds ayarlarından veya Google Pixel Buds uygulamasından (Diğer ayarlar > Multipoint) Multipoint'i kullan seçeneğini açın."
+        }
+      },
+      "sources": [
+        "https://support.google.com/googlepixelbuds/answer/7544332?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/10595435?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12312672?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12319417?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/7558528?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/9642984?hl=en",
+        "https://blog.google/products-and-platforms/devices/pixel/google-pixel-buds-pro-2/",
+        "https://blog.google/products-and-platforms/devices/pixel/google-pixel-buds-mbg-2026/"
+      ]
+    },
+    {
+      "id": "google-pixel-buds-a-series",
+      "name": "Pixel Buds A-Series",
+      "btNamePatterns": [
+        "pixel buds a-series"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [],
+      "multipoint": false,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "With the case open, press and hold the pairing button on the back of the case until the status light pulses white.",
+          "tr": "Kutu açıkken, durum ışığı beyaz yanıp sönene kadar kutunun arkasındaki eşleme düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://support.google.com/googlepixelbuds/answer/7544332?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12319417?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/7558528?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/9642984?hl=en",
+        "https://blog.google/products/pixel-buds/introducing-a-series/"
+      ]
+    },
+    {
+      "id": "google-pixel-buds-2a",
+      "name": "Pixel Buds 2a",
+      "btNamePatterns": [
+        "pixel buds 2a"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 20,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold either earbud to switch between Noise Cancellation and Transparency (default gesture, can be reassigned in settings).",
+          "tr": "Gürültü Engelleme ile Şeffaflık arasında geçiş yapmak için kulaklıklardan birine dokunup basılı tutun (varsayılan hareket, ayarlardan değiştirilebilir)."
+        },
+        "pairing": {
+          "en": "With the case open, press and hold the pairing button on the back of the case until the status light pulses white.",
+          "tr": "Kutu açıkken, durum ışığı beyaz yanıp sönene kadar kutunun arkasındaki eşleme düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "There is no button for this. Turn on Use Multipoint in Pixel Buds settings or the Google Pixel Buds app (More settings > Multipoint).",
+          "tr": "Bunun için düğme yoktur. Pixel Buds ayarlarından veya Google Pixel Buds uygulamasından (Diğer ayarlar > Multipoint) Multipoint'i kullan seçeneğini açın."
+        }
+      },
+      "sources": [
+        "https://support.google.com/googlepixelbuds/answer/7544332?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/10595435?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12312672?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/12319417?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/7558528?hl=en",
+        "https://support.google.com/googlepixelbuds/answer/9642984?hl=en",
+        "https://blog.google/products-and-platforms/devices/pixel/google-pixel-buds-2a/"
+      ]
+    },
+    {
+      "id": "google-pixel-buds-2020",
+      "name": "Pixel Buds (2nd gen, 2020)",
+      "btNamePatterns": [
+        "pixel buds"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 5,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.google.com/googlepixelbuds/answer/7544332?hl=en"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://developers.google.com/nearby/fast-pair",
+    "https://developers.google.com/nearby/fast-pair/specifications/introduction",
+    "https://developers.google.com/nearby/fast-pair/specifications/extensions/hearablecontrols",
+    "https://support.google.com/googlepixelbuds/answer/12312672?hl=en",
+    "https://support.google.com/googlepixelbuds/answer/12319417?hl=en",
+    "https://support.google.com/googlepixelbuds/answer/7558528?hl=en",
+    "https://support.google.com/googlepixelbuds/answer/9642984?hl=en",
+    "https://support.google.com/googlepixelbuds/answer/7544332?hl=en",
+    "https://support.google.com/googlepixelbuds/answer/10595435?hl=en",
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.wearables.maestro.companion"
+  ],
+  "notes": "Codecs are null because no official Google spec or help page lists Bluetooth codecs; the spec pages give only the Bluetooth version (Pro and A-Series 5.0, Pro 2 and 2a 5.4) and Super Wideband. Turkish terms are translations: Google has no Turkish Pixel Buds help pages (hl=tr serves English with a 'not available in your language' banner). btNamePatterns are the product names; Google help does not document the default advertised Bluetooth name. The A-Series has no ANC or Transparency (passive noise reduction only), so its modes list is empty and batteryHours (5) is plain listening time. The multipoint help article says multipoint is 'only available on Pixel Buds 2a and Pixel Buds Pro'; the Pro 2 is listed with multipoint on the compare page. Adaptive mode and Dynamic ANC are Pro 2 only. Pixel Buds Pro 2 got Adaptive Audio via a Sept 2025 Pixel Drop and new features in Aug 2026; no successor model was found as of Nov 2026. usbVendorIDs is empty because Google's USB VID (0x18D1) is not officially documented for Pixel Buds Device ID records. accentHex is Google's common UI blue, not an official Pixel Buds brand color. The Google Pixel Buds app is Android-only; Google publishes no iOS or macOS app."
+}

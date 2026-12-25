@@ -1,0 +1,176 @@
+{
+  "id": "bowers-wilkins",
+  "displayName": "Bowers & Wilkins",
+  "accentHex": "#1A1A1A",
+  "bluetoothCompanyIDs": [
+    "0x014F"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "bowers",
+    "px7",
+    "px8"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "bowers-wilkins-px7-s3",
+      "name": "Px7 S3",
+      "btNamePatterns": [
+        "bowers & wilkins px7 s3",
+        "px7 s3"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px7-s3/301020.html"
+      ]
+    },
+    {
+      "id": "bowers-wilkins-px8-s2",
+      "name": "Px8 S2",
+      "btNamePatterns": [
+        "bowers & wilkins px8 s2",
+        "px8 s2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px8-s2/301021.html"
+      ]
+    },
+    {
+      "id": "bowers-wilkins-px7-s2e",
+      "name": "Px7 S2e",
+      "btNamePatterns": [
+        "bowers & wilkins px7 s2e",
+        "px7 s2e"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px7-s2e/300866.html"
+      ]
+    },
+    {
+      "id": "bowers-wilkins-pi8",
+      "name": "Pi8",
+      "btNamePatterns": [
+        "bowers & wilkins pi8",
+        "b&w pi8"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bowerswilkins.com/en-us/product/wireless-earbuds/pi8-mclaren/301045.html"
+      ]
+    },
+    {
+      "id": "bowers-wilkins-pi7-s2",
+      "name": "Pi7 S2",
+      "btNamePatterns": [
+        "bowers & wilkins pi7 s2",
+        "pi7 s2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "aptX",
+        "aptX HD",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bowerswilkins.com/en-us/product/wireless-earbuds/pi7-s2/300650.html"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px7-s2e/300866.html",
+    "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px7-s3/301020.html",
+    "https://www.bowerswilkins.com/en-us/product/over-ear-headphones/px8-s2/301021.html",
+    "https://www.bowerswilkins.com/en-us/product/wireless-earbuds/pi7-s2/300650.html",
+    "https://www.bowerswilkins.com/en-us/product/wireless-earbuds/pi8-mclaren/301045.html"
+  ],
+  "notes": "Pi8 facts come from the official Pi8 McLaren Edition page."
+}

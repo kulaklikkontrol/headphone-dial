@@ -1,0 +1,291 @@
+{
+  "id": "shure",
+  "displayName": "Shure",
+  "accentHex": "#B2FF33",
+  "bluetoothCompanyIDs": [
+    "0x04AD"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "shure",
+    "aonic"
+  ],
+  "companionApp": {
+    "name": "Shure PLAY",
+    "ios": "https://apps.apple.com/us/app/shure-play/id1326288926",
+    "android": "https://play.google.com/store/apps/details?id=com.shure.listening",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation (ANC)",
+      "tr": "Aktif Gürültü Engelleme (ANC)",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Environment Mode",
+      "tr": "Ortam Modu",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "MaxAware",
+        "tr": "MaxAware",
+        "note": "AONIC 50 Gen 2 ANC level (Light / Moderate / Max / MaxAware): blocks unwanted noise while keeping awareness of surroundings. It is an ANC level, not a separate mode; product name kept untranslated."
+      },
+      {
+        "en": "Light / Moderate / Max",
+        "tr": "Hafif / Orta / Maksimum",
+        "note": "AONIC 50 Gen 2 ANC levels, set in the PLAY app. AONIC 40 uses Light / Normal / Max (TR: Hafif / Normal / Maksimum); AONIC 50 Gen 1 uses Max / Normal."
+      },
+      {
+        "en": "PausePlus",
+        "tr": "PausePlus",
+        "note": "AONIC FREE only: turns up the ambient sound while music is paused and goes back to the previous settings on resume; enabled in the PLAY app."
+      }
+    ],
+    "off": {
+      "en": "Noise control off",
+      "tr": "Gürültü kontrolü kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "Shure does not publish an official, public spec for the AONIC headphone control protocol. Control is done through the proprietary ShurePlus/Shure PLAY app."
+  },
+  "pairingMode": {
+    "en": "With the headphones turned off, press and hold the power button for about 5 seconds (6 s on AONIC 40) until you hear \"Bluetooth pairing mode\", then release it.",
+    "tr": "Kulaklık kapalıyken güç düğmesini yaklaşık 5 saniye (AONIC 40'ta 6 sn) basılı tutun, \"Bluetooth pairing mode\" sesini duyunca bırakın.",
+    "source": "https://pubs.shure.com/view/guide/SBH50G2/en-US.pdf"
+  },
+  "multipointHowTo": {
+    "en": "AONIC 50 / AONIC 40 support multipoint with no switch: pair the first device, put the headphones back into pairing mode (from off, hold power 5–6 s) and pair the second device. In the PLAY app choose Static or Dynamic switching. True Wireless models (TW2) connect to only one source at a time.",
+    "tr": "AONIC 50 / AONIC 40'ta çoklu bağlantı ayrıca açılmaz. İlk cihazı eşleyin, kulaklığı yeniden eşleme moduna alın (kapalıyken güç düğmesini 5-6 sn basılı tutun) ve ikinci cihazı eşleyin. PLAY uygulamasında Static (Sabit) veya Dynamic (Dinamik) geçişi seçin. Kablosuz kulak içi modeller (TW2) aynı anda tek kaynağa bağlanır.",
+    "source": "https://pubs.shure.com/view/guide/SBH50G2/en-US.pdf"
+  },
+  "models": [
+    {
+      "id": "shure-aonic-50-gen-2",
+      "name": "AONIC 50 Gen 2",
+      "btNamePatterns": [
+        "shure aonic 50"
+      ],
+      "form": "overEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD",
+        "aptX Adaptive",
+        "aptX Voice",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Use the vertical switch on the back of the right earcup: up for Environment Mode, centre for off, down for ANC.",
+          "tr": "Sağ kulaklığın arkasındaki dikey anahtarı kullanın: yukarı Ortam Modu, orta kapalı, aşağı ANC."
+        },
+        "pairing": {
+          "en": "With the headphones off, hold the power button for 5 seconds until you hear \"Bluetooth pairing mode\", then pick \"Shure AONIC 50\" on your device.",
+          "tr": "Kulaklık kapalıyken güç düğmesini 5 saniye basılı tutun, \"Bluetooth pairing mode\" sesini duyunca cihazınızda \"Shure AONIC 50\"yi seçin."
+        },
+        "multipoint": {
+          "en": "Multipoint is built in: after pairing the first device, enter pairing mode again (hold power 5 s from off) and pair the second device.",
+          "tr": "Çoklu bağlantı yerleşiktir: ilk cihazı eşledikten sonra yeniden eşleme moduna girin (kapalıyken güç düğmesini 5 sn basılı tutun) ve ikinci cihazı eşleyin."
+        }
+      },
+      "sources": [
+        "https://pubs.shure.com/view/guide/SBH50G2/en-US.pdf",
+        "https://www.shure.com/en-US/products/headphones/aonic50",
+        "https://www.shure.com/en-US/about-us/press/shure-unveils-second-generation-aonic-50-wireless-noise-cancelling-headphones-now-featuring-spatial-audio-and-advanced-hybrid-active-noise-cancellation"
+      ]
+    },
+    {
+      "id": "shure-aonic-40",
+      "name": "AONIC 40",
+      "btNamePatterns": [
+        "shure aonic 40"
+      ],
+      "form": "overEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD"
+      ],
+      "wearDetection": null,
+      "batteryHours": 25,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ANC/Environment Mode button on the right earcup once to toggle between ANC and Environment Mode; hold it 2 seconds to turn noise control off.",
+          "tr": "ANC ile Ortam Modu arasında geçmek için sağ kulaklıktaki ANC/Ortam Modu düğmesine bir kez basın; gürültü kontrolünü kapatmak için 2 saniye basılı tutun."
+        },
+        "pairing": {
+          "en": "With the headphones off, hold the power button for 6 seconds until you hear \"Bluetooth pairing mode\", then pick \"Shure AONIC 40\" on your device.",
+          "tr": "Kulaklık kapalıyken güç düğmesini 6 saniye basılı tutun, \"Bluetooth pairing mode\" sesini duyunca cihazınızda \"Shure AONIC 40\"ı seçin."
+        },
+        "multipoint": {
+          "en": "Multipoint is built in: after pairing the first device, enter pairing mode again (hold power 6 s from off) and pair the second device.",
+          "tr": "Çoklu bağlantı yerleşiktir: ilk cihazı eşledikten sonra yeniden eşleme moduna girin (kapalıyken güç düğmesini 6 sn basılı tutun) ve ikinci cihazı eşleyin."
+        }
+      },
+      "sources": [
+        "https://pubs.shure.com/view/guide/SBH2240/en-US.pdf",
+        "https://www.shure.com/en-US/products/headphones/aonic40",
+        "https://www.shure.com/en-US/newsroom/shure-expands-consumer-audio-line-with-aonic-40-wireless-noise-cancelling-headphones-studio-quality-sound-in-a-rugged-portable-design"
+      ]
+    },
+    {
+      "id": "shure-aonic-50",
+      "name": "AONIC 50",
+      "btNamePatterns": [
+        "shure aonic 50"
+      ],
+      "form": "overEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD",
+        "aptX Low Latency",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Use the vertical switch on the back of the right earcup: up for Environment Mode, down for ANC.",
+          "tr": "Sağ kulaklığın arkasındaki dikey anahtarı kullanın: yukarı Ortam Modu, aşağı ANC."
+        },
+        "pairing": {
+          "en": "With the headphones off, hold the power button until you hear \"Bluetooth pairing mode\" (5–6 seconds), then pick \"Shure AONIC 50\" on your device.",
+          "tr": "Kulaklık kapalıyken \"Bluetooth pairing mode\" sesini duyana kadar güç düğmesini basılı tutun (5-6 saniye), ardından cihazınızda \"Shure AONIC 50\"yi seçin."
+        },
+        "multipoint": {
+          "en": "Multipoint is built in: after pairing the first device, enter pairing mode again and pair the second device.",
+          "tr": "Çoklu bağlantı yerleşiktir: ilk cihazı eşledikten sonra yeniden eşleme moduna girin ve ikinci cihazı eşleyin."
+        }
+      },
+      "sources": [
+        "https://pubs.shure.com/view/guide/SBH2350/en-US.pdf",
+        "https://www.shure.com/en-US/newsroom/shure-launches-new-aonic-wireless-noise-cancelling-headphones-and-true-wireless-earphones-with-adam-levine"
+      ]
+    },
+    {
+      "id": "shure-aonic-215-gen-2",
+      "name": "AONIC 215 Gen 2",
+      "btNamePatterns": [
+        "shure aonic tw2"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "ambient",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": 32,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Double-press the button on either adapter to turn Environment Mode on or off.",
+          "tr": "Ortam Modunu açıp kapatmak için adaptörlerden birinin düğmesine iki kez hızlıca basın."
+        },
+        "pairing": {
+          "en": "With the earphones off, hold the button on each side for 5 seconds until you hear \"Bluetooth pairing mode\", then pick \"Shure AONIC TW2\" on your device.",
+          "tr": "Kulaklıklar kapalıyken her iki taraftaki düğmeyi 5 saniye basılı tutun, \"Bluetooth pairing mode\" sesini duyunca cihazınızda \"Shure AONIC TW2\"yi seçin."
+        }
+      },
+      "sources": [
+        "https://pubs.shure.com/view/guide/TW2/en-US.pdf",
+        "https://www.shure.com/en-US/products/earphones/aonic215",
+        "https://www.shure.com/en-US/newsroom/shure-announces-a-second-generation-upgrade-to-its-aonic-215-true-wireless-sound-isolating-tm-earphones"
+      ]
+    },
+    {
+      "id": "shure-aonic-free",
+      "name": "AONIC FREE",
+      "btNamePatterns": [
+        "shure aonic free"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 21,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Double-press the button on either earphone to turn Environment Mode on or off.",
+          "tr": "Ortam Modunu açıp kapatmak için kulaklıklardan birinin düğmesine iki kez hızlıca basın."
+        },
+        "pairing": {
+          "en": "Take the earphones out of the case to enter pairing mode, or with them off hold either button for about 5 seconds, then pick \"Shure AONIC FREE\".",
+          "tr": "Eşleme moduna girmek için kulaklıkları kutudan çıkarın ya da kapalıyken herhangi bir düğmeyi yaklaşık 5 saniye basılı tutun, ardından \"Shure AONIC FREE\"yi seçin."
+        }
+      },
+      "sources": [
+        "https://pubs.shure.com/view/guide/ITW1/en-US.pdf",
+        "https://www.shure.com/en-US/newsroom/introducing-aonic-free-shure-s-first-true-wireless-earphones"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.shure.com/en-US/products/software/shure_plus_play",
+    "https://apps.apple.com/us/app/shure-play/id1326288926",
+    "https://play.google.com/store/apps/details?id=com.shure.listening",
+    "https://pubs.shure.com/view/guide/SBH50G2/en-US.pdf",
+    "https://pubs.shure.com/view/guide/SBH2240/en-US.pdf",
+    "https://pubs.shure.com/view/guide/TW2/en-US.pdf",
+    "https://www.shure.com/en-US"
+  ],
+  "notes": "AONIC FREE 2 does not exist: no official Shure page found, so it is not included. AONIC FREE (gen 1, 2021) is listed as discontinued and is included instead. AONIC 40, AONIC 50 (gen 1) and AONIC 215 Gen 2 are also listed as discontinued on shure.com. The AONIC 50 Gen 2 Microsoft Teams edition (AONIC50-UC, with a USB-C Bluetooth adapter, shown as Coming Soon) is not modelled. No AONIC model has an adaptive/auto ANC mode. Battery: Shure gives AONIC 50 Gen 2 as 'up to 45 hours' and AONIC 50 gen 1 as 'up to 20 hours' without saying whether ANC is on, so batteryHours is null for both. AONIC 40's 25 h is stated 'with ANC turned on'. AONIC 215 Gen 2 (8 h earbuds / 32 h with case) and AONIC FREE (7 h / 21 h with case) have no ANC; they use passive isolation of up to 37 dB, so those are normal playback figures. Bluetooth names come from the manuals ('Shure AONIC 50', 'Shure AONIC 40', 'Shure AONIC TW2', 'Shure AONIC FREE'). AONIC 50 Gen 1 and Gen 2 use the same name 'Shure AONIC 50', so the name alone cannot tell them apart. AONIC 215 Gen 2 is sold as SE215 + RMCE-TW2 adapter (SKU SE21DYBK+TW2); its name and steps come from the TW2 guide, which also covers AONIC 3/4/5 + TW2 and says TW2 connects to only one audio source at a time, hence multipoint false. The AONIC 50 gen 1 guide gives 5 s for manual pairing in one section and 6 s in the button table. The gen 1 guide only describes switch up (Environment) and down (ANC), so off is not listed for it. Gen 2 says centre = no Environment Mode/ANC, and AONIC 40 says hold 2 s = 'Noise control off'. The ANC/Environment switch on AONIC 50 Gen 2 can be reassigned in the app (Customize Slider) to Spatializer or EQ presets. Environment Mode levels: 11 on AONIC 50 Gen 2, 10 on AONIC 40 / AONIC 50 / AONIC FREE / TW2 (in the app). Spatializer (Music/Cinema/Podcast) on AONIC 50 Gen 2 is a sound effect, not a listening mode. Wear detection and Google Fast Pair are not mentioned in any official Shure material found, so both are null. No official Turkish Shure site (shure.com/tr-TR redirects to en-US), so all Turkish text is translation. accentHex #B2FF33 is the lime accent in shure.com's current site CSS (the site is otherwise black and white). The app is ShurePlus PLAY in Shure's manuals and product pages, but the App Store and Google Play listings are now titled 'Shure PLAY'. It is iPhone and Android only, with no Mac version."
+}

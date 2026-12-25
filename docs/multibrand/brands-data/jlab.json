@@ -1,0 +1,210 @@
+{
+  "id": "jlab",
+  "displayName": "JLab",
+  "accentHex": "#00AEEF",
+  "bluetoothCompanyIDs": [
+    "0x0CE9"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "jlab",
+    "jbuds",
+    "epic pods",
+    "epic lux",
+    "epic sport"
+  ],
+  "companionApp": {
+    "name": "JLab",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Be Aware",
+      "tr": "Ortam sesi",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "jlab-jbuds-lux-anc",
+      "name": "JLab JBuds Lux ANC",
+      "btNamePatterns": [
+        "jlab jbuds lux anc",
+        "jbuds lux anc"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.jlab.com/products/jbuds-lux-anc-headphones-navy"
+      ]
+    },
+    {
+      "id": "jlab-jbuds-mini-anc",
+      "name": "JLab JBuds Mini ANC",
+      "btNamePatterns": [
+        "jlab jbuds mini anc",
+        "jbuds mini anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.jlab.com/products/jbuds-mini-anc-true-wireless-earbuds-blue"
+      ]
+    },
+    {
+      "id": "jlab-jbuds-pods-anc",
+      "name": "JLab JBuds Pods ANC",
+      "btNamePatterns": [
+        "jlab jbuds pods anc",
+        "jbuds pods anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.jlab.com/products/jbuds-pods-anc-true-wireless-earbuds-black"
+      ]
+    },
+    {
+      "id": "jlab-epic-pods-anc",
+      "name": "JLab Epic Pods ANC",
+      "btNamePatterns": [
+        "jlab epic pods anc",
+        "epic pods anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.jlab.com/products/epic-pods-anc-true-wireless-earbuds-black"
+      ]
+    },
+    {
+      "id": "jlab-epic-sport-anc-3",
+      "name": "JLab Epic Sport ANC 3",
+      "btNamePatterns": [
+        "jlab epic sport anc 3",
+        "epic sport anc 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.jlab.com/products/epic-sport-anc-3-true-wireless-earbuds-black"
+      ]
+    },
+    {
+      "id": "jlab-epic-lux-lab-anc",
+      "name": "JLab Epic Lux Lab Edition ANC",
+      "btNamePatterns": [
+        "jlab epic lux lab",
+        "epic lux lab"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 60,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black",
+    "https://www.jlab.com/products/epic-pods-anc-true-wireless-earbuds-black",
+    "https://www.jlab.com/products/epic-sport-anc-3-true-wireless-earbuds-black",
+    "https://www.jlab.com/products/jbuds-lux-anc-headphones-navy",
+    "https://www.jlab.com/products/jbuds-mini-anc-true-wireless-earbuds-blue",
+    "https://www.jlab.com/products/jbuds-pods-anc-true-wireless-earbuds-black"
+  ],
+  "notes": ""
+}

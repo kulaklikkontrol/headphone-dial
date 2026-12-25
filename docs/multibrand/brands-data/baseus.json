@@ -1,0 +1,188 @@
+{
+  "id": "baseus",
+  "displayName": "Baseus",
+  "accentHex": "#FFE100",
+  "bluetoothCompanyIDs": [
+    "0x0E66"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "baseus"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "baseus-inspire-xh1",
+      "name": "Baseus Inspire XH1",
+      "btNamePatterns": [
+        "baseus inspire xh1"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 65,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.baseus.com/products/inspire-xh1-wireless-noise-cancelling-headphones"
+      ]
+    },
+    {
+      "id": "baseus-inspire-xp1",
+      "name": "Baseus Inspire XP1",
+      "btNamePatterns": [
+        "baseus inspire xp1"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.baseus.com/products/inspire-xp1-true-wireless-earbuds"
+      ]
+    },
+    {
+      "id": "baseus-bass-bh1-nc",
+      "name": "Baseus Bass BH1 NC",
+      "btNamePatterns": [
+        "baseus bass bh1 nc",
+        "baseus bass bh1"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.baseus.com/products/bass-bh1-nc-wireless-noise-cancelling-headphones"
+      ]
+    },
+    {
+      "id": "baseus-bass-bp1-pro",
+      "name": "Baseus Bass BP1 Pro",
+      "btNamePatterns": [
+        "baseus bass bp1 pro",
+        "baseus bp1 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.baseus.com/products/bass-bp1-pro-in-ear-tws-earbuds"
+      ]
+    },
+    {
+      "id": "baseus-bowie-mc2",
+      "name": "Baseus Bowie MC2",
+      "btNamePatterns": [
+        "baseus bowie mc2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.baseus.com/products/bowie-mc2-open-ear-true-wireless-earbuds"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "baseus-bowie-30-max",
+      "name": "Baseus Bowie 30 Max",
+      "btNamePatterns": [
+        "baseus bowie 30 max"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.baseus.com/products/bowie-30-max-noise-cancelling-headphone"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.baseus.com/products/bass-bh1-nc-wireless-noise-cancelling-headphones",
+    "https://www.baseus.com/products/bass-bp1-pro-in-ear-tws-earbuds",
+    "https://www.baseus.com/products/bowie-30-max-noise-cancelling-headphone",
+    "https://www.baseus.com/products/bowie-mc2-open-ear-true-wireless-earbuds",
+    "https://www.baseus.com/products/inspire-xh1-wireless-noise-cancelling-headphones",
+    "https://www.baseus.com/products/inspire-xp1-true-wireless-earbuds"
+  ],
+  "notes": ""
+}

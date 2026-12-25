@@ -1,0 +1,72 @@
+{
+  "id": "lg",
+  "displayName": "LG",
+  "accentHex": "#A50034",
+  "bluetoothCompanyIDs": [
+    "0x00C4"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "tone free",
+    "lg tone",
+    "lg-tone"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "lg-tone-free-t90s",
+      "name": "LG TONE Free T90S",
+      "btNamePatterns": [
+        "lg tone-t90s",
+        "tone free t90s",
+        "lg tone free t90s"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 36,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.lg.com/au/wireless-earbuds/tone-free/tone-t90s-black/"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.lg.com/au/wireless-earbuds/tone-free/tone-t90s-black/",
+    "https://www.lg.com/us/wireless-headphones/lg-t90S-black-tone-free-earbuds",
+    "https://www.lg.com/us/wireless-headphones/lg-t90q-black-tone-free-earbuds",
+    "https://www.lg.com/us/wireless-headphones/lg-tone-fp9-black-tone-free-earbuds"
+  ],
+  "notes": "lg.com blocks scripted fetch (403); facts taken from the search-result text of the official pages. All three are marked discontinued."
+}

@@ -1,0 +1,9 @@
+"${applicationName} ile gürültü modunu değiştir" = "${applicationName}でノイズモードを切り替え";
+"${applicationName} modu değiştir" = "${applicationName}モード切替";
+"${applicationName} ile ${mode} moduna geç" = "${applicationName}を${mode}にする";
+"${applicationName} ${mode}" = "${applicationName} ${mode}";
+"${applicationName} pil durumu" = "${applicationName} バッテリー";
+"${applicationName} ile kulaklık pilini söyle" = "${applicationName}でヘッドホンのバッテリーを教えて";
+"${applicationName} ile ${profile} profilini uygula" = "${applicationName}で${profile}を適用";
+"${applicationName} ${profile}" = "${applicationName} ${profile}";
+"${applicationName} ile sesi Mac'e al" = "${applicationName}で Mac に切り替え";

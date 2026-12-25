@@ -1,0 +1,551 @@
+{
+  "_comment": "What the app's own code does per model. Input of tools/build_support_list.py. 'write' = can be changed from the app, 'read' = only shown, 'log' = only written to the diagnostics log. 'evidence': own (this project's device), source (the source's author tested it), listed (source lists it without a capture), none.",
+  "adapters": {
+    "sony": {
+      "driver": "Sony",
+      "defaultOn": true,
+      "source": "SonyHeadphonesClient `6d6296a` (MIT); docs/protocols/sony-models.md",
+      "default": {
+        "write": [
+          "yalnız kulaklığın yanıt verdiği ayarlar"
+        ],
+        "read": [
+          "pil",
+          "yazılım sürümü",
+          "codec"
+        ],
+        "evidence": "none"
+      },
+      "models": {
+        "sony-wh-1000xm5": {
+          "write": [
+            "ANC/ortam sesi",
+            "ortam düzeyi",
+            "EQ",
+            "DSEE",
+            "Speak-to-Chat",
+            "çoklu bağlantı",
+            "cihaz listesi ve kaynak değiştirme",
+            "NC/AMB tuşu",
+            "hızlı erişim",
+            "sesli asistan",
+            "çıkarınca duraklatma",
+            "otomatik kapanma",
+            "sesli bildirim",
+            "bağlantı önceliği",
+            "kapatma"
+          ],
+          "read": [
+            "pil",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "own",
+          "source": "Kendi cihaz kaydı: docs/licensing/evidence/xm5-capture-2026-11-11.txt",
+          "note": "Dokunmatik panel ayarı gösterilmez: kulaklık (yazılım 2.5.1) paneli yaklaşık bir saniye sonra yeniden açıyor"
+        },
+        "sony-wh-1000xm2": {
+          "write": [
+            "ANC/ortam sesi",
+            "EQ",
+            "yanıt verdiği diğer ayarlar"
+          ],
+          "read": [
+            "pil",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source",
+          "source": "SonyHeadphonesClient issue 61 (kullanıcı bildirimi)"
+        },
+        "sony-wh-1000xm3": {
+          "write": [
+            "ANC/ortam sesi",
+            "ortam düzeyi",
+            "EQ",
+            "DSEE HX",
+            "dokunmatik panel",
+            "CUSTOM tuşu",
+            "otomatik kapanma",
+            "sesli bildirim",
+            "bağlantı önceliği",
+            "kapatma"
+          ],
+          "read": [
+            "pil",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        },
+        "sony-wh-1000xm4": {
+          "write": [
+            "yanıt verdiği ayarlar (kaynakta özellik tablosu yok)"
+          ],
+          "read": [
+            "pil",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "listed"
+        },
+        "sony-wh-1000xm6": {
+          "write": [
+            "ANC/ortam sesi",
+            "otomatik ortam sesi",
+            "EQ",
+            "Speak-to-Chat",
+            "çoklu bağlantı",
+            "dokunmatik panel",
+            "NC/AMB tuşu",
+            "sesli asistan",
+            "kapatma"
+          ],
+          "read": [
+            "pil",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        },
+        "sony-wf-1000xm5": {
+          "write": [
+            "ANC/ortam sesi",
+            "EQ",
+            "DSEE",
+            "Speak-to-Chat",
+            "çoklu bağlantı",
+            "aramada kendi sesini duyma",
+            "çıkarınca duraklatma",
+            "otomatik kapanma",
+            "sesli bildirim",
+            "kapatma"
+          ],
+          "read": [
+            "sol/sağ/kutu pili",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        },
+        "sony-wf-1000xm6": {
+          "write": [
+            "ANC/ortam sesi",
+            "DSEE",
+            "Speak-to-Chat",
+            "çoklu bağlantı",
+            "kapatma"
+          ],
+          "read": [
+            "sol/sağ/kutu pili",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source",
+          "note": "Kaynakta EQ eksik"
+        },
+        "sony-linkbuds-open": {
+          "write": [
+            "EQ",
+            "DSEE",
+            "Speak-to-Chat",
+            "çıkarınca duraklatma",
+            "sesli bildirim",
+            "kapatma"
+          ],
+          "read": [
+            "sol/sağ/kutu pili",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        },
+        "sony-linkbuds-clip": {
+          "write": [
+            "10 bantlı EQ",
+            "DSEE",
+            "çoklu bağlantı",
+            "bağlantı önceliği",
+            "sesli bildirim",
+            "kapatma"
+          ],
+          "read": [
+            "sol/sağ/kutu pili",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source",
+          "note": "Dinleme modları uygulanmadı"
+        },
+        "sony-wh-ch720n": {
+          "write": [
+            "ANC/ortam sesi",
+            "EQ",
+            "kapatma"
+          ],
+          "read": [
+            "pil",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        },
+        "sony-wf-c510": {
+          "write": [
+            "ortam sesi",
+            "EQ",
+            "çoklu bağlantı",
+            "kapatma"
+          ],
+          "read": [
+            "sol/sağ/kutu pili",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        },
+        "sony-wf-c700n": {
+          "write": [
+            "ANC/ortam sesi",
+            "EQ",
+            "DSEE",
+            "çoklu bağlantı",
+            "bağlantı önceliği",
+            "otomatik kapanma",
+            "sesli bildirim",
+            "kapatma"
+          ],
+          "read": [
+            "sol/sağ/kutu pili",
+            "codec",
+            "yazılım sürümü"
+          ],
+          "evidence": "source",
+          "note": "Yazılım 2.0.5 ANC komutunu kabul edip uygulamıyor; 2.0.7'de düzeltilmiş"
+        }
+      }
+    },
+    "sennheiser": {
+      "driver": "Sennheiser",
+      "source": "momentum-anc `cc9d4a1`, omarchy-momentum4 `3710f15` (MIT); docs/protocols/sennheiser.md",
+      "models": {
+        "sennheiser-momentum-4-wireless": {
+          "write": [
+            "ANC",
+            "ortam sesi",
+            "uyarlanır ANC",
+            "rüzgâr azaltma",
+            "bas güçlendirme",
+            "5 bantlı EQ"
+          ],
+          "read": [
+            "pil",
+            "model",
+            "yazılım sürümü"
+          ],
+          "evidence": "source"
+        }
+      }
+    },
+    "bose": {
+      "driver": "Bose",
+      "source": "bosectl `d712d95` (MIT); docs/protocols/bose.md",
+      "default": {
+        "write": [
+          "dinleme modu",
+          "EQ",
+          "ses kaynağı"
+        ],
+        "read": [
+          "pil",
+          "gürültü engelleme düzeyi"
+        ],
+        "evidence": "none",
+        "note": "Kaynak bu modeli anmıyor; yanıt vermeyen ayar kullanılamaz"
+      },
+      "models": {
+        "bose-qc-ultra-headphones-2nd-gen": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-qc-ultra-headphones": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-qc-ultra-earbuds-2nd-gen": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-qc-ultra-earbuds": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-qc-headphones": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-qc45": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-nc700": {
+          "write": [
+            "dinleme modu",
+            "EQ",
+            "ses kaynağı"
+          ],
+          "read": [
+            "pil",
+            "gürültü engelleme düzeyi"
+          ],
+          "evidence": "listed",
+          "note": "Bulut doğrulaması isteyen ayarlar gönderilmez"
+        },
+        "bose-qc35": {
+          "write": [
+            "ANC (yüksek, düşük, kapalı)"
+          ],
+          "read": [
+            "pil"
+          ],
+          "source": "bose-utility-python `6260fbc`, bose-macos-utility `a4c919f` (MIT); docs/protocols/bose-qc35.md",
+          "evidence": "source",
+          "note": "ANC, kulaklığın 3.0.3 yazılımıyla gözlendi; 1.0.6'da yok"
+        }
+      }
+    },
+    "huawei": {
+      "driver": "Huawei",
+      "source": "freebuds-client `c687739` (MIT); docs/protocols/huawei.md",
+      "models": {
+        "huawei-freebuds-pro-5": {
+          "log": [
+            "pil",
+            "ANC durumu"
+          ],
+          "evidence": "source"
+        }
+      }
+    },
+    "technics": {
+      "driver": "Technics",
+      "source": "technics-az100-windows-app `fe4ce85` (MIT); docs/protocols/technics.md",
+      "models": {
+        "technics-eah-az100": {
+          "read": [
+            "ANC/ortam sesi",
+            "çoklu bağlantı",
+            "sol/sağ/kutu pili"
+          ],
+          "evidence": "source"
+        }
+      }
+    },
+    "jbl": {
+      "driver": "JBL",
+      "source": "jbl-ctl `0927c9f` (MIT); docs/protocols/jbl.md",
+      "models": {
+        "jbl-live-770nc": {
+          "write": [
+            "ANC / Ambient Aware / TalkThru / kapalı",
+            "7 EQ ön ayarı",
+            "uzamsal ses",
+            "düşük seste dinamik EQ",
+            "ses sınırlayıcı",
+            "sesli uyarılar"
+          ],
+          "read": [
+            "pil",
+            "ayarların durumu"
+          ],
+          "evidence": "source"
+        },
+        "jbl-tune-770nc": {
+          "write": [
+            "ANC / Ambient Aware / TalkThru / kapalı"
+          ],
+          "read": [
+            "gürültü modu (kulaklık bildirince)",
+            "pil (kulaklık yanıtlarsa)"
+          ],
+          "source": "Hush `2a93958` (Apache-2.0); docs/protocols/jbl.md",
+          "evidence": "source"
+        },
+        "jbl-tune-670nc": {
+          "write": [
+            "ANC / Ambient Aware / TalkThru / kapalı",
+            "ses sınırlayıcı"
+          ],
+          "read": [
+            "gürültü modu (kulaklık bildirince)",
+            "pil (kulaklık yanıtlarsa)"
+          ],
+          "source": "Hush `2a93958` (Apache-2.0); docs/protocols/jbl.md",
+          "evidence": "source",
+          "note": "Kapalı modu kaynakta ayrıntısıyla yalnız 770NC için anlatılıyor"
+        }
+      }
+    },
+    "samsung": {
+      "driver": "Samsung",
+      "source": "GalaxyBuds-BatteryLevel `e01596e` (MIT); docs/protocols/samsung.md",
+      "models": {
+        "samsung-galaxy-buds": {
+          "read": [
+            "sol/sağ pili"
+          ],
+          "evidence": "listed"
+        },
+        "samsung-galaxy-buds-plus": {
+          "read": [
+            "sol/sağ/kutu pili"
+          ],
+          "evidence": "listed"
+        },
+        "samsung-galaxy-buds-live": {
+          "read": [
+            "sol/sağ/kutu pili"
+          ],
+          "evidence": "listed"
+        },
+        "samsung-galaxy-buds-pro": {
+          "read": [
+            "sol/sağ/kutu pili"
+          ],
+          "evidence": "listed"
+        }
+      }
+    },
+    "nothing": {
+      "driver": "CMF (yalnız Buds Pro 2)",
+      "source": "nada `415eb84` (MIT); docs/protocols/nothing-cmf.md",
+      "models": {
+        "cmf-buds-pro-2": {
+          "write": [
+            "ANC (yüksek, orta, düşük, uyarlanır), ortam sesi, kapalı",
+            "6 EQ ön ayarı"
+          ],
+          "read": [
+            "pil (sol, sağ, kutu)",
+            "ayarların durumu"
+          ],
+          "evidence": "source"
+        }
+      }
+    },
+    "xiaomi": {
+      "driver": "REDMI (yalnız Buds 8 Pro)",
+      "source": "redmi_buds_control `87300d9` (MIT); docs/protocols/redmi.md",
+      "models": {
+        "redmi-buds-8-pro": {
+          "write": [
+            "ANC, ortam sesi, kapalı"
+          ],
+          "read": [
+            "gürültü modu (kulaklık bildirince)"
+          ],
+          "evidence": "source"
+        }
+      }
+    },
+    "qcy": {
+      "driver": "QCY (yalnız MeloBuds Pro)",
+      "source": "qcyx `e3094f3` (MIT); docs/protocols/qcy.md",
+      "models": {
+        "qcy-melobuds-pro": {
+          "write": [
+            "ANC (uyarlanır, iç mekân, günlük yol, gürültülü ortam, rüzgâr), ortam sesi (6 düzey, konuşma), normal",
+            "takma algılama",
+            "oyun modu"
+          ],
+          "read": [
+            "pil (sol, sağ)",
+            "ayarların durumu"
+          ],
+          "evidence": "source"
+        }
+      }
+    },
+    "realme": {
+      "driver": "realme (yalnız Buds Air7 Pro)",
+      "source": "realme-buds-control `4f67c98` (MIT); docs/protocols/realme.md",
+      "models": {
+        "realme-buds-air7-pro": {
+          "write": [
+            "ANC (akıllı, yüksek, orta, düşük), ortam sesi, kapalı",
+            "uzamsal ses",
+            "oyun modu",
+            "çoklu bağlantı",
+            "kulak içi algılama"
+          ],
+          "read": [
+            "pil (sol, sağ, kutu)",
+            "ayarların durumu"
+          ],
+          "evidence": "source"
+        }
+      }
+    }
+  },
+  "fastPair": {
+    "source": "Google Fast Pair belgesi (CC BY 4.0); docs/protocols/fastpair.md",
+    "read": [
+      "pil",
+      "yazılım sürümü",
+      "ANC durumu"
+    ]
+  }
+}

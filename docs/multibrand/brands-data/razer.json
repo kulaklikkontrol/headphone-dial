@@ -1,0 +1,170 @@
+{
+  "id": "razer",
+  "displayName": "Razer",
+  "accentHex": "#44D62C",
+  "bluetoothCompanyIDs": [
+    "0x068E"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "razer",
+    "blackshark",
+    "barracuda"
+  ],
+  "companionApp": {
+    "name": "Razer Audio",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Ambient Mode",
+      "tr": "Ortam sesi",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı",
+      "trSource": "translation"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "razer-blackshark-v3-pro",
+      "name": "Razer BlackShark V3 Pro",
+      "btNamePatterns": [
+        "razer blackshark v3 pro",
+        "blackshark v3 pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.razer.com/gaming-headsets/razer-blackshark-v3-pro"
+      ]
+    },
+    {
+      "id": "razer-kraken-v4-pro",
+      "name": "Razer Kraken V4 Pro",
+      "btNamePatterns": [
+        "razer kraken v4 pro",
+        "kraken v4 pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.razer.com/gaming-headsets/razer-kraken-v4-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "razer-barracuda",
+      "name": "Razer Barracuda",
+      "btNamePatterns": [
+        "razer barracuda"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.razer.com/gaming-headsets/razer-barracuda"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "razer-barracuda-x-chroma",
+      "name": "Razer Barracuda X Chroma",
+      "btNamePatterns": [
+        "razer barracuda x chroma",
+        "razer barracuda x"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.razer.com/gaming-headsets/razer-barracuda-x-chroma"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "razer-barracuda-pro",
+      "name": "Razer Barracuda Pro",
+      "btNamePatterns": [
+        "razer barracuda pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.razer.com/gaming-headsets/razer-barracuda-pro"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.razer.com/gaming-headsets/razer-barracuda",
+    "https://www.razer.com/gaming-headsets/razer-barracuda-pro",
+    "https://www.razer.com/gaming-headsets/razer-barracuda-x-chroma",
+    "https://www.razer.com/gaming-headsets/razer-blackshark-v3-pro",
+    "https://www.razer.com/gaming-headsets/razer-kraken-v4-pro"
+  ],
+  "notes": "Bluetooth names not confirmed; patterns are product names."
+}

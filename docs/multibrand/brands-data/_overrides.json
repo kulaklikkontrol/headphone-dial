@@ -1,0 +1,24 @@
+{
+  "_comment": "Own observations only (class A: our own device). WH-1000XM5 fw 2.5.1 on this Mac: system_profiler device_vendorID 0x054C, device_productID 0x0DF0 (21.11.2026).",
+  "sony": {
+    "usbVendorIDs": [
+      "0x054C"
+    ],
+    "nameMarkers": [
+      "sony",
+      "wh-1000xm",
+      "wf-1000xm",
+      "linkbuds",
+      "wh-ch720n",
+      "ult wear"
+    ],
+    "models": {
+      "sony-wh-1000xm5": {
+        "productIDs": [
+          "0x0DF0"
+        ],
+        "verifiedOnHardware": true
+      }
+    }
+  }
+}

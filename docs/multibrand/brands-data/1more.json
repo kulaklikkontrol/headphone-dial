@@ -1,0 +1,160 @@
+{
+  "id": "1more",
+  "displayName": "1MORE",
+  "accentHex": "#D71920",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "1more"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı",
+      "trSource": "translation"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "1more-sonoflow-hq60",
+      "name": "1MORE SonoFlow HQ60",
+      "btNamePatterns": [
+        "1more sonoflow hq60"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 65,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://usa.1more.com/products/1more-sonoflow-max-hq60"
+      ]
+    },
+    {
+      "id": "1more-sonoflow-hq31",
+      "name": "1MORE SonoFlow HQ31",
+      "btNamePatterns": [
+        "1more sonoflow hq31"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://usa.1more.com/products/1more-hq31-wireless-headphones"
+      ]
+    },
+    {
+      "id": "1more-open-fit-s10s",
+      "name": "1MORE Open-Fit S10s",
+      "btNamePatterns": [
+        "1more open-fit s10s",
+        "1more open fit s10s"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://usa.1more.com/products/1more-open-fit-s10s"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "1more-clip-s20-ultra",
+      "name": "1MORE Clip S20 Ultra",
+      "btNamePatterns": [
+        "1more clip s20 ultra"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 8.5,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://usa.1more.com/products/1more-clip-s20-ultra"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "1more-wireless-buds-q10",
+      "name": "1MORE Wireless Buds Q10",
+      "btNamePatterns": [
+        "1more wireless buds q10",
+        "1more q10"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 7.5,
+      "caseHours": 26,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://usa.1more.com/products/1more-true-wireless-headphones-q10"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://usa.1more.com/products/1more-clip-s20-ultra",
+    "https://usa.1more.com/products/1more-hq31-wireless-headphones",
+    "https://usa.1more.com/products/1more-open-fit-s10s",
+    "https://usa.1more.com/products/1more-sonoflow-max-hq60",
+    "https://usa.1more.com/products/1more-true-wireless-headphones-q10"
+  ],
+  "notes": ""
+}

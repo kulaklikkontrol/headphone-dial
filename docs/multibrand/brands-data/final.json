@@ -1,0 +1,196 @@
+{
+  "id": "final",
+  "displayName": "final",
+  "accentHex": "#222222",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "final ze",
+    "final ux",
+    "ze8000",
+    "ze3000"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "final-ze8000-mk2",
+      "name": "final ZE8000 MK2",
+      "btNamePatterns": [
+        "ze8000 mk2",
+        "final ze8000 mk2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://final-inc.com/products/ze8000mk2-jp"
+      ]
+    },
+    {
+      "id": "final-ze8000",
+      "name": "final ZE8000",
+      "btNamePatterns": [
+        "ze8000",
+        "final ze8000"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://final-inc.com/products/ze8000-jp"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "final-ze3000",
+      "name": "final ZE3000",
+      "btNamePatterns": [
+        "ze3000",
+        "final ze3000"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://snext-final.com/en/products/detail/ZE3000"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "final-ze3000-sv",
+      "name": "final ZE3000 SV",
+      "btNamePatterns": [
+        "ze3000 sv",
+        "final ze3000 sv"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://final-inc.com/products/ze3000-sv-jp"
+      ]
+    },
+    {
+      "id": "final-ux3000",
+      "name": "final UX3000",
+      "btNamePatterns": [
+        "final ux3000",
+        "ux3000"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX LL"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://final-inc.com/products/ux3000-jp"
+      ]
+    },
+    {
+      "id": "final-ux5000",
+      "name": "final UX5000",
+      "btNamePatterns": [
+        "final ux5000",
+        "ux5000"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://final-inc.com/products/ux5000-jp"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://final-inc.com/products/ux3000-jp",
+    "https://final-inc.com/products/ux5000-jp",
+    "https://final-inc.com/products/ze3000-sv-jp",
+    "https://final-inc.com/products/ze8000-jp",
+    "https://final-inc.com/products/ze8000mk2-jp",
+    "https://snext-final.com/en/products/detail/ZE3000"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,405 @@
+{
+  "id": "marshall",
+  "displayName": "Marshall",
+  "accentHex": "#000000",
+  "bluetoothCompanyIDs": [
+    "0x065A"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "marshall",
+    "major v",
+    "major iv",
+    "monitor iii a.n.c",
+    "motif ii a.n.c",
+    "minor iv"
+  ],
+  "companionApp": {
+    "name": "Marshall Bluetooth",
+    "ios": "https://apps.apple.com/app/marshall-bluetooth/id1351654161",
+    "android": "https://play.google.com/store/apps/details?id=com.zoundindustries.marshallbt",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancelling",
+      "tr": "Gürültü engelleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "official"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Adaptive Loudness",
+        "tr": "Uyarlanabilir Ses Yüksekliği",
+        "note": "Monitor III A.N.C. app sound feature (tonal balance adapts to surroundings); not a noise-control mode. TR is a translation."
+      },
+      {
+        "en": "Soundstage",
+        "tr": "Soundstage",
+        "note": "Monitor III A.N.C. spatial audio feature; product name kept untranslated."
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification found; control is via the proprietary Marshall Bluetooth app."
+  },
+  "pairingMode": {
+    "en": "With the headphones on, double press the control knob until the LED pulses slow blue, then select the product from your device's Bluetooth list.",
+    "tr": "Kulaklık açıkken LED yavaşça mavi yanıp sönene kadar kontrol düğmesine iki kez basın, ardından cihazınızın Bluetooth listesinden ürünü seçin.",
+    "source": "https://www.marshall.com/us/en/product/monitor-iii-anc?pid=1006861"
+  },
+  "multipointHowTo": {
+    "en": "Multipoint is always on: pair a second device in pairing mode and the product stays connected to two devices at a time.",
+    "tr": "Çoklu bağlantı her zaman açıktır: ikinci bir cihazı eşleştirme modunda eşleştirin; ürün aynı anda iki cihaza bağlı kalır.",
+    "source": "https://www.marshall.com/us/en/product/monitor-iii-anc?pid=1006861"
+  },
+  "models": [
+    {
+      "id": "marshall-monitor-iii-anc",
+      "name": "Monitor III A.N.C.",
+      "btNamePatterns": [
+        "monitor iii a.n.c."
+      ],
+      "form": "overEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 70,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Push the ANC button to toggle between noise cancelling and transparency.",
+          "tr": "Gürültü engelleme ve şeffaflık arasında geçiş yapmak için ANC düğmesine basın."
+        },
+        "pairing": {
+          "en": "With the headphones on, double press the control knob until the LED pulses slow blue (or hold it 2 s when off).",
+          "tr": "Kulaklık açıkken LED yavaşça mavi yanıp sönene kadar kontrol düğmesine iki kez basın (kapalıyken 2 saniye basılı tutun)."
+        },
+        "multipoint": {
+          "en": "No setting needed: it connects to two devices at a time and remembers up to 8 paired devices.",
+          "tr": "Ayar gerekmez: aynı anda iki cihaza bağlanır ve önceden eşleştirilmiş 8 cihaza kadar hatırlar."
+        }
+      },
+      "sources": [
+        "https://www.marshall.com/us/en/product/monitor-iii-anc?pid=1009163",
+        "https://www.marshall.com/us/en/product/monitor-iii-anc?pid=1006861",
+        "https://downloads.ctfassets.net/javen7msabdh/Y4lwjaW2ma8v33Kx2ZXCz/d55009139a27c6786e45675a034af6e2/Marshall-Monitor-III-ANC-All-Languages.pdf",
+        "https://www.marshall.com/us/en/support/headphones/support-for-monitor-iii-anc/noise-cancelling",
+        "https://www.marshall.com/support/headphones/support-for-monitor-iii-anc/firmware-update",
+        "https://group.marshall.com/2024/11/13/marshall-group-reports-strong-profitable-growth-in-the-third-quarter/"
+      ]
+    },
+    {
+      "id": "marshall-major-v",
+      "name": "Major V",
+      "btNamePatterns": [
+        "major v",
+        "major v [le]"
+      ],
+      "form": "onEar",
+      "year": 2024,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": 100,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "With the headphones on, double press the control knob until the LED pulses slow blue (or hold it 2 s when off).",
+          "tr": "Kulaklık açıkken LED yavaşça mavi yanıp sönene kadar kontrol düğmesine iki kez basın (kapalıyken 2 saniye basılı tutun)."
+        },
+        "multipoint": {
+          "en": "No setting needed: it connects to two devices at a time and remembers up to 10 paired devices.",
+          "tr": "Ayar gerekmez: aynı anda iki cihaza bağlanır ve önceden eşleştirilmiş 10 cihaza kadar hatırlar."
+        }
+      },
+      "sources": [
+        "https://www.marshall.com/us/en/product/major-v?pid=1006832",
+        "https://assets.ctfassets.net/javen7msabdh/6zeyYlfKH9wC7wboNAZP6F/169da7cf801bc192c0d53d0a89762ce2/Marshall_Major_V_OLM_R1_0__en.pdf",
+        "https://www.marshall.com/support/headphones/support-for-major-v/firmware-update",
+        "https://group.marshall.com/2024/09/09/marshall-reports-another-strong-quarter-of-growth/"
+      ]
+    },
+    {
+      "id": "marshall-motif-ii-anc",
+      "name": "Motif II A.N.C.",
+      "btNamePatterns": [
+        "motif ii a.n.c."
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Long touch either earbud to toggle between noise cancelling and transparency.",
+          "tr": "Gürültü engelleme ve şeffaflık arasında geçiş yapmak için kulaklıklardan birine uzun dokunun."
+        },
+        "pairing": {
+          "en": "With the earbuds in the open case, press and hold the case button until the LED pulses slow blue.",
+          "tr": "Kulaklıklar kapağı açık kutudayken LED yavaşça mavi yanıp sönene kadar kutu düğmesini basılı tutun."
+        },
+        "multipoint": {
+          "en": "No setting needed: it auto-connects to the two most recently used available devices.",
+          "tr": "Ayar gerekmez: kullanılabilir son iki cihaza otomatik olarak bağlanır."
+        }
+      },
+      "sources": [
+        "https://www.marshall.com/us/en/product/motif-ii-anc",
+        "https://www.marshall.com/us/en/product/motif-ii-anc?pid=1006450",
+        "https://assets.ctfassets.net/javen7msabdh/3rOHr1Fv7SopETXNQXmGsP/4daea979f1af7ee5c384badecace8bf3/Marshall-Motif-II-ANC-User-Manual_EN.pdf",
+        "https://group.marshall.com/2024/02/15/a-record-breaking-2023-and-a-new-era-for-marshall/"
+      ]
+    },
+    {
+      "id": "marshall-minor-iv",
+      "name": "Minor IV",
+      "btNamePatterns": [
+        "minor iv"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "pairing": {
+          "en": "With the earbuds in the open case, press and hold the button on the bottom of the case until the LED pulses slow blue.",
+          "tr": "Kulaklıklar kapağı açık kutudayken LED yavaşça mavi yanıp sönene kadar kutunun altındaki düğmeyi basılı tutun."
+        },
+        "multipoint": {
+          "en": "No setting needed: it connects to two devices at a time and remembers up to 8 paired devices.",
+          "tr": "Ayar gerekmez: aynı anda iki cihaza bağlanır ve önceden eşleştirilmiş 8 cihaza kadar hatırlar."
+        }
+      },
+      "sources": [
+        "https://www.marshall.com/us/en/product/minor-iv",
+        "https://www.marshall.com/us/en/product/minor-iv?pid=1006653",
+        "https://assets.ctfassets.net/javen7msabdh/fUCttxti3JXutMGHcqfAW/75ecc0655ac73c5f4dc384002ce35121/Marshall_Minor_IV_OLM_R1_2__en.pdf",
+        "https://group.marshall.com/2024/09/09/marshall-reports-another-strong-quarter-of-growth/"
+      ]
+    },
+    {
+      "id": "marshall-major-iv",
+      "name": "Major IV",
+      "btNamePatterns": [
+        "major iv"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 80,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Push and hold the control knob for 4 seconds until the LED blinks blue.",
+          "tr": "LED mavi yanıp sönene kadar kontrol düğmesini 4 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.marshall.com/us/en/product/major-iv",
+        "https://www.marshall.com/us/en/product/major-iv?pid=1005773",
+        "https://assets.ctfassets.net/javen7msabdh/vzQ3XbFS8MEIRU6gF5j7T/b8664637be2ff28ff88ae319dd3651ae/Marshall-Major-IV-User-Manual.pdf"
+      ]
+    },
+    {
+      "id": "marshall-monitor-ii-anc",
+      "name": "Monitor II A.N.C.",
+      "btNamePatterns": [
+        "marshall monitor ii a.n.c.",
+        "monitor ii anc",
+        "monitor ii a.n.c."
+      ],
+      "form": "overEar",
+      "year": 2020,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.marshall.com/us/en/support/headphones/support-for-monitor-ii-anc",
+        "https://www.marshall.com/tr/en/product/monitor-ii-anc"
+      ]
+    },
+    {
+      "id": "marshall-mid-anc",
+      "name": "Mid A.N.C.",
+      "btNamePatterns": [
+        "marshall mid a.n.c.",
+        "mid a.n.c.",
+        "marshall mid anc"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.marshall.com/us/en/support/headphones/support-for-mid-anc"
+      ]
+    },
+    {
+      "id": "marshall-milton-anc",
+      "name": "Milton A.N.C.",
+      "btNamePatterns": [
+        "marshall milton a.n.c.",
+        "milton a.n.c.",
+        "milton anc"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.marshall.com/us/en/support/headphones/support-for-milton-anc"
+      ]
+    },
+    {
+      "id": "marshall-major-iii-bluetooth",
+      "name": "Major III Bluetooth",
+      "btNamePatterns": [
+        "marshall major iii bluetooth",
+        "major iii bluetooth",
+        "major iii"
+      ],
+      "form": "onEar",
+      "year": 2018,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.marshall.com/us/en/support/headphones/support-for-major-iii-bluetooth"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "marshall-motif-anc",
+      "name": "Motif A.N.C.",
+      "btNamePatterns": [
+        "marshall motif a.n.c.",
+        "motif a.n.c.",
+        "marshall motif anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 4.5,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.marshall.com/us/en/support/headphones/support-for-motif-anc"
+      ]
+    },
+    {
+      "id": "marshall-minor-iii",
+      "name": "Minor III",
+      "btNamePatterns": [
+        "marshall minor iii",
+        "minor iii"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 5,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.marshall.com/us/en/support/headphones/support-for-minor-iii"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.marshall.com/us/en/",
+    "https://apps.apple.com/app/marshall-bluetooth/id1351654161",
+    "https://play.google.com/store/apps/details?id=com.zoundindustries.marshallbt",
+    "https://www.marshall.com/us/en/product/monitor-iii-anc?pid=1006861",
+    "https://downloads.ctfassets.net/javen7msabdh/Y4lwjaW2ma8v33Kx2ZXCz/d55009139a27c6786e45675a034af6e2/Marshall-Monitor-III-ANC-All-Languages.pdf",
+    "https://www.marshall.com/us/en/support/headphones/support-for-monitor-iii-anc"
+  ],
+  "notes": "SIG company ID 0x065A is 'Marshall Group AB'; older products (e.g. Motif II A.N.C. manual) are credited to Zound Industries International AB, which has no separate SIG entry. Official TR terms 'Gürültü engelleme' / 'şeffaflık' come from the Turkish section of the Monitor III A.N.C. all-language manual; 'Kapalı' (Off) is a translation. accentHex is the marshall.com theme-color (#000000). Off mode is confirmed only for Motif II A.N.C. (manual: ANC / Transparency / Off); the Monitor III A.N.C. button toggles ANC and Transparency only and no official page mentions an Off mode, so 'off' is omitted for it. Major V, Minor IV and Major IV have no ANC. Google Fast Pair = true for Major V and Monitor III A.N.C. is based on official firmware release notes ('Google Fast Pair re-submission passed'); other models unknown. Codecs for Motif II A.N.C. and Minor IV are not listed on official pages (they are only called 'LE Audio-ready'), so codecs are empty; Major IV codecs are not listed either. batteryHours for non-ANC models (Major V, Minor IV, Major IV) is plain playtime. Major IV: the product page lists 'Bluetooth multipoint connectivity: Yes' but its spec table says 'Dual Master: No', so multipoint is null; it has no companion app ('these headphones work independently'); its release year is not on an official page. Major V/Minor IV years come from Marshall Group's Q2 2024 report, Monitor III A.N.C. from the Q3 2024 report, Motif II A.N.C. from the full-year 2023 report. Major V can advertise a second LE Audio entry 'MAJOR V [LE]' (per manual reset section). 'monitor' alone is avoided as a name marker because of collisions."
+}

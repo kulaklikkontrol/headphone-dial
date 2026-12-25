@@ -1,0 +1,187 @@
+{
+  "id": "soundpeats",
+  "displayName": "SoundPEATS",
+  "accentHex": "#1F6FEB",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "soundpeats"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "soundpeats-air5-pro-plus",
+      "name": "SoundPEATS Air5 Pro+",
+      "btNamePatterns": [
+        "soundpeats air5 pro+",
+        "soundpeats air5 pro plus"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Lossless",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://soundpeats.com/products/air5-pro-plus-tws-earbuds-xmems-10mm-drivers-hi-res-audio-ldac-aptx-lossless"
+      ]
+    },
+    {
+      "id": "soundpeats-cc3-pro",
+      "name": "SoundPEATS CC3 Pro",
+      "btNamePatterns": [
+        "soundpeats cc3 pro"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 10,
+      "caseHours": 44,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://soundpeats.com/products/cc3-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "soundpeats-uu2",
+      "name": "SoundPEATS UU2",
+      "btNamePatterns": [
+        "soundpeats uu2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 10,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://soundpeats.com/products/uu2-clip-on-earbuds"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "soundpeats-clip1",
+      "name": "SoundPEATS Clip1",
+      "btNamePatterns": [
+        "soundpeats clip1"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://soundpeats.com/products/clip1"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "soundpeats-cove-pro",
+      "name": "SoundPEATS Cove Pro",
+      "btNamePatterns": [
+        "soundpeats cove pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://soundpeats.com/products/cove-pro-over-ear-headphones-56db-adaptive-anc-headphones-with-95h-playtime-7-mic-ai-enc"
+      ]
+    },
+    {
+      "id": "soundpeats-air6-hs",
+      "name": "SoundPEATS Air6 HS",
+      "btNamePatterns": [
+        "soundpeats air6 hs"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 9,
+      "caseHours": 45,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://soundpeats.com/products/air6-hs-semi-in-ear-earbuds"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://soundpeats.com/products/air5-pro-plus-tws-earbuds-xmems-10mm-drivers-hi-res-audio-ldac-aptx-lossless",
+    "https://soundpeats.com/products/air6-hs-semi-in-ear-earbuds",
+    "https://soundpeats.com/products/cc3-pro",
+    "https://soundpeats.com/products/clip1",
+    "https://soundpeats.com/products/cove-pro-over-ear-headphones-56db-adaptive-anc-headphones-with-95h-playtime-7-mic-ai-enc",
+    "https://soundpeats.com/products/uu2-clip-on-earbuds"
+  ],
+  "notes": ""
+}

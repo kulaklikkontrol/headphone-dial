@@ -1,0 +1,9 @@
+"${applicationName} ile gürültü modunu değiştir" = "Cycle noise mode in ${applicationName}";
+"${applicationName} modu değiştir" = "Change mode in ${applicationName}";
+"${applicationName} ile ${mode} moduna geç" = "Switch ${applicationName} to ${mode}";
+"${applicationName} ${mode}" = "${applicationName} ${mode}";
+"${applicationName} pil durumu" = "${applicationName} battery";
+"${applicationName} ile kulaklık pilini söyle" = "How much battery do my headphones have in ${applicationName}";
+"${applicationName} ile ${profile} profilini uygula" = "Apply ${profile} in ${applicationName}";
+"${applicationName} ${profile}" = "${applicationName} ${profile}";
+"${applicationName} ile sesi Mac'e al" = "Play on Mac with ${applicationName}";

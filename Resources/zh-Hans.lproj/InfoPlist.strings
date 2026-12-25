@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Headphone Dial";
+"CFBundleName" = "Headphone Dial";
+"NSBluetoothAlwaysUsageDescription" = "Headphone Dial 使用蓝牙来连接您的耳机并读取其电量和型号。仅在支持的耳机（例如 Sony WH-1000XM5）上更改设置。";
+"NSHumanReadableCopyright" = "与任何耳机品牌均无关联。";

@@ -1,0 +1,373 @@
+{
+  "id": "oneplus",
+  "displayName": "OnePlus",
+  "accentHex": "#F50514",
+  "bluetoothCompanyIDs": [
+    "0x072F",
+    "0x079A"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "oneplus"
+  ],
+  "companionApp": {
+    "name": "HeyMelody",
+    "ios": "https://apps.apple.com/gb/app/heymelody/id1564626893",
+    "android": "https://play.google.com/store/apps/details?id=com.heytap.headset",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise Cancellation",
+      "tr": "Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency Mode",
+      "tr": "Şeffaflık Modu",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Smart Adaptive Noise Cancellation",
+      "tr": "Akıllı Uyarlanabilir Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "extra": [
+      {
+        "en": "Zen Mode Air",
+        "tr": "Zen Mode Air",
+        "note": "White-noise focus mode (long press 3 s) on Buds Pro 3 and Buds Pro 2, per official manual/spec page; name kept as printed."
+      },
+      {
+        "en": "Smart Scene Noise Cancellation",
+        "tr": "Akıllı Sahne Gürültü Engelleme",
+        "note": "Buds 3 product page; intensity levels printed as Mild, Moderate, Max (Hafif, Orta, Maksimum)."
+      },
+      {
+        "en": "Faint / Smart / Extreme",
+        "tr": "Hafif / Akıllı / Ekstrem",
+        "note": "Buds Pro 2 product page: three smart noise cancelation modes 'Faint, Smart, and Extreme'."
+      }
+    ],
+    "off": {
+      "en": "ANC off",
+      "tr": "ANC kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official, public, freely licensed control protocol spec found. Control is via OnePlus phone built-in 'Wireless Earphones' settings or the proprietary HeyMelody app."
+  },
+  "pairingMode": {
+    "en": "Put the earbuds in the case, open the lid, press and hold the case button for 2 s until the white light flashes, then select the earbuds in Bluetooth settings (OnePlus 6 or later: open the case near the phone and follow the on-screen prompt).",
+    "tr": "Kulaklıkları kutuya koyup kapağı açın, beyaz ışık yanıp sönene kadar kutudaki düğmeyi 2 sn basılı tutun, ardından Bluetooth ayarlarından kulaklığı seçin (OnePlus 6 ve sonrası: kutuyu telefonun yanında açıp ekrandaki talimatları izleyin).",
+    "source": "https://service.oneplus.com/content/dam/support/user-manuals/common/User_Guide_OnePlus_Nord_Buds_3_Pro_UK_Europe.pdf"
+  },
+  "multipointHowTo": {
+    "en": "On OnePlus phones (OxygenOS 12+) turn on dual-device connection in Settings > Bluetooth > [earbuds] > Earbud functions; on other Android/iOS devices use the HeyMelody app.",
+    "tr": "OnePlus telefonlarda (OxygenOS 12+) Ayarlar > Bluetooth > [kulaklık] > Kulaklık işlevleri'nden çift cihaz bağlantısını açın; diğer Android/iOS cihazlarda HeyMelody uygulamasını kullanın.",
+    "source": "https://www.oneplus.com/global/oneplus-nord-buds-4-pro"
+  },
+  "models": [
+    {
+      "id": "oneplus-buds-pro-3",
+      "name": "OnePlus Buds Pro 3",
+      "btNamePatterns": [
+        "oneplus buds pro 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Zen Mode Air"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LHDC 5.0",
+        "AAC",
+        "SBC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 25.5,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the press area on either earbud for 1 s to switch between noise reduction and transparent mode.",
+          "tr": "Gürültü azaltma ile şeffaf mod arasında geçiş için herhangi bir kulaklığın basma alanını 1 sn basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case, open the lid and press and hold the function button for 2 s until the white light flashes, then select \"OnePlus Buds Pro 3\" in Bluetooth settings.",
+          "tr": "Kulaklıkları kutuya koyup kapağı açın, beyaz ışık yanıp sönene kadar fonksiyon düğmesini 2 sn basılı tutun, ardından Bluetooth ayarlarından \"OnePlus Buds Pro 3\" seçin."
+        }
+      },
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-buds-pro-3",
+        "https://www.oneplus.com/global/oneplus-buds-pro-3/specs",
+        "https://s3.ap-southeast-1.amazonaws.com/sgp-sow-cms-oppo-com/cms/userManual/manual/b1d341c5-1dc2-462e-a848-1fa0088be3b0/OnePlus%20Buds%20Pro%203_User%20Guide.pdf"
+      ]
+    },
+    {
+      "id": "oneplus-buds-3",
+      "name": "OnePlus Buds 3",
+      "btNamePatterns": [
+        "oneplus buds 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LHDC",
+        "AAC",
+        "SBC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6.5,
+      "caseHours": 28,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the press area for 1.5 s to switch between noise reduction and transparency (default).",
+          "tr": "Gürültü azaltma ile şeffaflık arasında geçiş için basma alanını 1,5 sn basılı tutun (varsayılan)."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case with the lid open, press and hold the setup button on the charging case for 2 s, then select \"OnePlus Buds 3\" in Bluetooth settings.",
+          "tr": "Kulaklıkları kapağı açık kutuya koyun, şarj kutusundaki kurulum düğmesini 2 sn basılı tutun, ardından Bluetooth ayarlarından \"OnePlus Buds 3\" seçin."
+        }
+      },
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-buds-3",
+        "https://www.oneplus.com/global/oneplus-buds-3/specs",
+        "https://www.oneplus.com/us/buds-3",
+        "https://s3.ap-southeast-1.amazonaws.com/sgp-sow-cms-oppo-com/cms/userManual/manual/019236a6-7c91-40f8-8f89-3a11851de17c/OnePlus%20Buds%203_Quick%20Guide_US.pdf"
+      ]
+    },
+    {
+      "id": "oneplus-nord-buds-3-pro",
+      "name": "OnePlus Nord Buds 3 Pro",
+      "btNamePatterns": [
+        "oneplus nord buds 3 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "AAC",
+        "SBC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 5.5,
+      "caseHours": 20,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold the touch area for 1 s to switch between noise reduction and transparent mode.",
+          "tr": "Gürültü azaltma ile şeffaf mod arasında geçiş için dokunmatik alana 1 sn dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case, open the lid and press and hold the function button for 2 s until the white light flashes, then select \"OnePlus Nord Buds 3 Pro\" in Bluetooth settings.",
+          "tr": "Kulaklıkları kutuya koyup kapağı açın, beyaz ışık yanıp sönene kadar fonksiyon düğmesini 2 sn basılı tutun, ardından Bluetooth ayarlarından \"OnePlus Nord Buds 3 Pro\" seçin."
+        }
+      },
+      "sources": [
+        "https://www.oneplus.com/uk/oneplus-nord-buds-3-pro",
+        "https://www.oneplus.com/uk/oneplus-nord-buds-3-pro/specs",
+        "https://service.oneplus.com/content/dam/support/user-manuals/common/User_Guide_OnePlus_Nord_Buds_3_Pro_UK_Europe.pdf"
+      ]
+    },
+    {
+      "id": "oneplus-buds-pro-2",
+      "name": "OnePlus Buds Pro 2",
+      "btNamePatterns": [
+        "oneplus buds pro 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Zen Mode Air"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LHDC",
+        "AAC",
+        "SBC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 25,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the press area for 1 s to switch between \"Intelligent noise cancellation\" and \"Transparency\" (default).",
+          "tr": "\"Akıllı gürültü engelleme\" ile \"Şeffaflık\" arasında geçiş için basma alanını 1 sn basılı tutun (varsayılan)."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case with the lid open, press and hold the setup button on the charging case for 2 s, then select \"OnePlus Buds Pro 2\" in Bluetooth settings.",
+          "tr": "Kulaklıkları kapağı açık kutuya koyun, şarj kutusundaki kurulum düğmesini 2 sn basılı tutun, ardından Bluetooth ayarlarından \"OnePlus Buds Pro 2\" seçin."
+        }
+      },
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-buds-pro-2",
+        "https://www.oneplus.com/ie/oneplus-buds-pro-2",
+        "https://service.oneplus.com/content/dam/support/user-manuals/en/OnePlus_Buds_Pro_2_Product_Manual_Warranty_Card_EU.pdf"
+      ]
+    },
+    {
+      "id": "oneplus-buds-4",
+      "name": "OnePlus Buds 4",
+      "btNamePatterns": [
+        "oneplus buds 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC 5.0"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-buds-4"
+      ]
+    },
+    {
+      "id": "oneplus-nord-buds-4",
+      "name": "OnePlus Nord Buds 4",
+      "btNamePatterns": [
+        "oneplus nord buds 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 6.5,
+      "caseHours": 27,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-nord-buds-4"
+      ]
+    },
+    {
+      "id": "oneplus-nord-buds-3",
+      "name": "OnePlus Nord Buds 3",
+      "btNamePatterns": [
+        "oneplus nord buds 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": 28,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-nord-buds-3/specs"
+      ]
+    },
+    {
+      "id": "oneplus-buds-pro",
+      "name": "OnePlus Buds Pro",
+      "btNamePatterns": [
+        "oneplus buds pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oneplus.com/global/oneplus-buds-pro"
+      ]
+    },
+    {
+      "id": "oneplus-buds-z2",
+      "name": "OnePlus Buds Z2",
+      "btNamePatterns": [
+        "oneplus buds z2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 5,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oneplus.com/tn_en/oneplus-buds-z2"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://service.oneplus.com/global/user-manual",
+    "https://service.oneplus.com/content/dam/support/user-manuals/common/User_Guide_OnePlus_Nord_Buds_3_Pro_UK_Europe.pdf",
+    "https://www.oneplus.com/global/oneplus-nord-buds-4-pro",
+    "https://play.google.com/store/apps/details?id=com.heytap.headset",
+    "https://apps.apple.com/gb/app/heymelody/id1564626893",
+    "https://www.oneplus.com/tr"
+  ],
+  "notes": "Bluetooth company IDs: 0x072F = OnePlus Electronics (Shenzhen) Co., Ltd.; 0x079A = parent OPPO (GuangDong Oppo Mobile Telecommunications Corp., Ltd.), included as a secondary ID because OnePlus/OPPO share the HeyMelody/HeyTap platform. Turkish: oneplus.com/tr exists but product/spec pages are in English, so all TR strings are translations. Companion app: HeyMelody (publisher Guangdong Heytap Technology Corp., Ltd.) for non-OnePlus Android/iOS; OnePlus phones use the built-in 'Wireless Earphones' settings (Settings > Bluetooth). The iOS listing returned 404 on the US App Store at research time (present in GB/IN/AU/TR/DE), so the GB URL is used. Battery: batteryHours/caseHours are ANC on, 50% volume, AAC, per official specs. Buds Pro 3 specs page says Earphone + Case 25.5 h (ANC on) while the product-page footnote says 25 h; 25.5 used. ANC-off figures: Buds Pro 3 10/43 h, Buds 3 10/44 h, Nord Buds 3 Pro 12/44 h, Buds Pro 2 9/39 h. Modes: 'off' is inferred from official battery specs listing 'ANC off' playback; the default 1 s/1.5 s long-press only toggles noise cancellation <-> transparency. Adaptive: Buds Pro 3 'Adaptive Noise Canceling'; Buds 3 and Buds Pro 2 'Smart Adaptive Noise Cancellation' (specs); Nord Buds 3 Pro product page mentions 'smart adaptive noise cancellation' (specs page just says 'Active Noise Cancellation'). Buds Pro 2 manual calls ANC 'Intelligent noise cancellation'. Multipoint: printed as 'Dual Connection' (Buds 3, Nord Buds 3 Pro, Buds Pro 2) / 'Dual Device Connection' (Buds Pro 3). The how-to path comes from the official Nord Buds 4 Pro page footnote (same family/app); none of the four manuals give a button step for it, so buttonSteps.multipoint is omitted. Google Fast Pair is stated on all four official pages (needs OnePlus 6+ on Android 11+ per footnotes). btNamePatterns are from the manuals ('select \"OnePlus ...\"'). Null fields: year for all models (no official launch date found on allowed pages); wearDetection for all (no official in-ear detection statement; the manuals' 'earphone fit detection' is an ear-tip fit test, not wear detection). Buds 3 / Buds Pro 2 manuals say to hold the case 'setup button' 2 s but mention no light colour. The Buds Pro 3 and Nord Buds 3 Pro manuals say 'function button' 2 s until the white indicator flashes. Factory reset on all four is 15 s until red. Codecs: Buds 3 / Buds Pro 2 specs print 'LHDC' (Buds 3 page text says LHDC 5.0; Buds Pro 2 page says LHDC 4.0 with an update to 5.0 planned). Buds Pro 2 has no separate /specs URL (404); its specs come from the specs section of the product page."
+}

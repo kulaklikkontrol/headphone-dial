@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Headphone Dial";
+"CFBundleName" = "Headphone Dial";
+"NSBluetoothAlwaysUsageDescription" = "Headphone Dial は、ヘッドホンの接続とバッテリー・モデルの読み取りのために Bluetooth を使用します。設定の変更は対応するヘッドホン（例：Sony WH-1000XM5）でのみ行います。";
+"NSHumanReadableCopyright" = "いずれのヘッドホンブランドとも提携していません。";

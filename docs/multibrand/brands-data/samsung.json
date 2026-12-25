@@ -1,0 +1,556 @@
+{
+  "id": "samsung",
+  "displayName": "Samsung",
+  "accentHex": "#1428A0",
+  "bluetoothCompanyIDs": [
+    "0x0075"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "galaxy buds",
+    "samsung"
+  ],
+  "companionApp": {
+    "name": "Galaxy Wearable",
+    "ios": null,
+    "android": "https://play.google.com/store/apps/details?id=com.samsung.android.app.watchmanager",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active noise cancelling",
+      "tr": "Aktif gürültü önleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Ambient sound",
+      "tr": "Ortam sesi",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Adaptif",
+      "trSource": "official"
+    },
+    "extra": [
+      {
+        "en": "Voice detect",
+        "tr": "Ses algılama",
+        "trSource": "translation",
+        "note": "Auto-switches to Ambient sound when you start talking (Buds2 Pro, Buds3 Pro)"
+      },
+      {
+        "en": "Siren detect",
+        "tr": "Siren algılama",
+        "trSource": "official",
+        "note": "Buds3 Pro: switches to Ambient sound when a siren is detected (part of 'Auto switch to ambient sound')"
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public protocol specification found; control is via the Galaxy Wearable app only."
+  },
+  "pairingMode": {
+    "en": "Put the earbuds in the charging case, then touch and hold both earbuds for more than 3 seconds to enter Bluetooth pairing mode (Buds3 / Buds3 Pro: press the Connect button on the case for more than 3 seconds).",
+    "tr": "Kulaklıkları şarj kutusuna koyun, ardından Bluetooth eşleştirme moduna girmek için iki kulaklığa da dokunup 3 saniyeden fazla basılı tutun (Buds3 / Buds3 Pro: kutudaki Bağlan düğmesine 3 saniyeden fazla basın).",
+    "source": "https://www.samsung.com/us/support/answer/ANS10001319/"
+  },
+  "multipointHowTo": {
+    "en": "Samsung has no classic simultaneous multipoint; instead, turn on Galaxy Wearable → Earbuds settings → Seamless earbud connection (Auto Switch) to move the earbuds automatically between Galaxy devices signed in to the same Samsung account.",
+    "tr": "Samsung'da klasik eşzamanlı çoklu bağlantı yoktur; bunun yerine Galaxy Wearable → Kulaklık ayarları → Sorunsuz kulaklık bağlantısı seçeneğini açarak kulaklığın aynı Samsung hesabındaki Galaxy cihazlar arasında otomatik geçmesini sağlayın.",
+    "source": "https://www.samsung.com/us/support/answer/ANS10001319/"
+  },
+  "models": [
+    {
+      "id": "samsung-galaxy-buds3-pro",
+      "name": "Galaxy Buds3 Pro",
+      "btNamePatterns": [
+        "galaxy buds3 pro"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC",
+        "SSC UHQ"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 26,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With pinch and hold set to Switch noise controls, pinch and hold an earbud to cycle Ambient sound → Adaptive → Active noise cancelling.",
+          "tr": "Parmaklarla sıkıştırıp tutma özelliği Gürültü kontrollerini değiştir moduna ayarlıyken kulaklıkta parmaklarınızı sıkıştırıp tutarak Ortam sesi → Adaptif → Aktif gürültü önleme arasında geçiş yapın."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the charging case and press the Connect button for more than 3 seconds until the case light flashes red, green and blue.",
+          "tr": "Kulaklıkları şarj kutusuna koyun ve Bağlan düğmesine 3 saniyeden fazla süreyle basın."
+        }
+      },
+      "sources": [
+        "https://www.samsung.com/uk/audio-sound/galaxy-buds/galaxy-buds3-pro-silver-sm-r630nzaaeua/",
+        "https://downloadcenter.samsung.com/content/UM/202410/20241031153230962/R530_R630_UG_CA_ENG_D4.pdf",
+        "https://downloadcenter.samsung.com/content/UM/202507/20250715141035883/SM-R530_R630_UG_EU_Eng_Rev.1.4_250625.pdf",
+        "https://downloadcenter.samsung.com/content/UM/202507/20250715141035883/SM-R530_R630_UG_MEA_Tur_Rev.1.4_250709.pdf",
+        "https://www.samsung.com/tr/support/model/SM-R630NZAATUR/",
+        "https://www.samsung.com/us/support/answer/ANS10003394/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds3",
+      "name": "Galaxy Buds3",
+      "btNamePatterns": [
+        "galaxy buds3"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC",
+        "SSC UHQ"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With pinch and hold set to Switch noise controls, pinch and hold an earbud to turn Active noise cancelling on or off.",
+          "tr": "Parmaklarla sıkıştırıp tutma özelliği Gürültü kontrollerini değiştir moduna ayarlıyken kulaklıkta parmaklarınızı sıkıştırıp tutarak Aktif gürültü önlemeyi açıp kapatın."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the charging case and press the Connect button for more than 3 seconds until the case light flashes red, green and blue.",
+          "tr": "Kulaklıkları şarj kutusuna koyun ve Bağlan düğmesine 3 saniyeden fazla süreyle basın."
+        }
+      },
+      "sources": [
+        "https://www.samsung.com/uk/audio-sound/galaxy-buds/galaxy-buds3-silver-sm-r530nzaaeua/",
+        "https://downloadcenter.samsung.com/content/UM/202410/20241031153230962/R530_R630_UG_CA_ENG_D4.pdf",
+        "https://downloadcenter.samsung.com/content/UM/202507/20250715141035883/SM-R530_R630_UG_MEA_Tur_Rev.1.4_250709.pdf"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds3-fe",
+      "name": "Galaxy Buds3 FE",
+      "btNamePatterns": [
+        "galaxy buds3 fe"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.samsung.com/uk/audio-sound/galaxy-buds/galaxy-buds3-fe-grey-sm-r420nzaaeua/",
+        "https://news.samsung.com/global/samsung-introduces-galaxy-buds3-fe-with-iconic-design-enhanced-sound-and-galaxy-ai-integration",
+        "https://www.samsung.com/us/support/answer/ANS10003393/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds-fe",
+      "name": "Galaxy Buds FE",
+      "btNamePatterns": [
+        "galaxy buds fe"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 21,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With touch and hold set to Switch noise controls, touch and hold an earbud to switch between Active noise cancelling and Ambient sound.",
+          "tr": "Dokun ve basılı tut özelliği Gürültü kontrollerini değiştir moduna ayarlıyken kulaklığa dokunup basılı tutarak Aktif gürültü engelleme ile ortam sesi modu arasında geçiş yapın."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the charging case, then touch and hold both earbuds for more than 3 seconds until the battery light flashes red and green.",
+          "tr": "Kulaklıkları şarj kutusuna koyun, ardından iki kulaklığa da dokunup 3 saniyeden fazla basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.samsung.com/ca/audio-sound/galaxy-buds/galaxy-buds-fe-graphite-sm-r400nzaaxac/",
+        "https://downloadcenter.samsung.com/content/UM/202505/20250508153518260/SM-R400N_UM_EU_Eng_Rev.1.1_250428.pdf",
+        "https://downloadcenter.samsung.com/content/UM/202505/20250508153518260/SM-R400N_UM_MEA_Tur_Rev.1.1_250508.pdf",
+        "https://www.samsung.com/tr/support/model/SM-R400NZAATUR/",
+        "https://news.samsung.com/global/samsung-galaxy-s23-fe-galaxy-tab-s9-fe-and-galaxy-buds-fe-bring-standout-features-to-even-more-users"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds2-pro",
+      "name": "Galaxy Buds2 Pro",
+      "btNamePatterns": [
+        "galaxy buds2 pro"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Voice detect"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC HiFi"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 18,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With touch and hold set to noise controls, touch and hold an earbud to switch between Active noise cancelling and Ambient sound.",
+          "tr": "Dokun ve basılı tut özelliği gürültü kontrollerine ayarlıyken kulaklığa her dokunup basılı tuttuğunuzda Aktif gürültü engelleme ile ortam sesi modu arasında geçiş yapılır."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the charging case, then touch and hold both earbuds for more than 3 seconds to enter pairing mode.",
+          "tr": "Kulaklıkları şarj kutusuna koyun, ardından eşleştirme modu için kulaklığa dokunup 3 saniyeden fazla basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.samsung.com/uk/business/audio-sound/galaxy-buds/galaxy-buds2-pro-graphite-sm-r510nzaaeua/",
+        "https://downloadcenter.samsung.com/content/UM/202209/20220915160109332/SM-R510_UM_EU_Eng_Rev.1.0_220915.pdf",
+        "https://downloadcenter.samsung.com/content/UM/202210/20221017161540574/SM-R510_UM_MEA_Tur_Rev.1.0_220929.pdf",
+        "https://www.samsung.com/tr/support/model/SM-R510NZAATUR/",
+        "https://www.samsung.com/at/support/mobile-devices/galaxy-buds2-pro-vs-buds2-vs-buds-pro/",
+        "https://news.samsung.com/global/editorial-galaxy-buds2-pro-three-key-features-of-samsungs-top-of-the-line-earbuds-you-dont-want-to-miss"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds2",
+      "name": "Galaxy Buds2",
+      "btNamePatterns": [
+        "galaxy buds2"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "Samsung Scalable Codec"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 20,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With touch and hold set to noise controls, touch and hold an earbud to switch between Active noise cancelling and Ambient sound.",
+          "tr": "Dokun ve basılı tut özelliği gürültü kontrollerine ayarlıyken kulaklığa dokunup basılı tutarak Aktif gürültü engelleme ile ortam sesi modu arasında geçiş yapın."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the charging case, then touch and hold both earbuds for more than 3 seconds to enter pairing mode.",
+          "tr": "Kulaklıkları şarj kutusuna koyun, ardından eşleştirme modu için kulaklığa dokunup 3 saniyeden fazla basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.samsung.com/in/audio-sound/galaxy-buds/galaxy-buds2-graphite-sm-r177nzkainu/",
+        "https://downloadcenter.samsung.com/content/UM/202108/20210813101112196/SM-R177_UM_EU_Eng_Rev.1.0_210809.pdf",
+        "https://downloadcenter.samsung.com/content/UM/202108/20210818161700081/SM-R177_UM_MEA_Tur_Rev.1.0_210813.pdf",
+        "https://www.samsung.com/tr/support/model/SM-R177NZKATUR/",
+        "https://www.samsung.com/at/support/mobile-devices/galaxy-buds2-pro-vs-buds2-vs-buds-pro/",
+        "https://news.samsung.com/global/galaxy-history-%E2%91%A1-evolution-of-the-galaxy-buds-series-listening-innovation-that-eliminated-wires"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds-pro",
+      "name": "Samsung Galaxy Buds Pro (SM-R190)",
+      "btNamePatterns": [
+        "galaxy buds pro"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "Scalable"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 18,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With the preset touch-and-hold feature set to Switch noise controls (default), touch and hold the earbud to switch between active noise cancelling and ambient sound mode. Noise controls work only when wearing both earbuds.",
+          "tr": "Önceden ayarlı dokunup basılı tutma özelliği Gürültü kontrollerini değiştir (varsayılan) olarak ayarlıyken, aktif gürültü engelleme ile ortam sesi modu arasında geçiş yapmak için kulaklığa dokunup basılı tutun. Gürültü kontrolleri yalnızca her iki kulaklık takılıyken çalışır."
+        },
+        "pairing": {
+          "en": "Touch and hold both earbuds for more than three seconds while wearing them to enter Bluetooth pairing mode manually; a sound plays.",
+          "tr": "Bluetooth eşleştirme moduna elle girmek için kulaklıklar takılıyken her iki kulaklığa üç saniyeden uzun süre dokunup basılı tutun; bir ses çalar."
+        }
+      },
+      "sources": [
+        "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_UK&OriginYN=N&ModelType=N&ModelName=SM-R190&CttFileID=8170363&CDCttType=UM&VPath=UM%2F202106%2F20210603110459508%2FSM-R190_UM_EU_Eng_Rev.1.1_210603.pdf",
+        "https://news.samsung.com/global/meet-galaxy-buds-pro-epic-sound-for-every-moment",
+        "https://www.samsung.com/uk/business/audio-sound/galaxy-buds/galaxy-buds-pro-r190-sm-r190nzkaeua/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds-live",
+      "name": "Samsung Galaxy Buds Live (SM-R180)",
+      "btNamePatterns": [
+        "galaxy buds live"
+      ],
+      "form": "inEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "Scalable"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 21,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Make sure the preset touch-and-hold feature is set to Active noise cancelling (default), then touch and hold the earbud to turn active noise cancelling on or off.",
+          "tr": "Önceden ayarlı dokunup basılı tutma özelliğinin Aktif gürültü engelleme (varsayılan) olarak ayarlandığından emin olun, ardından aktif gürültü engellemeyi açmak veya kapatmak için kulaklığa dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "Touch and hold both earbuds while wearing them to enter Bluetooth pairing mode manually; you will hear a sound.",
+          "tr": "Bluetooth eşleştirme moduna elle girmek için kulaklıklar takılıyken her iki kulaklığa dokunup basılı tutun; bir ses duyacaksınız."
+        }
+      },
+      "sources": [
+        "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_UK&OriginYN=N&ModelType=N&ModelName=SM-R180&CttFileID=7789655&CDCttType=UM&VPath=UM%2F202008%2F20200814102929569%2FSM-R180_UM_EU_Eng_Rev.1.1_200814.pdf",
+        "https://news.samsung.com/global/galaxy-watch3-and-galaxy-buds-live-now-available",
+        "https://www.samsung.com/ie/business/audio-sound/galaxy-buds/galaxy-buds-live-r180-sm-r180nznaeua/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds-plus",
+      "name": "Samsung Galaxy Buds+ (SM-R175)",
+      "btNamePatterns": [
+        "galaxy buds+"
+      ],
+      "form": "inEar",
+      "year": 2020,
+      "modes": [
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "Scalable"
+      ],
+      "wearDetection": true,
+      "batteryHours": 11,
+      "caseHours": 22,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "In the Galaxy Wearable app, tap Touchpad, tap Left or Right under Touch and hold touchpad, and select Ambient sound. Then tap and hold that earbud to turn ambient sound on or off.",
+          "tr": "Galaxy Wearable uygulamasında Touchpad'e dokunun, Touch and hold touchpad altında Sol veya Sağ'a dokunun ve Ambient sound'u seçin. Ardından ortam sesini açmak veya kapatmak için o kulaklığa dokunup basılı tutun."
+        },
+        "pairing": {
+          "en": "Tap and hold both earbuds' touchpads while wearing them to enter Bluetooth pairing mode manually; you will hear a sound.",
+          "tr": "Bluetooth eşleştirme moduna elle girmek için kulaklıklar takılıyken her iki kulaklığın dokunmatik yüzeyine dokunup basılı tutun; bir ses duyacaksınız."
+        }
+      },
+      "sources": [
+        "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_UK&OriginYN=N&ModelType=N&ModelName=SM-R175&CttFileID=7758877&CDCttType=UM&VPath=UM%2F202007%2F20200716144946114%2FSM-R175_UM_EU_Eng_Rev.1.2_200714.pdf",
+        "https://news.samsung.com/us/galaxy-buds-plus-unpacked2020-experience-sound-new-way/",
+        "https://www.samsung.com/es/business/audio-sound/galaxy-buds/galaxy-buds-plus-r175-sm-r175nzwaeu2/",
+        "https://www.samsung.com/ca/support/mobile-devices/galaxy-buds-differences/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds",
+      "name": "Samsung Galaxy Buds (SM-R170)",
+      "btNamePatterns": [
+        "galaxy buds"
+      ],
+      "form": "inEar",
+      "year": 2019,
+      "modes": [
+        "ambient",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "Scalable"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 13,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Tap and hold both earbuds' touchpads while wearing them to enter Bluetooth pairing mode manually; you will hear a sound. (Not available if Volume is set as the tap-and-hold feature.)",
+          "tr": "Bluetooth eşleştirme moduna elle girmek için kulaklıklar takılıyken her iki kulaklığın dokunmatik yüzeyine dokunup basılı tutun; bir ses duyacaksınız. (Dokunup basılı tutma özelliği Ses seviyesi olarak ayarlıysa kullanılamaz.)"
+        }
+      },
+      "sources": [
+        "https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_PH&OriginYN=N&ModelType=N&ModelName=SM-R170&CttFileID=7703699&CDCttType=UM&VPath=UM%2F202005%2F20200512111754813%2FSM-R170_UM_EU_Eng_Rev.1.2_200508.pdf",
+        "https://news.samsung.com/global/samsung-introduces-three-new-wearables-for-balanced-and-connected-living",
+        "https://www.samsung.com/ca/support/mobile-devices/galaxy-buds-differences/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds4-pro",
+      "name": "Galaxy Buds4 Pro",
+      "btNamePatterns": [
+        "galaxy buds4 pro"
+      ],
+      "form": "inEar",
+      "year": 2026,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC",
+        "SSC UHQ"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 26,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.samsung.com/us/audio-sound/galaxy-buds4-pro/",
+        "https://www.samsung.com/in/audio-sound/galaxy-buds/galaxy-buds4-pro-black-sm-r640nzkainu/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds4",
+      "name": "Galaxy Buds4",
+      "btNamePatterns": [
+        "galaxy buds4"
+      ],
+      "form": "inEar",
+      "year": 2026,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.samsung.com/us/audio-sound/galaxy-buds4/",
+        "https://www.samsung.com/in/audio-sound/galaxy-buds/galaxy-buds4-black-sm-r540nzkainu/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-buds-core",
+      "name": "Galaxy Buds Core",
+      "btNamePatterns": [
+        "galaxy buds core"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "SSC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 20,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.samsung.com/in/audio-sound/galaxy-buds/galaxy-buds-core-black-sm-r410nzkainu/"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.bluetooth.com/specifications/assigned-numbers/ (company_identifiers.yaml: Samsung Electronics Co. Ltd. = 0x0075)",
+    "https://www.samsung.com/us/support/answer/ANS10001319/",
+    "https://www.samsung.com/us/support/answer/ANS10001315/",
+    "https://www.samsung.com/us/support/answer/ANS10001322/",
+    "https://www.samsung.com/us/support/answer/ANS10003617",
+    "https://apps.apple.com/us/app/id1491433898",
+    "https://downloadcenter.samsung.com/content/UM/202507/20250715141035883/SM-R530_R630_UG_MEA_Tur_Rev.1.4_250709.pdf"
+  ],
+  "notes": "Multipoint: Samsung US support (ANS10001319) says the earbuds cannot connect to multiple devices simultaneously; they use Auto Switch / Seamless earbud connection between Galaxy devices on the same Samsung account. The Samsung Austria comparison page calls Buds2 Pro/Buds2 'Multi-Point-fähig' (conflict), so multipoint=false reflects the stricter US statement. Google Fast Pair: not mentioned on any official Samsung page found, so null. btNamePatterns are not stated in the manuals (assumed from model names). Galaxy Wearable Play Store URL is not verified against an official Samsung page. iOS: Samsung states no iOS app for Buds2/Buds2 Pro/Buds3/Buds3 Pro; the 'Samsung Galaxy Buds' iOS app only covers Buds+/Buds Live. Buds3 is Samsung's 'open type' earbud (no ear tips) — classified inEar; it has no Ambient sound per UK spec page. Buds3 FE: no manual was sourced, so buttonSteps and wearDetection are empty/null; US support ANS10003393 lists only ANC and 360 Audio for it while the UK spec page says Ambient Sound: Yes. Buds2 Pro caseHours=18 is the official 'up to 18 hours' with case figure (ANC on). Older TR manuals use 'Aktif gürültü engelleme', Buds3 Pro TR manual uses 'Aktif gürültü önleme'. 'Voice detect' TR term is a translation. Galaxy Buds4/Buds4 Pro exist but were out of scope. Galaxy Buds Core not researched. USB vendor ID left empty (not verified from official source). Older generation (Buds 2019, Buds+, Buds Live, Buds Pro): 'Galaxy Buds' and 'Galaxy Buds+' normalize to the same name, so the app lists both as candidates. Multipoint is null for Buds+/Live/Pro: the manuals only describe switching between devices (Samsung account), not two simultaneous connections."
+}

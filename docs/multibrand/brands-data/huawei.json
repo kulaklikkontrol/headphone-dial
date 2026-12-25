@@ -1,0 +1,688 @@
+{
+  "id": "huawei",
+  "displayName": "HUAWEI",
+  "accentHex": "#C7000B",
+  "bluetoothCompanyIDs": [
+    "0x027D"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "huawei",
+    "freebuds",
+    "freeclip"
+  ],
+  "companionApp": {
+    "name": "HUAWEI AI Life / HUAWEI Audio Connect",
+    "ios": "https://apps.apple.com/us/app/huawei-audio-connect/id6738859278",
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise cancellation",
+      "tr": "Gürültü engelleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Awareness mode",
+      "tr": "Farkındalık modu",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Dynamic",
+      "tr": "Dinamik",
+      "trSource": "official"
+    },
+    "extra": [
+      {
+        "en": "Ultra",
+        "tr": "Ultra",
+        "trSource": "official",
+        "note": "Strongest noise cancellation mode, selected in AI Life / HUAWEI Audio Connect; not supported on FreeBuds 6/5/4/4E."
+      },
+      {
+        "en": "General",
+        "tr": "Genel",
+        "trSource": "official",
+        "note": "Noise cancellation level selected in the app."
+      },
+      {
+        "en": "Cozy",
+        "tr": "Az",
+        "trSource": "official",
+        "note": "Spelled 'Cosy' in the global ANC article and 'Cozy' in the Studio guide; the TR article lists 'Genel, Az ve Ultra' against 'General, Cosy, and Ultra', so 'Az' is inferred to be the TR label (low confidence)."
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official, public, freely licensed Huawei headphone control protocol spec was found on Huawei's official sites."
+  },
+  "pairingMode": {
+    "en": "Place both earbuds in the charging case, keep the lid open, and press and hold the Function button for at least 2 seconds until the indicator flashes white (earbuds also enter pairing mode automatically the first time they are powered on).",
+    "tr": "Kulaklıkları şarj kutusuna yerleştirin, kutuyu açık tutun ve ardından şarj kutusundaki gösterge beyaz renkte yanıp sönene kadar İşlev düğmesini en az 2 saniye basılı tutun.",
+    "source": "https://consumer.huawei.com/en/support/content/en-us15868501/"
+  },
+  "multipointHowTo": {
+    "en": "Dual connect is enabled by default; you can toggle it in the AI Life / HUAWEI Audio Connect app under Connection center > Multi connect. Pair device A, put the earbuds into pairing mode again (hold the Function button 2 s until the indicator flashes) and pair device B.",
+    "tr": "Çift bağlantı varsayılan olarak etkindir; AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından ayarlanabilir. A cihazını eşleştirin, kulaklıkları yeniden eşleştirme moduna alın ve B cihazını eşleştirin.",
+    "source": "https://consumer.huawei.com/en/support/content/en-us15761730/"
+  },
+  "models": [
+    {
+      "id": "huawei-freebuds-pro-5",
+      "name": "HUAWEI FreeBuds Pro 5",
+      "btNamePatterns": [
+        "huawei freebuds pro 5",
+        "freebuds pro 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "L2HC",
+        "LDAC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 25,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch and hold the touch control area on the earbud handle to switch between noise control modes.",
+          "tr": "Gürültü kontrol modları arasında geçiş yapmak için kulaklık sapındaki dokunmatik kontrol alanını sıkıp basılı tutun."
+        },
+        "pairing": {
+          "en": "Place the earbuds in the charging case, keep the case open, then press and hold the Function button for at least 2 seconds until the indicator on the charging case flashes white (Pairing mode). On your phone/tablet, go to Settings > Bluetooth and tap the name of the earbuds.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin, kutuyu açık tutun, ardından şarj kutusundaki gösterge beyaz yanıp sönene kadar (Eşleştirme modu) Fonksiyon düğmesini en az 2 saniye basılı tutun. Telefonunuzda/tabletinizde Ayarlar > Bluetooth'a gidin ve kulaklığın adına dokunun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle: HUAWEI Audio Connect / AI Life app > earbuds card > Multi connect). Press and hold the Function button for 2 seconds or longer until the indicator flashes to enter Pairing mode, and connect on device A. Enter Pairing mode again the same way and connect on device B. The earbuds then reconnect to device A automatically and stay connected to both.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (açma/kapama: HUAWEI Audio Connect / AI Life uygulaması > kulaklık kartı > Çoklu bağlantı). Eşleştirme moduna girmek için gösterge yanıp sönene kadar Fonksiyon düğmesini 2 saniye veya daha uzun basılı tutun ve A cihazında bağlanın. Aynı şekilde yeniden Eşleştirme moduna girin ve B cihazında bağlanın. Kulaklık ardından A cihazına otomatik olarak yeniden bağlanır ve her iki cihaza da bağlı kalır."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds-pro-5/specs/",
+        "https://consumer.huawei.com/en/support/content/en-us00759656/",
+        "https://consumer.huawei.com/en/support/content/en-us15761730/",
+        "https://consumer.huawei.com/en/support/content/en-us15907440/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-pro-4",
+      "name": "HUAWEI FreeBuds Pro 4",
+      "btNamePatterns": [
+        "huawei freebuds pro 4",
+        "freebuds pro 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Ultra"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "AAC",
+        "LDAC",
+        "L2HC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 23,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch the touch control area on the earbud handle to switch between noise cancellation modes.",
+          "tr": "Gürültü engelleme modları arasında geçiş yapmak için kulaklık sapındaki dokunmatik kontrol alanını sıkıştırın."
+        },
+        "pairing": {
+          "en": "Place both earbuds in the charging case, keep the lid open, and press and hold the Function button on the case for 2 seconds until the indicator flashes.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin ve kapağı açık tutun. Gösterge yanıp sönene kadar şarj kutusundaki İşlev düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle it under Connection center > Multi connect in the AI Life / HUAWEI Audio Connect app); pair device A, then put the earbuds back into pairing mode and pair device B.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından açılıp kapatılır); A cihazını eşleştirdikten sonra kulaklıkları yeniden eşleştirme moduna alıp B cihazını eşleştirin."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/uk/headphones/freebuds-pro-4/specs/",
+        "https://consumer.huawei.com/tr/headphones/freebuds-pro-4/specs/",
+        "https://consumer.huawei.com/en/support/content/en-us00759656/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr00759656/",
+        "https://consumer.huawei.com/en/support/content/en-us15868501/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+        "https://consumer.huawei.com/en/support/content/en-us15907440/",
+        "https://consumer.huawei.com/en/support/content/en-us15675525/",
+        "https://consumer.huawei.com/en/support/content/en-us00759671/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-pro-3",
+      "name": "HUAWEI FreeBuds Pro 3",
+      "btNamePatterns": [
+        "huawei freebuds pro 3",
+        "freebuds pro 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Ultra"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "L2HC 2.0"
+      ],
+      "wearDetection": true,
+      "batteryHours": 4.5,
+      "caseHours": 22,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch the touch control area on the earbud handle to switch between noise cancellation modes.",
+          "tr": "Gürültü engelleme modları arasında geçiş yapmak için kulaklık sapındaki dokunmatik kontrol alanını sıkıştırın."
+        },
+        "pairing": {
+          "en": "Place both earbuds in the charging case, keep the lid open, and press and hold the Function button on the case for 2 seconds until the indicator flashes.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin ve kapağı açık tutun. Gösterge yanıp sönene kadar şarj kutusundaki İşlev düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle it under Connection center > Multi connect in the AI Life / HUAWEI Audio Connect app); pair device A, then put the earbuds back into pairing mode and pair device B.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından açılıp kapatılır); A cihazını eşleştirdikten sonra kulaklıkları yeniden eşleştirme moduna alıp B cihazını eşleştirin."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/tr/headphones/freebuds-pro-3/specs/",
+        "https://consumer.huawei.com/en/support/content/en-us00759656/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr00759656/",
+        "https://consumer.huawei.com/en/support/content/en-us15868501/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+        "https://consumer.huawei.com/en/support/content/en-us15907440/",
+        "https://consumer.huawei.com/en/support/content/en-us15675525/",
+        "https://consumer.huawei.com/en/support/content/en-us00759671/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-6i",
+      "name": "HUAWEI FreeBuds 6i",
+      "btNamePatterns": [
+        "huawei freebuds 6i",
+        "freebuds 6i"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Ultra"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 20,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold the earbud handle to switch between noise cancellation modes.",
+          "tr": "Gürültü engelleme modları arasında geçiş yapmak için kulaklık kolunu basılı tutun."
+        },
+        "pairing": {
+          "en": "Place both earbuds in the charging case, keep the lid open, and press and hold the Function button on the case for 2 seconds until the indicator flashes.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin ve kapağı açık tutun. Gösterge yanıp sönene kadar şarj kutusundaki İşlev düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle it under Connection center > Multi connect in the AI Life / HUAWEI Audio Connect app); pair device A, then put the earbuds back into pairing mode and pair device B.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından açılıp kapatılır); A cihazını eşleştirdikten sonra kulaklıkları yeniden eşleştirme moduna alıp B cihazını eşleştirin."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds6i/specs/",
+        "https://consumer.huawei.com/tr/headphones/freebuds6i/specs/",
+        "https://consumer.huawei.com/en/headphones/freebuds6i/",
+        "https://consumer.huawei.com/en/support/content/en-us00759656/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr00759656/",
+        "https://consumer.huawei.com/en/support/content/en-us15868501/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+        "https://consumer.huawei.com/en/support/content/en-us15907440/",
+        "https://consumer.huawei.com/en/support/content/en-us15675525/",
+        "https://consumer.huawei.com/en/support/content/en-us00759671/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-5",
+      "name": "HUAWEI FreeBuds 5",
+      "btNamePatterns": [
+        "huawei freebuds 5",
+        "freebuds 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 3.5,
+      "caseHours": 20,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold the earbud handle to switch between noise cancellation modes.",
+          "tr": "Gürültü engelleme modları arasında geçiş yapmak için kulaklık kolunu basılı tutun."
+        },
+        "pairing": {
+          "en": "Place both earbuds in the charging case, keep the lid open, and press and hold the Function button on the case for 2 seconds until the indicator flashes.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin ve kapağı açık tutun. Gösterge yanıp sönene kadar şarj kutusundaki İşlev düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle it under Connection center > Multi connect in the AI Life / HUAWEI Audio Connect app); pair device A, then put the earbuds back into pairing mode and pair device B.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından açılıp kapatılır); A cihazını eşleştirdikten sonra kulaklıkları yeniden eşleştirme moduna alıp B cihazını eşleştirin."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/levant/headphones/freebuds5/specs/",
+        "https://consumer.huawei.com/en/support/content/en-us00759656/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr00759656/",
+        "https://consumer.huawei.com/en/support/content/en-us15868501/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+        "https://consumer.huawei.com/en/support/content/en-us15907440/",
+        "https://consumer.huawei.com/en/support/content/en-us15675525/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15675525/",
+        "https://consumer.huawei.com/en/support/content/en-us00759671/"
+      ]
+    },
+    {
+      "id": "huawei-freeclip",
+      "name": "HUAWEI FreeClip",
+      "btNamePatterns": [
+        "huawei freeclip",
+        "freeclip"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "L2HC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 36,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Place both earbuds in the charging case, keep the lid open, and press and hold the Function button on the case for 2 seconds until the indicator flashes.",
+          "tr": "Kulaklıkları şarj kutusuna yerleştirin ve kapağı açık tutun. Gösterge yanıp sönene kadar şarj kutusundaki İşlev düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle it under Connection center > Multi connect in the AI Life / HUAWEI Audio Connect app); pair device A, then put the earbuds back into pairing mode and pair device B.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından açılıp kapatılır); A cihazını eşleştirdikten sonra kulaklıkları yeniden eşleştirme moduna alıp B cihazını eşleştirin."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freeclip/specs/",
+        "https://consumer.huawei.com/tr/headphones/freeclip/specs/",
+        "https://consumer.huawei.com/en/headphones/freeclip/",
+        "https://consumer.huawei.com/en/support/content/en-us15868501/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+        "https://consumer.huawei.com/en/support/content/en-us15907440/",
+        "https://consumer.huawei.com/en/support/content/en-us00759671/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-studio",
+      "name": "HUAWEI FreeBuds Studio",
+      "btNamePatterns": [
+        "huawei freebuds studio",
+        "freebuds studio"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Cozy",
+        "extra:General",
+        "extra:Ultra"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "With the headphones on, press the ANC button on the left ear cup once to switch between Noise canceling, Awareness and Off.",
+          "tr": "Kulaklık açıkken sol kulaklık kabındaki ANC düğmesine bir kez basarak Gürültü engelleme, Farkındalık ve Kapalı modları arasında geçiş yapın."
+        },
+        "pairing": {
+          "en": "With the headphones powered on, press and hold the Bluetooth button on the right ear cup for 2 seconds until the indicator flashes white.",
+          "tr": "Kulaklıklar açıldığında, gösterge beyaz renkte yanıp sönene kadar Bluetooth düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual connect is enabled by default (toggle it under Connection center > Multi connect in the AI Life / HUAWEI Audio Connect app); pair device A, then put the earbuds back into pairing mode and pair device B.",
+          "tr": "Çift bağlantı varsayılan olarak etkindir (AI Life uygulamasında Bağlantı merkezi > Çoklu bağlantı altından açılıp kapatılır); A cihazını eşleştirdikten sonra kulaklıkları yeniden eşleştirme moduna alıp B cihazını eşleştirin."
+        }
+      },
+      "sources": [
+        "https://consumer.huawei.com/nz/support/content/en-us15768840/",
+        "https://consumer.huawei.com/en/support/content/en-us15868501/",
+        "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+        "https://consumer.huawei.com/en/support/content/en-us15761730/",
+        "https://consumer.huawei.com/en/support/content/en-us15675525/",
+        "https://consumer.huawei.com/en/support/content/en-us00759671/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-se-2",
+      "name": "HUAWEI FreeBuds SE 2",
+      "btNamePatterns": [
+        "huawei freebuds se 2",
+        "freebuds se 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds-se-2/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "huawei-freebuds-se-3",
+      "name": "HUAWEI FreeBuds SE 3",
+      "btNamePatterns": [
+        "huawei freebuds se 3",
+        "freebuds se 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 42,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds-se-3/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "huawei-freebuds-se-4-anc",
+      "name": "HUAWEI FreeBuds SE 4 ANC",
+      "btNamePatterns": [
+        "huawei freebuds se 4 anc",
+        "freebuds se 4 anc",
+        "freebuds se 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 50,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds-se-4-anc/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-se-5-max",
+      "name": "HUAWEI FreeBuds SE 5 MAX",
+      "btNamePatterns": [
+        "huawei freebuds se 5 max",
+        "freebuds se 5 max"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 80,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds-se-5-max/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-6",
+      "name": "HUAWEI FreeBuds 6",
+      "btNamePatterns": [
+        "huawei freebuds 6",
+        "freebuds 6"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 36,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds6/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-7",
+      "name": "HUAWEI FreeBuds 7",
+      "btNamePatterns": [
+        "huawei freebuds 7",
+        "freebuds 7"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "L2HC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 42,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds7/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-7i",
+      "name": "HUAWEI FreeBuds 7i",
+      "btNamePatterns": [
+        "huawei freebuds 7i",
+        "freebuds 7i"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freebuds7i/"
+      ]
+    },
+    {
+      "id": "huawei-freeclip-2",
+      "name": "HUAWEI FreeClip 2",
+      "btNamePatterns": [
+        "huawei freeclip 2",
+        "freeclip 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 9,
+      "caseHours": 38,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freeclip2/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "huawei-freearc",
+      "name": "HUAWEI FreeArc",
+      "btNamePatterns": [
+        "huawei freearc",
+        "freearc"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freearc/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "huawei-freelace-pro-2",
+      "name": "HUAWEI FreeLace Pro 2",
+      "btNamePatterns": [
+        "huawei freelace pro 2",
+        "freelace pro 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "L2HC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/en/headphones/freelace-pro-2/"
+      ]
+    },
+    {
+      "id": "huawei-freebuds-pro-2",
+      "name": "HUAWEI FreeBuds Pro 2",
+      "btNamePatterns": [
+        "huawei freebuds pro 2",
+        "freebuds pro 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 4,
+      "caseHours": 18,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://consumer.huawei.com/ae-en/headphones/freebuds-pro-2/specs/"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://consumer.huawei.com/en/support/content/en-us15868501/",
+    "https://consumer.huawei.com/tr/support/content/tr-tr15868501/",
+    "https://consumer.huawei.com/tr/support/content/tr-tr00759656/",
+    "https://consumer.huawei.com/en/support/content/en-us00759656/",
+    "https://consumer.huawei.com/en/support/content/en-us15761730/",
+    "https://consumer.huawei.com/tr/support/content/tr-tr15761730/",
+    "https://consumer.huawei.com/nz/support/content/en-us15761730/",
+    "https://consumer.huawei.com/en/support/content/en-us15907440/",
+    "https://consumer.huawei.com/en/support/content/en-us15675525/",
+    "https://consumer.huawei.com/tr/support/content/tr-tr15675525/",
+    "https://consumer.huawei.com/en/support/content/en-us00759671/",
+    "https://consumer.huawei.com/en/support/content/en-us16037781/",
+    "https://apps.apple.com/us/app/huawei-audio-connect/id6738859278",
+    "https://appgallery.huawei.com/app/detail?id=com.huawei.hmos.smartaudio"
+  ],
+  "notes": "Huawei calls multipoint 'Dual connect' / 'Dual-connection' / 'Simultaneous Bluetooth connection with dual devices'; the official dual-connect article says the earbuds are not compatible with MacBook series laptops for dual connection; Companion app: official pages say 'AI Life / HUAWEI Audio Connect'. en-us16037781 says HUAWEI Audio Connect supports iOS 13+ and Android 8+, but TR article tr-tr00759656 says HUAWEI Audio Connect is currently only supported on iOS devices, and AI Life is for HarmonyOS/Android. Android distribution is via Huawei AppGallery (https://appgallery.huawei.com/app/detail?id=com.huawei.hmos.smartaudio); no official Google Play listing was found (Play IDs com.huawei.smartaudio and com.huawei.smarthome returned 404), so android=null; accentHex #C7000B is Huawei red; it was not confirmed from Huawei web CSS; Google Fast Pair is not mentioned on any official page checked (Huawei uses its own Pop-Up Pair), so googleFastPair=null for all models; btNamePatterns are the lowercased product names; no default Bluetooth name was stated in the official material; year is null for all models because launch years are not stated on the official pages used; Turkish 'Kapalı' for the off mode is a translation; the TR buttonSteps for Studio switchMode and for multipoint are translations/condensations of official text (no TR Studio guide found); Turkish spec pages call the ambient mode 'Şeffaflık Modu' (EN spec pages: 'Transparency Mode'); support articles and the app use 'Awareness' / 'Farkındalık modu'; Pro 4: battery 5 h / 23 h with case is ANC on with AAC; with L2HC/LDAC it is 4.5 h / 22 h. Pro 4 codecs are L2HC/LDAC (sound-quality priority) and AAC (connection priority); SBC is not listed. The spec page says press and hold toggles noise reduction, while support article en-us00759656 says 'pinch' for the Pro series; Pro 3: battery 4.5 h / 22 h with case, ANC on; 6i: battery 5 h / 20 h with case, ANC on. Codecs are not listed on the spec page (only an AAC test-condition footnote), so codecs=null; FreeBuds 5: battery 3.5 h / 20 h with case, ANC on. It is an open-fit (semi-in-ear) design, recorded as inEar. Codecs are not listed (AAC appears only in a test footnote), so codecs=null. The spec page lists no Awareness/Transparency mode, so ambient is omitted. Ultra is not supported. General/Cosy were not explicitly confirmed; FreeClip: open-ear with no ANC or listening modes (modes=[]). 8 h / 36 h is the official figure (the product has no ANC). No mode-switch gesture; FreeBuds Studio: no official spec page is reachable any more (all regional /headphones/ and /audio/ spec URLs redirect or 404), so batteryHours/codecs/year are null. The model is confirmed through the official online user guide (en-us15768840), which documents the buttons, the noise modes (Dynamic, Cozy, General, Ultra, Off, Awareness), and wear detection; multipoint=true per the dual-connect article's applicable products; Wear detection is per official article en-us00759671 (smart wear detection) and spec sensor lists; Adaptive 'Dynamic' mode is only officially sourced for FreeBuds Studio (and FreeLace Pro 2), so it is not listed for the other models; Bluetooth SIG company ID 0x027D = HUAWEI Technologies Co., Ltd. FreeBuds Pro 5: btNamePatterns follow the FreeBuds Pro 4 naming convention (default Bluetooth name not stated on the official pages read); battery 6h/25h is AAC with ANC on (5h/22h with L2HC/LDAC); pairing/dual-connect steps are from general FreeBuds support articles."
+}

@@ -1,0 +1,571 @@
+{
+  "id": "xiaomi",
+  "displayName": "Xiaomi",
+  "accentHex": "#FF6900",
+  "bluetoothCompanyIDs": [
+    "0x038F"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "xiaomi buds",
+    "redmi buds",
+    "xiaomi",
+    "redmi"
+  ],
+  "companionApp": {
+    "name": "Xiaomi Earbuds",
+    "ios": "https://apps.apple.com/us/app/xiaomi-earbuds/id1644855869",
+    "android": "https://play.google.com/store/apps/details?id=com.mi.earphone",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise cancellation",
+      "tr": "Gürültü engelleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive noise cancellation",
+      "tr": "Uyarlanabilir gürültü engelleme",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public spec of the Xiaomi earbuds control protocol was found. Control is only through the proprietary Xiaomi Earbuds app."
+  },
+  "pairingMode": {
+    "en": "With both earbuds in the case, open the lid and press and hold the case function button for 2 s until the indicator flashes white, then select the earbuds in your phone's Bluetooth list.",
+    "tr": "Kulaklıklar kutudayken kapağı açın ve gösterge beyaz yanıp sönene kadar kutudaki fonksiyon düğmesini 2 sn basılı tutun, ardından telefonun Bluetooth listesinden kulaklıkları seçin.",
+    "source": "https://www.mi.com/global/support/faq/details/KA-537423/"
+  },
+  "multipointHowTo": {
+    "en": "In the Xiaomi Earbuds app open the earbuds, then Additional settings > Dual connection > On. Then pair the second device by holding the case button for 2 s. Dual connection cannot be on together with Connect automatically.",
+    "tr": "Xiaomi Earbuds uygulamasında kulaklığı açın, Ek ayarlar > Çift bağlantı > Açık yapın. Ardından kutu düğmesini 2 sn basılı tutarak ikinci cihazı eşleyin. Çift bağlantı, Otomatik bağlan ile aynı anda açık olamaz.",
+    "source": "https://www.mi.com/global/support/faq/details/KA-537423/"
+  },
+  "models": [
+    {
+      "id": "redmi-buds-6-pro",
+      "name": "Redmi Buds 6 Pro",
+      "btNamePatterns": [
+        "redmi buds 6 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5.5,
+      "caseHours": 21,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the earbud touch area to switch between noise cancellation and transparency; turning noise cancellation off requires the Xiaomi Earbuds app.",
+          "tr": "Gürültü engelleme ile şeffaflık arasında geçiş için kulaklığın dokunmatik alanını basılı tutun; gürültü engellemeyi kapatmak için Xiaomi Earbuds uygulaması gerekir."
+        },
+        "pairing": {
+          "en": "Open the case lid and press and hold the case button for 2 s until the indicator flashes white twice per second, then select \"REDMI Buds 6 Pro\" on the phone.",
+          "tr": "Kutu kapağını açın ve gösterge saniyede iki kez beyaz yanıp sönene kadar kutu düğmesini 2 sn basılı tutun, ardından telefonda \"REDMI Buds 6 Pro\"yu seçin."
+        },
+        "multipoint": {
+          "en": "Dual connection is on by default; it can also be managed in the phone's Bluetooth additional settings.",
+          "tr": "Çift bağlantı varsayılan olarak açıktır; telefonun Bluetooth ek ayarlarından da yönetilebilir."
+        }
+      },
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-6-pro/",
+        "https://www.mi.com/global/product/redmi-buds-6-pro/specs/",
+        "https://www.mi.com/tr/product/redmi-buds-6-pro/",
+        "https://www.mi.com/global/support/faq/details/KA-516443/",
+        "https://www.mi.com/global/support/faq/details/KA-517230/",
+        "https://www.mi.com/global/support/faq/details/KA-517234/"
+      ]
+    },
+    {
+      "id": "xiaomi-buds-5-pro",
+      "name": "Xiaomi Buds 5 Pro",
+      "btNamePatterns": [
+        "xiaomi buds 5 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "AAC",
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch and hold the earbud touch control area for ANC control.",
+          "tr": "ANC kontrolü için kulaklığın dokunmatik kontrol alanını sıkıp basılı tutun."
+        },
+        "pairing": {
+          "en": "Open the case lid and press and hold the function button for 2 s until the indicator flashes white, then select \"Xiaomi Buds 5 Pro\" on the phone (PIN 0000 if asked).",
+          "tr": "Kutu kapağını açın ve gösterge beyaz yanıp sönene kadar fonksiyon düğmesini 2 sn basılı tutun, ardından telefonda \"Xiaomi Buds 5 Pro\"yu seçin (istenirse PIN 0000)."
+        },
+        "multipoint": {
+          "en": "Dual connection is on by default; toggle it in Xiaomi Earbuds app > Xiaomi Buds 5 Pro > Additional settings > Dual connection.",
+          "tr": "Çift bağlantı varsayılan olarak açıktır; Xiaomi Earbuds uygulaması > Xiaomi Buds 5 Pro > Ek ayarlar > Çift bağlantı yolundan açıp kapatın."
+        }
+      },
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-buds-5-pro/",
+        "https://www.mi.com/global/product/xiaomi-buds-5-pro/specs/",
+        "https://www.mi.com/tr/product/xiaomi-buds-5-pro/",
+        "https://www.mi.com/global/support/faq/details/KA-537423/"
+      ]
+    },
+    {
+      "id": "xiaomi-buds-5",
+      "name": "Xiaomi Buds 5",
+      "btNamePatterns": [
+        "xiaomi buds 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "AAC",
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": 39,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the earbud pinch control area for 2 s to turn noise cancellation on or off.",
+          "tr": "Gürültü engellemeyi açıp kapatmak için kulaklığın sıkma kontrol alanını 2 sn basılı tutun."
+        },
+        "pairing": {
+          "en": "Put the earbuds in the case, open the lid and hold the function key for 2 s until the light flashes white, then select \"Xiaomi Buds 5\" on the phone.",
+          "tr": "Kulaklıkları kutuya koyun, kapağı açın ve ışık beyaz yanıp sönene kadar fonksiyon tuşunu 2 sn basılı tutun, ardından telefonda \"Xiaomi Buds 5\"i seçin."
+        },
+        "multipoint": {
+          "en": "Turn on Dual connection in the Xiaomi Earbuds app.",
+          "tr": "Xiaomi Earbuds uygulamasında Çift bağlantı özelliğini açın."
+        }
+      },
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-buds-5/",
+        "https://www.mi.com/global/product/xiaomi-buds-5/specs/",
+        "https://www.mi.com/tr/product/xiaomi-buds-5/",
+        "https://www.mi.com/global/support/faq/details/KA-231243/"
+      ]
+    },
+    {
+      "id": "redmi-buds-6-active",
+      "name": "Redmi Buds 6 Active",
+      "btNamePatterns": [
+        "redmi buds 6 active"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 30,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Open the charging case; the indicator blinks for 1 minute in pairing mode. Then select \"REDMI Buds 6 Active\" on the phone.",
+          "tr": "Şarj kutusunu açın; gösterge eşleme modunda 1 dakika yanıp söner. Ardından telefonda \"REDMI Buds 6 Active\"i seçin."
+        }
+      },
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-6-active/",
+        "https://www.mi.com/global/product/redmi-buds-6-active/specs/",
+        "https://www.mi.com/tr/product/redmi-buds-6-active/",
+        "https://www.mi.com/global/support/faq/details/KA-484824/",
+        "https://www.mi.com/global/support/faq/details/KA-484842/"
+      ]
+    },
+    {
+      "id": "redmi-buds-4",
+      "name": "Redmi Buds 4",
+      "btNamePatterns": [
+        "redmi buds 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-4/"
+      ]
+    },
+    {
+      "id": "redmi-buds-4-pro",
+      "name": "Redmi Buds 4 Pro",
+      "btNamePatterns": [
+        "redmi buds 4 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 36,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-4-pro/"
+      ]
+    },
+    {
+      "id": "redmi-buds-5",
+      "name": "Redmi Buds 5",
+      "btNamePatterns": [
+        "redmi buds 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-5/"
+      ]
+    },
+    {
+      "id": "redmi-buds-5-pro",
+      "name": "Redmi Buds 5 Pro",
+      "btNamePatterns": [
+        "redmi buds 5 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 38,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-5-pro/"
+      ]
+    },
+    {
+      "id": "redmi-buds-6",
+      "name": "Redmi Buds 6",
+      "btNamePatterns": [
+        "redmi buds 6"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 42,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-6/"
+      ]
+    },
+    {
+      "id": "redmi-buds-6-lite",
+      "name": "Redmi Buds 6 Lite",
+      "btNamePatterns": [
+        "redmi buds 6 lite"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 38,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-6-lite/"
+      ]
+    },
+    {
+      "id": "redmi-buds-6-play",
+      "name": "Redmi Buds 6 Play",
+      "btNamePatterns": [
+        "redmi buds 6 play"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 36,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-6-play/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "redmi-buds-8",
+      "name": "REDMI Buds 8",
+      "btNamePatterns": [
+        "redmi buds 8"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 44,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-8/"
+      ]
+    },
+    {
+      "id": "redmi-buds-8-pro",
+      "name": "REDMI Buds 8 Pro",
+      "btNamePatterns": [
+        "redmi buds 8 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/redmi-buds-8-pro/"
+      ]
+    },
+    {
+      "id": "xiaomi-buds-3",
+      "name": "Xiaomi Buds 3",
+      "btNamePatterns": [
+        "xiaomi buds 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 32,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-buds-3/"
+      ]
+    },
+    {
+      "id": "xiaomi-buds-3t-pro",
+      "name": "Xiaomi Buds 3T Pro",
+      "btNamePatterns": [
+        "xiaomi buds 3t pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-buds-3t-pro/"
+      ]
+    },
+    {
+      "id": "xiaomi-buds-4-pro",
+      "name": "Xiaomi Buds 4 Pro",
+      "btNamePatterns": [
+        "xiaomi buds 4 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 38,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-buds-4-pro/"
+      ]
+    },
+    {
+      "id": "xiaomi-openwear-stereo",
+      "name": "Xiaomi OpenWear Stereo",
+      "btNamePatterns": [
+        "xiaomi openwear stereo"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LHDC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 38.5,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-openwear-stereo/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "xiaomi-openwear-stereo-pro",
+      "name": "Xiaomi OpenWear Stereo Pro",
+      "btNamePatterns": [
+        "xiaomi openwear stereo pro"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 45,
+      "googleFastPair": true,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.mi.com/global/product/xiaomi-openwear-stereo-pro/"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.mi.com/global/support/faq/details/KA-537423/",
+    "https://www.mi.com/global/support/faq/details/KA-516443/",
+    "https://www.mi.com/global/support/faq/details/KA-231243/",
+    "https://www.mi.com/tr/product/redmi-buds-6-pro/",
+    "https://www.mi.com/tr/product/xiaomi-buds-5/",
+    "https://www.mi.com/tr/product/xiaomi-buds-5-pro/",
+    "https://apps.apple.com/us/app/xiaomi-earbuds/id1644855869",
+    "https://play.google.com/store/apps/details?id=com.mi.earphone"
+  ],
+  "notes": "Name markers: 'xiaomi' and 'redmi' also match Xiaomi/Redmi phones, tablets, bands and speakers, so only apply them to audio-class devices; prefer 'xiaomi buds' / 'redmi buds'. 'xiaomi buds 5' is a prefix of 'xiaomi buds 5 pro', so match the longest pattern first. Default Bluetooth names are printed in capitals as 'REDMI Buds 6 Pro' / 'REDMI Buds 6 Active' and 'Xiaomi Buds 5 Pro' / 'Xiaomi Buds 5'. Terms: the app labels are [Noise cancellation] / [Transparency] / [Off]; FAQs also use 'transparency mode' and 'noise reduction'. The official multipoint name is 'Dual connection' (app/FAQ), with 'Dual-device connectivity' on the 6 Pro page; Turkish pages print 'Çift cihaz bağlantısı' (official). The official Turkish ANC name is 'Gürültü engelleme' / 'Aktif gürültü engelleme'. No official Turkish string was found for transparency or adaptive; the Turkish 6 Pro page only says 'Çevre ve kulak kanalı için uyumlu modlar'. Adaptive variants: 6 Pro has environmental adaptive ANC plus 20 levels (page: 'Surrounding and ear canal adaptive modes'); Buds 5 Pro has adaptive, environmental adaptive and manual noise reduction; Buds 5 has Balanced/Deep noise cancellation plus Adaptive and no transparency mode. Battery: 6 Pro 5.5 h / 21 h are ANC-on figures from FAQ KA-516443 (ANC off: 9 h / 34 h FAQ, 9.5 h / 36 h product page). Buds 5 Pro and Buds 5 publish only ANC-off figures, so batteryHours is null. Buds 5 Pro is 8 h (10 h in a second page section) and 40 h with case; the FAQ says 8.2 h / 41 h. Buds 5 is 6.5 h and 39 h with case per the product page (37.5 h per FAQ). The Turkish Buds 5 Pro page footnote says 'ANC etkinken', which contradicts the English source ('ANC ... turned off') and looks like a mistranslation, so it was not used. Redmi Buds 6 Active has no ANC or transparency, only call ENC and wind-noise reduction, so modes are []; its 6 h / 30 h figures are measured with SBC. Its codec list (SBC) comes only from the test conditions. Its multipoint and wear detection are not stated on official pages (null). Buds 5 and 6 Active are semi-in-ear, mapped to inEar. 6 Pro wear detection is inferred from FAQ KA-516443 (music auto-pauses when the earbuds no longer sense they are worn). Buds 5 Pro Google Fast Pair is not mentioned officially (null). Model years are not stated on official pages (null). USB vendor ID unknown."
+}

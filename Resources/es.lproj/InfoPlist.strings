@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Headphone Dial";
+"CFBundleName" = "Headphone Dial";
+"NSBluetoothAlwaysUsageDescription" = "Headphone Dial usa Bluetooth para conectar tus auriculares y leer su batería y modelo. Solo cambia ajustes en auriculares compatibles (por ejemplo, Sony WH-1000XM5).";
+"NSHumanReadableCopyright" = "Sin afiliación con ninguna marca de auriculares.";

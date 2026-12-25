@@ -1,0 +1,112 @@
+{
+  "id": "philips",
+  "displayName": "Philips",
+  "accentHex": "#0B5ED7",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "philips"
+  ],
+  "companionApp": {
+    "name": "Philips Headphones",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "philips-tah9505",
+      "name": "Philips TAH9505",
+      "btNamePatterns": [
+        "philips tah9505"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.usa.philips.com/c-p/TAH9505BK_00/over-ear-wireless-headphones"
+      ]
+    },
+    {
+      "id": "philips-tah8506",
+      "name": "Philips TAH8506",
+      "btNamePatterns": [
+        "philips tah8506"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 45,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.philips.co.uk/c-p/TAH8506BK_00/wireless-headphones"
+      ]
+    },
+    {
+      "id": "philips-tat8506",
+      "name": "Philips TAT8506",
+      "btNamePatterns": [
+        "philips tat8506"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.usa.philips.com/c-p/TAT8506BK_00/true-wireless-headphones"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.philips.co.uk/c-p/TAH8506BK_00/wireless-headphones",
+    "https://www.usa.philips.com/c-p/TAH9505BK_00/over-ear-wireless-headphones",
+    "https://www.usa.philips.com/c-p/TAT8506BK_00/true-wireless-headphones"
+  ],
+  "notes": "SIG lists Koninklijke Philips (0x01DD) but headphone products may be made by a licensee, so no company ID is assigned. TAT8506 codecs come from its official manual as shown in search results (documents.philips.com)."
+}

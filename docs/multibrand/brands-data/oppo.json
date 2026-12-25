@@ -1,0 +1,208 @@
+{
+  "id": "oppo",
+  "displayName": "OPPO",
+  "accentHex": "#046A38",
+  "bluetoothCompanyIDs": [
+    "0x079A"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "oppo"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı",
+      "trSource": "translation"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "oppo-enco-x4",
+      "name": "OPPO Enco X4",
+      "btNamePatterns": [
+        "oppo enco x4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oppo.com/en/newsroom/press/oppo-launches-enco-x4-with-dynaudio-co-tuned-acoustic-system/"
+      ]
+    },
+    {
+      "id": "oppo-enco-x3s",
+      "name": "OPPO Enco X3s",
+      "btNamePatterns": [
+        "oppo enco x3s"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC 5.0"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oppo.com/en/newsroom/press/oppo-enco-x3s-earbuds/"
+      ]
+    },
+    {
+      "id": "oppo-enco-x3i",
+      "name": "OPPO Enco X3i",
+      "btNamePatterns": [
+        "oppo enco x3i"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LHDC 5.0"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6.5,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oppo.com/en/accessories/enco-x3i/specs/"
+      ]
+    },
+    {
+      "id": "oppo-enco-air5",
+      "name": "OPPO Enco Air5",
+      "btNamePatterns": [
+        "oppo enco air5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oppo.com/en/newsroom/press/oppo-launches-enco-air5/"
+      ]
+    },
+    {
+      "id": "oppo-enco-air4-pro",
+      "name": "OPPO Enco Air4 Pro",
+      "btNamePatterns": [
+        "oppo enco air4 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LHDC 5.0"
+      ],
+      "wearDetection": null,
+      "batteryHours": 5.5,
+      "caseHours": 20,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oppo.com/en/accessories/enco-air4-pro/specs/"
+      ]
+    },
+    {
+      "id": "oppo-enco-clip2",
+      "name": "OPPO Enco Clip2",
+      "btNamePatterns": [
+        "oppo enco clip2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LHDC 5.0"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.oppo.com/en/newsroom/press/oppo-launches-enco-clip2/"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.oppo.com/en/accessories/enco-air4-pro/specs/",
+    "https://www.oppo.com/en/accessories/enco-x3i/specs/",
+    "https://www.oppo.com/en/newsroom/press/oppo-enco-x3s-earbuds/",
+    "https://www.oppo.com/en/newsroom/press/oppo-launches-enco-air5/",
+    "https://www.oppo.com/en/newsroom/press/oppo-launches-enco-clip2/",
+    "https://www.oppo.com/en/newsroom/press/oppo-launches-enco-x4-with-dynaudio-co-tuned-acoustic-system/"
+  ],
+  "notes": ""
+}

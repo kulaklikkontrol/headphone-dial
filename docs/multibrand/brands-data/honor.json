@@ -1,0 +1,144 @@
+{
+  "id": "honor",
+  "displayName": "HONOR",
+  "accentHex": "#256FFF",
+  "bluetoothCompanyIDs": [
+    "0x09C6"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "honor earbuds",
+    "honor choice"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "honor-earbuds-4",
+      "name": "HONOR Earbuds 4",
+      "btNamePatterns": [
+        "honor earbuds 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.honor.com/global/audio/honor-earbuds-4/spec/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "honor-earbuds-3-pro",
+      "name": "HONOR Earbuds 3 Pro",
+      "btNamePatterns": [
+        "honor earbuds 3 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.honor.com/global/audio/honor-earbuds-3-pro/spec/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "honor-earbuds-x10-pro",
+      "name": "HONOR Earbuds X10 Pro",
+      "btNamePatterns": [
+        "honor earbuds x10 pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.honor.com/global/audio/honor-earbuds-x10-pro/spec/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "honor-earbuds-clip",
+      "name": "HONOR Earbuds Clip",
+      "btNamePatterns": [
+        "honor earbuds clip"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.honor.com/global/audio/honor-earbuds-clip/spec/"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "honor-earbuds-open",
+      "name": "HONOR Earbuds Open",
+      "btNamePatterns": [
+        "honor earbuds open"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.honor.com/global/audio/honor-earbuds-open/spec/"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.honor.com/global/audio/honor-earbuds-3-pro/spec/",
+    "https://www.honor.com/global/audio/honor-earbuds-4/spec/",
+    "https://www.honor.com/global/audio/honor-earbuds-clip/spec/",
+    "https://www.honor.com/global/audio/honor-earbuds-open/spec/",
+    "https://www.honor.com/global/audio/honor-earbuds-x10-pro/spec/"
+  ],
+  "notes": "Spec pages render values with script; only the presence of \"Dual connections\" was used."
+}

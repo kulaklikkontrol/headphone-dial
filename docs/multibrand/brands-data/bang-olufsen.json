@@ -1,0 +1,364 @@
+{
+  "id": "bang-olufsen",
+  "displayName": "Bang & Olufsen",
+  "accentHex": "#191817",
+  "bluetoothCompanyIDs": [
+    "0x0103"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "beoplay",
+    "bang & olufsen",
+    "b&o "
+  ],
+  "companionApp": {
+    "name": "Bang & Olufsen app",
+    "ios": "https://apps.apple.com/us/app/bang-olufsen/id1203736217",
+    "android": "https://play.google.com/store/apps/details?id=com.bang_olufsen.OneApp",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency Mode",
+      "tr": "Şeffaflık Modu",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive Active Noise Cancellation",
+      "tr": "Uyarlanabilir Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "extra": [
+      {
+        "en": "TrueTransparency™",
+        "tr": "TrueTransparency™ (Gerçek Şeffaflık)",
+        "note": "Beoplay H100's name for its transparency mode; the left dial blends progressively between ANC and TrueTransparency"
+      },
+      {
+        "en": "Own Voice",
+        "tr": "Kendi Sesin",
+        "note": "During calls Transparency is replaced by Own Voice (Beoplay HX, Beoplay EX), letting you adjust how much of your own voice you hear"
+      }
+    ],
+    "off": {
+      "en": "Neutral",
+      "tr": "Nötr"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official, public, freely licensed specification of the Beoplay headphone control protocol was found on bang-olufsen.com or its support site; control is via the proprietary Bang & Olufsen app."
+  },
+  "pairingMode": {
+    "en": "Hold the Bluetooth control (switch, power button, earcup button or both touch fields, depending on model) until the light flashes blue (pulses white on H100), then select the headphones in Bluetooth settings.",
+    "tr": "Modele göre Bluetooth kontrolünü (anahtar, güç düğmesi, kulaklık düğmesi veya iki dokunmatik alan) ışık mavi yanıp sönene kadar (H100'de beyaz nabız atana kadar) basılı tutun, ardından Bluetooth ayarlarından kulaklığı seçin.",
+    "source": "https://support.bang-olufsen.com/hc/en-us/articles/360048553751-Beoplay-H95-Bluetooth-connection"
+  },
+  "multipointHowTo": {
+    "en": "Multipoint (2 devices) needs no switch on supported models: while connected to the first device, start pairing again (button or 'Bluetooth pairing' in the Bang & Olufsen app) and connect the second device.",
+    "tr": "Desteklenen modellerde çoklu bağlantı (2 cihaz) için ayar gerekmez: ilk cihaza bağlıyken eşleştirmeyi yeniden başlatın (düğme veya Bang & Olufsen uygulamasında 'Bluetooth pairing') ve ikinci cihazı bağlayın.",
+    "source": "https://support.bang-olufsen.com/hc/en-us/articles/4538179140881-How-do-I-pair-Beoplay-EX-to-Bluetooth"
+  },
+  "models": [
+    {
+      "id": "bang-olufsen-beoplay-h95",
+      "name": "Beoplay H95",
+      "btNamePatterns": [
+        "beoplay h95"
+      ],
+      "form": "overEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 38,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Rotate the dial on the left earcup to move between Active Noise Cancellation and Transparency Mode; the middle position is Neutral (both off).",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaflık Modu arasında geçiş için sol kulaklıktaki kadranı çevirin; orta konum Nötr'dür (ikisi de kapalı)."
+        },
+        "pairing": {
+          "en": "Move the switch to the top (Bluetooth) position and hold it for 2 seconds until the light flashes blue.",
+          "tr": "Anahtarı en üst (Bluetooth) konumuna getirip ışık mavi yanıp sönene kadar 2 saniye tutun."
+        }
+      },
+      "sources": [
+        "https://www.bang-olufsen.com/en/us/headphones/beoplay-h95",
+        "https://www.bang-olufsen.com/en/int/story/years-of-magic",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360048146712-Beoplay-H95",
+        "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20H95/beoplay_h95_user_guide_multilanguage_nov22.pdf",
+        "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20H95/Product-sheet_H95_EN.pdf",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360048062312-Beoplay-H95-Active-Noise-Cancellation",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360048062632-Beoplay-H95-transparency-mode",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360048553751-Beoplay-H95-Bluetooth-connection",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360048556531-Can-I-use-Beoplay-H95-with-multiple-devices-concurrently"
+      ]
+    },
+    {
+      "id": "bang-olufsen-beoplay-hx",
+      "name": "Beoplay HX",
+      "btNamePatterns": [
+        "beoplay hx"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 35,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ANC/Transparency button on the left earcup to cycle ANC, Neutral and Transparency.",
+          "tr": "ANC, Nötr ve Şeffaflık arasında geçiş için sol kulaklıktaki ANC/Şeffaflık düğmesine basın."
+        },
+        "pairing": {
+          "en": "Press and hold the power/Bluetooth button on the right earcup for about 2 seconds until a sound plays and the light blinks blue.",
+          "tr": "Sağ kulaklıktaki güç/Bluetooth düğmesini ses duyulup ışık mavi yanıp sönene kadar yaklaşık 2 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.bang-olufsen.com/en/us/headphones/beoplay-hx",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360018938697-Beoplay-HX",
+        "https://bangolufsenassistentgohe.blob.core.windows.net/manuals/HEADPHONES/BEOPLAY_HX/beoplay_hx_user_guide_multilanguage.pdf",
+        "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20HX/Beoplay%20HX%20Product%20Sheet%20%20EN%20Nov2022.pdf",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360018594997-Beoplay-HX-Active-Noise-Cancellation",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360018595057-Beoplay-HX-Transparency-mode",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360018598937-Beoplay-HX-Bluetooth-connection",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360018605657-Can-I-use-Beoplay-HX-with-multiple-devices-concurrently",
+        "https://support.bang-olufsen.com/hc/en-us/articles/360018603837-Why-doesn-t-the-automatic-play-pause-function-work-properly-on-my-Beoplay-HX"
+      ]
+    },
+    {
+      "id": "bang-olufsen-beoplay-ex",
+      "name": "Beoplay EX",
+      "btNamePatterns": [
+        "beoplay ex"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 20,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the touch field on the left earphone once to cycle ANC, Transparency and Neutral.",
+          "tr": "ANC, Şeffaflık ve Nötr arasında geçiş için sol kulaklığın dokunmatik alanına bir kez dokunun."
+        },
+        "pairing": {
+          "en": "With both earphones in the open charging case, press and hold both touch fields for 6 seconds until the case light flashes blue.",
+          "tr": "İki kulaklık da açık şarj kutusundayken iki dokunmatik alanı kutu ışığı mavi yanıp sönene kadar 6 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "While connected to one device, start Bluetooth pairing from the Bang & Olufsen app and connect a second device; up to two stay connected.",
+          "tr": "Bir cihaza bağlıyken Bang & Olufsen uygulamasından Bluetooth eşleştirmesini başlatıp ikinci cihazı bağlayın; en fazla iki cihaz bağlı kalır."
+        }
+      },
+      "sources": [
+        "https://www.bang-olufsen.com/en/us/earphones/beoplay-ex",
+        "https://www.bang-olufsen.com/en/int/story/years-of-magic",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4416120734993-Beoplay-EX",
+        "https://bangolufsenassistentgohe.blob.core.windows.net/manuals/HEADPHONES/BEOPLAY_EX/beoplay_ex_user_guide_multilanguage.pdf",
+        "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20EX/Beoplay%20EX%20Product%20Sheet%20EN%20Dec2022.pdf",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4549628295569-Beoplay-EX-Transparency-Mode",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4537836837521-Beoplay-EX-music-controls",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4538179140881-How-do-I-pair-Beoplay-EX-to-Bluetooth",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4538123161105-How-many-Bluetooth-devices-can-I-pair-to-my-Beoplay-EX",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4537690781713-What-is-the-battery-life-of-Beoplay-EX",
+        "https://support.bang-olufsen.com/hc/en-us/articles/4550268754321-Beoplay-EX-Own-Voice"
+      ]
+    },
+    {
+      "id": "bang-olufsen-beoplay-h100",
+      "name": "Beoplay H100",
+      "btNamePatterns": [
+        "beoplay h100"
+      ],
+      "form": "overEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 32,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the button on either earcup to toggle between ANC and TrueTransparency™, and rotate the left dial to fine-tune the level.",
+          "tr": "ANC ile TrueTransparency™ arasında geçiş için herhangi bir kulaklıktaki düğmeye basın, seviyeyi ince ayarlamak için sol kadranı çevirin."
+        },
+        "pairing": {
+          "en": "Press and hold the button on either earcup for 5 seconds until the light pulses white.",
+          "tr": "Herhangi bir kulaklıktaki düğmeyi ışık beyaz nabız atmaya başlayana kadar 5 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "While connected to one device, hold an earcup button for 5 seconds (or choose Bluetooth pairing in the Bang & Olufsen app) and connect a second device.",
+          "tr": "Bir cihaza bağlıyken bir kulaklık düğmesini 5 saniye basılı tutun (veya Bang & Olufsen uygulamasında Bluetooth pairing'i seçin) ve ikinci cihazı bağlayın."
+        }
+      },
+      "sources": [
+        "https://www.bang-olufsen.com/en/us/headphones/beoplay-h100",
+        "https://www.bang-olufsen.com/en/int/story/years-of-magic",
+        "https://support.bang-olufsen.com/hc/en-us/articles/28032302377361-Beoplay-H100",
+        "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20H100/beoplay_h100_user_guide_multilanguage_sept_5.pdf",
+        "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20H100/Beoplay%20H100%20Product%20Sheet%20EN%20Oct2025.pdf",
+        "https://support.bang-olufsen.com/hc/en-us/articles/26904547395601-Beoplay-H100-controls",
+        "https://support.bang-olufsen.com/hc/en-us/articles/26904569275665-Beoplay-H100-Active-Noise-Cancellation-and-TrueTransparency",
+        "https://support.bang-olufsen.com/hc/en-us/articles/26904609042961-Can-I-use-Beoplay-H100-with-multiple-devices-concurrently",
+        "https://support.bang-olufsen.com/hc/en-us/articles/27495057758609-Do-Beoplay-H100-switch-on-and-off-automatically",
+        "https://support.bang-olufsen.com/hc/en-us/articles/27524342487313-Can-I-disable-Active-Noise-Cancellation-on-my-Beoplay-H100",
+        "https://support.bang-olufsen.com/hc/en-us/articles/26904496141841-Beoplay-H100-first-time-setup"
+      ]
+    },
+    {
+      "id": "bang-olufsen-beoplay-eleven",
+      "name": "Beoplay Eleven",
+      "btNamePatterns": [
+        "beoplay eleven"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bang-olufsen.com/en/us/earphones/beoplay-eleven"
+      ]
+    },
+    {
+      "id": "bang-olufsen-beoplay-h9-3rd-gen",
+      "name": "Beoplay H9 3rd Gen",
+      "btNamePatterns": [
+        "beoplay h9 3rd gen",
+        "beoplay h9"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bang-olufsen.com/en/int/comparison/products/headphones/beoplay-h8i/beoplay-h4/beoplay-h9"
+      ]
+    },
+    {
+      "id": "bang-olufsen-beoplay-h8i",
+      "name": "Beoplay H8i",
+      "btNamePatterns": [
+        "beoplay h8i"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bang-olufsen.com/en/int/comparison/products/headphones/beoplay-h8i/beoplay-h4/beoplay-h9"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "bang-olufsen-beoplay-h4-2nd-gen",
+      "name": "Beoplay H4 2nd Gen",
+      "btNamePatterns": [
+        "beoplay h4"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.bang-olufsen.com/en/int/comparison/products/headphones/beoplay-h8i/beoplay-h4/beoplay-h9"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://apps.apple.com/us/app/bang-olufsen/id1203736217",
+    "https://play.google.com/store/apps/details?id=com.bang_olufsen.OneApp",
+    "https://www.bang-olufsen.com/en/int/earphones",
+    "https://www.bang-olufsen.com/en/int/story/years-of-magic",
+    "https://support.bang-olufsen.com/hc/en-us/articles/7387329963665-Multipoint",
+    "https://support.bang-olufsen.com/hc/en-us/articles/360048553751-Beoplay-H95-Bluetooth-connection",
+    "https://support.bang-olufsen.com/hc/en-us/articles/4538179140881-How-do-I-pair-Beoplay-EX-to-Bluetooth",
+    "https://support.bang-olufsen.com/hc/en-us/articles/28032302377361-Beoplay-H100",
+    "https://bangolufsenrmaskillgohel.blob.core.windows.net/zendesk-guide/User%20Guide%20Files/Headphones/Beoplay%20H100/beoplay_h100_user_guide_multilanguage_sept_5.pdf"
+  ],
+  "notes": "Beoplay E8 Gen 4 not found on bang-olufsen.com or the support site (only E8, E8 2.0/3rd Gen, E8 Sport exist), so it is skipped. No Turkish locale site (bang-olufsen.com/tr returns 404) and the multilingual manuals have no Turkish section, so all TR strings are translations. 'Adaptive' = Adaptive Active Noise Cancellation as listed in each model's official spec; it is automatic ANC (can be switched off in the app on H95), not a separate button position. 'off' = B&O's 'Neutral' (ANC and Transparency both off); H100 has no Neutral/passive mode per official support article. Beoplay HX launch year not stated on official pages (support docs first published 2021-03), so year is null. H95 wear/on-head detection not mentioned in official H95 docs, so null. EX auto pause/resume on removal came with software 5.5.8. EX is marked no longer in the active portfolio. H95 dial direction is described inconsistently between the user guide and a support article, so the step avoids stating direction. USB vendor ID unknown. Google Fast Pair listed under 'Certifications / Fast Pairing' on all four product pages. bt names are the default names given in support pairing articles ('Beoplay H95 will appear as an available connection')."
+}

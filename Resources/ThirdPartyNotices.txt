@@ -1,0 +1,116 @@
+Sony protocol facts cross-checked against SonyHeadphonesClient
+https://github.com/mos9527/SonyHeadphonesClient
+Revisions b316c03078d7fabae3973c9f6776c6b3af90e2e4, c0594bd305fe10a69744b94b54e276c26f071bb5
+and 6d6296ad48e02d58a9d1eb65a6f546a3a8069824
+
+Copyright (c) 2026 mos9527, Amr Satrio and other contributors
+
+Sennheiser protocol facts and capture examples from momentum-anc
+https://github.com/skurtz97/momentum-anc/blob/cc9d4a1/docs/protocol.md
+Revision cc9d4a1
+
+Copyright (c) 2026 skurtz97
+
+Sennheiser protocol facts cross-checked against omarchy-momentum4
+https://github.com/DanSmith888/omarchy-momentum4/blob/3710f15/PROTOCOL.md
+Revision 3710f15
+
+Copyright (c) 2026 Daniel Smith
+
+JBL LIVE 770NC protocol facts from jbl-ctl
+https://github.com/mauricioprado00/jbl-ctl
+Revision 0927c9ff70715cd6d4aee3cd63da87ddfe6e0c4d
+
+Copyright (c) 2026 Mauricio Prado
+
+CMF Buds Pro 2 protocol facts and capture examples from nada
+https://github.com/arslanovngc/nada
+Revision 415eb848461126d9576febfbf8bd11ddcdc83b44
+
+Copyright (c) 2026 ismatillo.arslanov
+
+REDMI Buds 8 Pro protocol facts from redmi_buds_control
+https://github.com/NeiDev-png/redmi_buds_control
+Revision 87300d90e58937f1de833592cb03bc336ea3fd41
+
+Copyright (c) 2026 Julián Molina
+
+QCY MeloBuds Pro protocol facts and capture examples from qcyx
+https://github.com/allansomensi/qcyx
+Revision e3094f31bec29f6cbd0dc89bfabfe4b150956bd8
+
+Copyright (c) 2026 Allan Somensi
+
+realme Buds Air7 Pro protocol facts from realme-buds-control
+https://github.com/rahul19305/realme-buds-control
+Revision 4f67c98bcdc7eca7219534b1106c8969e91059f1
+
+Copyright (c) 2026 Rahul
+
+Bose QC35 protocol facts and capture examples from bose-macos-utility and bose-utility-python
+https://github.com/lukasz-zet/bose-macos-utility
+Revision a4c919f0cfce739f7408d1def190171218df0a6f
+https://github.com/AlxLifanov/bose-utility-python
+Revision 6260fbc151695b365878b699432a9c32e73e77aa
+
+Copyright (c) 2021 Łukasz Zalewski
+Copyright (c) 2026 Alexander Lifanov
+
+Bose protocol facts from bosectl
+https://github.com/aaronsb/bosectl
+Revision d712d959030cb283b15459878fdf49427c96b400
+
+Copyright (c) 2026 Aaron Bockelie
+
+Technics EAH-AZ100 protocol facts from technics-az100-windows-app
+https://github.com/benk7557/technics-az100-windows-app
+Revision fe4ce85ccee60565e6f37767e865b856afa7a7c2
+
+Copyright (c) 2026 technics-az100 contributors
+
+HUAWEI FreeBuds Pro 5 protocol facts from freebuds-client
+https://github.com/hrbtnog/freebuds-client
+Revision c687739d2d0322ab2a56e0e67cf5312401a15ef0
+
+Copyright (c) 2026 FreeBuds Client contributors
+
+Samsung Galaxy Buds battery message facts from GalaxyBuds-BatteryLevel
+https://github.com/ThePBone/GalaxyBuds-BatteryLevel
+Revision e01596ebb1c0029419c81ee719c30cf9a80864fc
+
+Copyright (c) 2020 Tim Schneeberger
+
+MIT License (for the sources above)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+JBL Tune 770NC and Tune 670NC protocol facts and capture examples from Hush
+https://github.com/davedumto/Hush
+Revision 2a939584fe96de8be9f26c123f226a1429697753
+
+Copyright 2026 David Ejere
+Licensed under the Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+No code of that project is included.
+
+Google Fast Pair protocol facts (Message Stream, Device Information,
+Hearable Controls, Acknowledgement, SASS) from the Fast Pair specification
+https://developers.google.com/nearby/fast-pair/specifications
+Content by Google, licensed under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,451 @@
+{
+  "id": "apple",
+  "displayName": "Apple",
+  "accentHex": "#0071E3",
+  "bluetoothCompanyIDs": [
+    "0x004C"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "airpods"
+  ],
+  "companionApp": {
+    "name": "AirPods · System Settings",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparency mode",
+      "tr": "Şeffaf Mod",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Adaptive Audio",
+      "tr": "Uyarlanabilir Ses",
+      "trSource": "official"
+    },
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "Apple publishes no public spec of the AirPods control protocol. AirPods are not listed by Apple as supporting Google Fast Pair."
+  },
+  "pairingMode": {
+    "en": "Put both AirPods in the case, open the lid, then press and hold the setup button on the back of the case (or, on AirPods 4/5 and AirPods Pro 3, double-tap the front of the case) until the status light flashes white.",
+    "tr": "Diğer tüm modellerde, durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun arkasındaki ayar düğmesini basılı tutun. AirPods 4 (her iki model), AirPods 5 (her iki model) ve AirPods Pro 3 için durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun ön kısmına çift dokunun.",
+    "source": "https://support.apple.com/en-us/108786"
+  },
+  "multipointHowTo": {
+    "en": "No classic multipoint is documented. Instead, AirPods switch automatically between Apple devices: update all devices to the latest OS and sign in to them with the same Apple Account using two-factor authentication.",
+    "tr": "Aygıtlar arasında otomatik olarak geçiş yapmak için tüm aygıtlarınızı işletim sistemlerinin en son sürümlerine güncelleyin ve iki faktörlü kimlik doğrulamayı kullanarak aygıtlarınıza aynı Apple Hesabıyla giriş yapın.",
+    "source": "https://support.apple.com/en-us/104988"
+  },
+  "models": [
+    {
+      "id": "apple-airpods-4",
+      "name": "AirPods 4",
+      "btNamePatterns": [
+        "airpods 4"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 30,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "pairing": {
+          "en": "With both AirPods in the open case, double-tap the front of the case until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun ön kısmına çift dokunun."
+        }
+      },
+      "sources": [
+        "https://support.apple.com/en-us/121203",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/108786",
+        "https://support.apple.com/tr-tr/108786",
+        "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-4-anc",
+      "name": "AirPods 4 with Active Noise Cancellation",
+      "btNamePatterns": [
+        "airpods 4"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 4,
+      "caseHours": 20,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the stem on either AirPod until you hear a chime to switch listening modes.",
+          "tr": "AirPods’unuzun herhangi bir tekinin sap kısmını bir ses duyana kadar basılı tutun."
+        },
+        "pairing": {
+          "en": "With both AirPods in the open case, double-tap the front of the case until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun ön kısmına çift dokunun."
+        }
+      },
+      "sources": [
+        "https://support.apple.com/en-us/121204",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/108786",
+        "https://support.apple.com/tr-tr/108786",
+        "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-5",
+      "name": "AirPods 5",
+      "btNamePatterns": [
+        "airpods 5"
+      ],
+      "form": "inEar",
+      "year": 2026,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 4,
+      "caseHours": 20,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the stem on either AirPod until you hear a chime to switch listening modes.",
+          "tr": "AirPods’unuzun herhangi bir tekinin sap kısmını bir ses duyana kadar basılı tutun."
+        },
+        "pairing": {
+          "en": "With both AirPods in the open case, double-tap the front of the case until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun ön kısmına çift dokunun."
+        }
+      },
+      "sources": [
+        "https://www.apple.com/airpods-5/specs/",
+        "https://www.apple.com/newsroom/2026/09/apple-introduces-airpods-5-with-best-in-class-open-ear-active-noise-cancellation/",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/108786",
+        "https://support.apple.com/tr-tr/108786",
+        "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-5-wireless-case",
+      "name": "AirPods 5 with Wireless Charging Case",
+      "btNamePatterns": [
+        "airpods 5"
+      ],
+      "form": "inEar",
+      "year": 2026,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 22,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the stem on either AirPod until you hear a chime to switch listening modes.",
+          "tr": "AirPods’unuzun herhangi bir tekinin sap kısmını bir ses duyana kadar basılı tutun."
+        },
+        "pairing": {
+          "en": "With both AirPods in the open case, double-tap the front of the case until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun ön kısmına çift dokunun."
+        }
+      },
+      "sources": [
+        "https://www.apple.com/airpods-5/specs/",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/108786",
+        "https://support.apple.com/tr-tr/108786",
+        "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-pro-2",
+      "name": "AirPods Pro 2 (Lightning or USB-C MagSafe Charging Case)",
+      "btNamePatterns": [
+        "airpods pro"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 30,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the stem on either AirPod until you hear a chime to switch listening modes.",
+          "tr": "AirPods’unuzun herhangi bir tekinin sap kısmını bir ses duyana kadar basılı tutun."
+        },
+        "pairing": {
+          "en": "With both AirPods in the open case, press and hold the setup button on the back of the case until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun arkasındaki ayar düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://support.apple.com/en-us/111851",
+        "https://support.apple.com/en-us/111834",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/guide/airpods/dev9f2bcc0ad/web",
+        "https://support.apple.com/en-us/108786",
+        "https://support.apple.com/tr-tr/108786",
+        "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-pro-3",
+      "name": "AirPods Pro 3",
+      "btNamePatterns": [
+        "airpods pro"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 24,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the stem on either AirPod until you hear a chime to switch listening modes.",
+          "tr": "AirPods’unuzun herhangi bir tekinin sap kısmını bir ses duyana kadar basılı tutun."
+        },
+        "pairing": {
+          "en": "With both AirPods in the open case, double-tap the front of the case until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar şarj kutusunun ön kısmına çift dokunun."
+        }
+      },
+      "sources": [
+        "https://support.apple.com/en-us/125135",
+        "https://www.apple.com/airpods-pro/specs/",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/guide/airpods/dev9f2bcc0ad/web",
+        "https://support.apple.com/en-us/108786",
+        "https://support.apple.com/tr-tr/108786",
+        "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-max",
+      "name": "AirPods Max (Lightning 2020 / USB-C 2024)",
+      "btNamePatterns": [
+        "airpods max"
+      ],
+      "form": "overEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 20,
+      "caseHours": null,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the listening mode button on the right headphone; a chime confirms the change.",
+          "tr": "Sağ kulaklıktaki dinleme modu düğmesine basın. Değişikliği doğrulayan bir ses duyulur."
+        },
+        "pairing": {
+          "en": "Press and hold the listening mode button on AirPods Max until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar AirPods Max'inizdeki dinleme modu düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://support.apple.com/en-us/121205",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/104983",
+        "https://support.apple.com/tr-tr/104983",
+        "https://support.apple.com/en-us/guide/airpods/dev3e3e8821d/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-max-2",
+      "name": "AirPods Max 2",
+      "btNamePatterns": [
+        "airpods max"
+      ],
+      "form": "overEar",
+      "year": 2026,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 20,
+      "caseHours": null,
+      "googleFastPair": false,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the listening mode button on the right headphone; a chime confirms the change.",
+          "tr": "Sağ kulaklıktaki dinleme modu düğmesine basın. Değişikliği doğrulayan bir ses duyulur."
+        },
+        "pairing": {
+          "en": "Press and hold the listening mode button on AirPods Max until the status light flashes white.",
+          "tr": "Durum ışığı beyaz renkte yanıp sönene kadar AirPods Max'inizdeki dinleme modu düğmesini basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.apple.com/airpods-max/specs/",
+        "https://www.apple.com/newsroom/2026/03/apple-introduces-airpods-max-2-powered-by-h2/",
+        "https://support.apple.com/en-us/109525",
+        "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+        "https://support.apple.com/en-us/104983",
+        "https://support.apple.com/tr-tr/104983",
+        "https://support.apple.com/en-us/guide/airpods/dev3e3e8821d/web"
+      ]
+    },
+    {
+      "id": "apple-airpods-2",
+      "name": "AirPods 2",
+      "btNamePatterns": [
+        "airpods 2"
+      ],
+      "form": "inEar",
+      "year": 2019,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 5,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.apple.com/en-us/111856"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "apple-airpods-3",
+      "name": "AirPods 3",
+      "btNamePatterns": [
+        "airpods 3"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.apple.com/en-us/111863"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "apple-airpods-pro-1",
+      "name": "AirPods Pro (1st generation)",
+      "btNamePatterns": [
+        "airpods pro"
+      ],
+      "form": "inEar",
+      "year": 2019,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 4.5,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://support.apple.com/en-us/111861"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://support.apple.com/en-us/guide/airpods/dev9812f5cc3/web",
+    "https://support.apple.com/tr-tr/guide/airpods/dev9812f5cc3/web",
+    "https://support.apple.com/en-us/108786",
+    "https://support.apple.com/tr-tr/108786",
+    "https://support.apple.com/en-us/104983",
+    "https://support.apple.com/tr-tr/104983",
+    "https://support.apple.com/en-us/104988",
+    "https://support.apple.com/tr-tr/104988",
+    "https://support.apple.com/en-us/guide/airpods/dev57e5b7e58/web",
+    "https://support.apple.com/en-us/guide/airpods/dev3e3e8821d/web",
+    "https://support.apple.com/en-us/guide/airpods/dev9f2bcc0ad/web",
+    "https://support.apple.com/en-us/109525",
+    "https://www.apple.com/airpods/compare/"
+  ],
+  "notes": "Bluetooth SIG: 0x004C = 'Apple, Inc.' (Beats has its own 0x00CC entry, handled in beats.json). usbVendorIDs left empty: no official Apple/USB-IF page was used to confirm 0x05AC. accentHex #0071E3 is the apple.com link/button blue; it is a color choice, not taken from an official brand guideline. multipoint=null on all models: Apple documents only automatic switching between Apple devices on the same Apple Account (support 104988), not simultaneous connection to two devices. codecs=null: Apple tech-spec pages name no Bluetooth codecs (AAC only appears in battery-test footnotes). btNamePatterns are heuristics: Apple does not document a default Bluetooth name, and devices are usually named '<Owner>'s AirPods ...'. Patterns cannot tell AirPods 4 from 4 ANC, Pro 2 from Pro 3, or Max from Max 2. Modes: per the official listening-modes guide, Adaptive Audio is on AirPods 4 (ANC), AirPods 5, Pro 2, Pro 3, and Max 2. Off appears in the general mode list; on Pro 2/Pro 3 it shows only after you turn on 'Off Listening Mode' (TR 'Dinleme Kapalı Modu'). Off on AirPods 4 (ANC), 5, and Max is inferred from that general list, not from a model-specific statement. AirPods 4 (non-ANC) has no listening modes. Battery figures: AirPods 4 = 5 h / 30 h with no ANC; Pro 2 = 6 h (the footnote says ANC on) / 30 h total (the spec does not say whether ANC was on for the case total). AirPods Pro 2 Lightning case (2022, support 111851) and USB-C case (2023, support 111834) are merged into one entry. AirPods Max Lightning (2020) and USB-C (2024, Bluetooth 5.0, H1) are merged into one entry. AirPods 5 (Sep 2026) and AirPods Max 2 (Mar 2026) were added beyond the requested list because Apple's official pages show them as current models. googleFastPair=false means no Apple page lists Fast Pair support. Wear detection is Automatic Ear Detection on earbuds and Automatic Head Detection on Max (Apple settings guides)."
+}

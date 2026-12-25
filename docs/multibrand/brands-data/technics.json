@@ -1,0 +1,226 @@
+{
+  "id": "technics",
+  "displayName": "Technics",
+  "accentHex": null,
+  "bluetoothCompanyIDs": [
+    "0x003A"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "technics",
+    "eah-az"
+  ],
+  "companionApp": {
+    "name": "Technics Audio Connect",
+    "ios": "https://apps.apple.com/app/id1498029651",
+    "android": "https://play.google.com/store/apps/details?id=com.panasonic.technicsaudioconnect",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise Cancelling",
+      "tr": "Gürültü engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Ambient Sound",
+      "tr": "Ortam sesi",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı",
+      "trSource": "translation"
+    },
+    "extra": []
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No public control-protocol specification was found on the official Technics/Panasonic pages reviewed; settings are changed through the Technics Audio Connect app."
+  },
+  "pairingMode": {
+    "en": "Put both earphones (L and R) into the charging cradle and charge, take both out and wear them, then touch and hold both touch sensors (L and R) at the same time until you hear the pairing sound.",
+    "tr": "Her iki kulaklığı (L ve R) şarj yuvasına yerleştirip şarj edin, ikisini de çıkarıp takın, ardından eşleştirme sesini duyana kadar her iki dokunmatik sensöre (L ve R) aynı anda dokunup basılı tutun.",
+    "source": "https://help.na.panasonic.com/wp-content/uploads/2025/02/EAH-AZ100_AZ80_AZ60M2_AZ40M2_Owners_Manual.pdf"
+  },
+  "multipointHowTo": {
+    "en": "Confirm the earphones are paired with the Bluetooth devices, connect the first device, then connect the subsequent device from its Bluetooth menu (up to 3 at once; for 3 devices set SETTINGS > Number of multi-point connections to 3 in Technics Audio Connect).",
+    "tr": "Kulaklığın Bluetooth cihazlarıyla eşleştirildiğinden emin olun, ilk cihazı bağlayın, ardından sonraki cihazı kendi Bluetooth menüsünden bağlayın (aynı anda en fazla 3; 3 cihaz için Technics Audio Connect'te SETTINGS > Number of multi-point connections ayarını 3 yapın).",
+    "source": "https://help.na.panasonic.com/wp-content/uploads/2025/02/EAH-AZ100_AZ80_AZ60M2_AZ40M2_Owners_Manual.pdf"
+  },
+  "models": [
+    {
+      "id": "technics-eah-az100",
+      "name": "Technics EAH-AZ100",
+      "btNamePatterns": [
+        "technics eah-az100"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 10,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "While wearing the earphones, touch and hold touch sensor (R) for about 2 seconds. The mode switches between noise cancelling and ambient sound every time you touch and hold (a voice prompt announces the mode).",
+          "tr": "Kulaklıklar takılıyken sağ (R) dokunmatik sensöre yaklaşık 2 saniye dokunup basılı tutun. Her dokunup basılı tutuşta mod, gürültü engelleme ile ortam sesi arasında değişir (sesli bir uyarı geçilen modu bildirir)."
+        },
+        "pairing": {
+          "en": "Put both earphones (L and R) into the charging cradle and charge. Take out both earphones and wear them. Touch and hold both touch sensors (L and R) at the same time until you hear the pairing sound. From the Bluetooth menu of the device, select \"Technics EAH-AZ100\" (passkey \"0000\" if asked).",
+          "tr": "Her iki kulaklığı (L ve R) şarj yuvasına yerleştirip şarj edin. Her iki kulaklığı çıkarıp takın. Eşleştirme sesini duyana kadar her iki dokunmatik sensöre (L ve R) aynı anda dokunup basılı tutun. Cihazın Bluetooth menüsünden \"Technics EAH-AZ100\"ü seçin (istenirse parola \"0000\")."
+        },
+        "multipoint": {
+          "en": "Confirm the earphones are paired with the Bluetooth devices. Connect the first device by selecting the headphones in its Bluetooth menu, then connect the subsequent device the same way (up to 3 devices; for 3, set Technics Audio Connect > SETTINGS > Number of multi-point connections to 3).",
+          "tr": "Kulaklığın Bluetooth cihazlarıyla eşleştirildiğinden emin olun. İlk cihazın Bluetooth menüsünden kulaklığı seçerek bağlayın, ardından sonraki cihazı da aynı şekilde bağlayın (en fazla 3 cihaz; 3 cihaz için Technics Audio Connect > SETTINGS > Number of multi-point connections ayarını 3 yapın)."
+        }
+      },
+      "sources": [
+        "https://help.na.panasonic.com/answers/features-specifications-technics-headphones-earbuds-model-eah-az100-k-eah-az100-s/",
+        "https://help.na.panasonic.com/wp-content/uploads/2025/02/EAH-AZ100_AZ80_AZ60M2_AZ40M2_Owners_Manual.pdf"
+      ]
+    },
+    {
+      "id": "technics-eah-az80",
+      "name": "Technics EAH-AZ80",
+      "btNamePatterns": [
+        "technics eah-az80",
+        "eah-az80"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.technics.com/products/hi-fi-true-wireless-earbuds-with-noise-cancelling-eah-az80"
+      ]
+    },
+    {
+      "id": "technics-eah-az60m2",
+      "name": "Technics EAH-AZ60M2",
+      "btNamePatterns": [
+        "technics eah-az60m2",
+        "eah-az60m2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.technics.com/products/true-wireless-earbuds-with-noise-cancelling-eah-az60m2"
+      ]
+    },
+    {
+      "id": "technics-eah-az40m2",
+      "name": "Technics EAH-AZ40M2",
+      "btNamePatterns": [
+        "technics eah-az40m2",
+        "eah-az40m2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.technics.com/products/true-wireless-earbuds-ii-eah-az40m2"
+      ]
+    },
+    {
+      "id": "technics-eah-az40",
+      "name": "Technics EAH-AZ40",
+      "btNamePatterns": [
+        "technics eah-az40",
+        "eah-az40"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.technics.com/products/true-wireless-earbuds-with-noise-canceling-eah-az40"
+      ]
+    },
+    {
+      "id": "technics-eah-a800",
+      "name": "Technics EAH-A800",
+      "btNamePatterns": [
+        "technics eah-a800",
+        "eah-a800"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.technics.com/products/technics-noise-cancelling-over-ear-headphones-eah-a800"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://help.na.panasonic.com/answers/features-specifications-technics-headphones-earbuds-model-eah-az100-k-eah-az100-s/",
+    "https://help.na.panasonic.com/wp-content/uploads/2025/02/EAH-AZ100_AZ80_AZ60M2_AZ40M2_Owners_Manual.pdf"
+  ],
+  "notes": "0x003A matches the SIG company_identifiers.yaml entry 'Panasonic Holdings Corporation'. 0x0E9B ('Panasonic Automotive Systems Co., Ltd.') was left out. The app links come from the owner's manual; the iOS link there is itunes.apple.com/app/id1498029651 and was rewritten to the apps.apple.com form with the same ID. The manual gives the EAH-AZ100 Bluetooth name as 'Technics EAH-AZ100'. In the manual, 'Adaptive (Auto-optimization)' is an ON/OFF setting inside external sound control, not a separate mode, so it is not in the model's modes. 'Off' is an option in the app's external sound control (the touch control itself only cycles Noise Cancelling and Ambient Sound). Ambient Sound has Transparent and Attention sub-modes. No official brand color hex was found."
+}

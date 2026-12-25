@@ -1,0 +1,188 @@
+{
+  "id": "boat",
+  "displayName": "boAt",
+  "accentHex": "#E4002B",
+  "bluetoothCompanyIDs": [
+    "0x0CD1"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "airdopes",
+    "rockerz",
+    "boat nirvana"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "boat-airdopes-prime-702-anc",
+      "name": "boAt Airdopes Prime 702 ANC",
+      "btNamePatterns": [
+        "boat airdopes prime 702 anc",
+        "airdopes prime 702",
+        "airdopes 702 anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.boat-lifestyle.com/products/boat-airdopes-prime-702-anc"
+      ]
+    },
+    {
+      "id": "boat-airdopes-423-anc",
+      "name": "boAt Airdopes 423 ANC",
+      "btNamePatterns": [
+        "boat airdopes 423 anc",
+        "airdopes 423 anc"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.boat-lifestyle.com/products/boat-airdopes-423-anc"
+      ]
+    },
+    {
+      "id": "boat-airdopes-plus-421-anc",
+      "name": "boAt Airdopes Plus 421 ANC",
+      "btNamePatterns": [
+        "boat airdopes plus 421 anc",
+        "airdopes plus 421"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.boat-lifestyle.com/products/boat-airdopes-plus-421-anc"
+      ]
+    },
+    {
+      "id": "boat-airdopes-clip",
+      "name": "boAt Airdopes Clip",
+      "btNamePatterns": [
+        "boat airdopes clip",
+        "airdopes clip"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.boat-lifestyle.com/products/boat-airdopes-clip"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "boat-rockerz-plus-450-anc",
+      "name": "boAt Rockerz Plus 450 ANC",
+      "btNamePatterns": [
+        "boat rockerz plus 450 anc",
+        "rockerz plus 450"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.boat-lifestyle.com/products/boat-rockerz-plus-450-anc"
+      ]
+    },
+    {
+      "id": "boat-nirvana-eutopia-2-anc",
+      "name": "boAt Nirvana Eutopia 2 ANC",
+      "btNamePatterns": [
+        "boat nirvana eutopia 2",
+        "nirvana eutopia 2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.boat-lifestyle.com/products/nirvana-eutopia-2-anc"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.boat-lifestyle.com/products/boat-airdopes-423-anc",
+    "https://www.boat-lifestyle.com/products/boat-airdopes-clip",
+    "https://www.boat-lifestyle.com/products/boat-airdopes-plus-421-anc",
+    "https://www.boat-lifestyle.com/products/boat-airdopes-prime-702-anc",
+    "https://www.boat-lifestyle.com/products/boat-rockerz-plus-450-anc",
+    "https://www.boat-lifestyle.com/products/nirvana-eutopia-2-anc"
+  ],
+  "notes": "Company ID belongs to Imagine Marketing, boAt's owner (named as importer in the store data). Playtime figures omitted because ANC state is not stated."
+}

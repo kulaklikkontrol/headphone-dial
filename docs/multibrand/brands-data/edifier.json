@@ -1,0 +1,181 @@
+{
+  "id": "edifier",
+  "displayName": "Edifier",
+  "accentHex": "#C8102E",
+  "bluetoothCompanyIDs": [
+    "0x07E0"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "edifier",
+    "stax spirit"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "edifier-w830nb",
+      "name": "Edifier W830NB",
+      "btNamePatterns": [
+        "edifier w830nb"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://edifier-online.com/products/w830nb-wireless-over-ear-headphones-with-active-noise-cancellation"
+      ]
+    },
+    {
+      "id": "edifier-w820nb-plus-gen-2",
+      "name": "Edifier W820NB Plus Gen 2",
+      "btNamePatterns": [
+        "edifier w820nb plus gen 2",
+        "edifier w820nb plus"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://edifier-online.com/products/w820nb-plus-gen-2-wireless-over-ear-noise-cancelling-headphones"
+      ]
+    },
+    {
+      "id": "edifier-wh950nb-gen2",
+      "name": "Edifier WH950NB Gen2",
+      "btNamePatterns": [
+        "edifier wh950nb gen2",
+        "edifier wh950nb"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://edifier-online.com/products/wh950nb-gen2-noise-cancellation-headphones"
+      ]
+    },
+    {
+      "id": "edifier-wh700nb-pro",
+      "name": "Edifier WH700NB Pro",
+      "btNamePatterns": [
+        "edifier wh700nb pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://edifier-online.com/products/wh700nb-pro-wireless-active-noise-cancellation-over-ear-headphones"
+      ]
+    },
+    {
+      "id": "edifier-es850nb",
+      "name": "Edifier ES850NB",
+      "btNamePatterns": [
+        "edifier es850nb"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://edifier-online.com/products/es850nb-active-noise-cancelling-headphones"
+      ]
+    },
+    {
+      "id": "edifier-stax-spirit-s5",
+      "name": "Edifier Stax Spirit S5",
+      "btNamePatterns": [
+        "stax spirit s5",
+        "edifier stax spirit s5"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://edifier-online.com/products/stax-spirit-s5-wireless-planar-magnetic-headphones"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://edifier-online.com/products/es850nb-active-noise-cancelling-headphones",
+    "https://edifier-online.com/products/stax-spirit-s5-wireless-planar-magnetic-headphones",
+    "https://edifier-online.com/products/w820nb-plus-gen-2-wireless-over-ear-noise-cancelling-headphones",
+    "https://edifier-online.com/products/w830nb-wireless-over-ear-headphones-with-active-noise-cancellation",
+    "https://edifier-online.com/products/wh700nb-pro-wireless-active-noise-cancellation-over-ear-headphones",
+    "https://edifier-online.com/products/wh950nb-gen2-noise-cancellation-headphones"
+  ],
+  "notes": "edifier-online.com is the storefront that serves these product pages. Company ID 0x07E0 is Edifier International; a second SIG entry (Dongguan Edifier Esports) exists."
+}

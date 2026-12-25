@@ -1,0 +1,142 @@
+{
+  "id": "moondrop",
+  "displayName": "Moondrop",
+  "accentHex": "#1C2B4A",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "moondrop"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "moondrop-golden-ages",
+      "name": "Moondrop Golden Ages",
+      "btNamePatterns": [
+        "moondrop golden ages"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://moondroplab.com/en/products/golden-ages"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "moondrop-golden-ages-2",
+      "name": "Moondrop Golden Ages 2",
+      "btNamePatterns": [
+        "moondrop golden ages 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LHDC",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://moondroplab.com/en/products/golden-ages-2"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "moondrop-space-travel",
+      "name": "Moondrop Space Travel",
+      "btNamePatterns": [
+        "moondrop space travel",
+        "space travel"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://moondroplab.com/cn/products/space-travel"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "moondrop-edge",
+      "name": "Moondrop EDGE",
+      "btNamePatterns": [
+        "moondrop edge"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://moondroplab.com/cn/products/edge"
+      ]
+    }
+  ],
+  "sources": [
+    "https://moondroplab.com/cn/products/edge",
+    "https://moondroplab.com/cn/products/space-travel",
+    "https://moondroplab.com/en/products/golden-ages",
+    "https://moondroplab.com/en/products/golden-ages-2"
+  ],
+  "notes": ""
+}

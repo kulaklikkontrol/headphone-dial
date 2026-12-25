@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Headphone Dial";
+"CFBundleName" = "Headphone Dial";
+"NSBluetoothAlwaysUsageDescription" = "Headphone Dial, kulaklığınızı bağlamak ve pilini ve modelini okumak için Bluetooth'a erişir. Ayarlar yalnız bunu destekleyen kulaklıklarda (ör. Sony WH-1000XM5) değiştirilir.";
+"NSHumanReadableCopyright" = "Hiçbir kulaklık markasıyla bağlantılı değildir.";

@@ -1,0 +1,274 @@
+{
+  "id": "audio-technica",
+  "displayName": "Audio-Technica",
+  "accentHex": "#000000",
+  "bluetoothCompanyIDs": [
+    "0x0618"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "ath-",
+    "audio-technica"
+  ],
+  "companionApp": {
+    "name": "Audio-Technica | Connect",
+    "ios": "https://apps.apple.com/us/app/audio-technica-connect/id1410663056",
+    "android": "https://play.google.com/store/apps/details?id=jp.co.audiotechnica.connect",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise-cancelling",
+      "tr": "Gürültü engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Hear-through",
+      "tr": "Dış sesi duyma",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Quick hear-through",
+        "tr": "Hızlı dış sesi duyma",
+        "note": "ATH-TWX9: temporarily boosts outside sound and lowers music volume (triple-press left multifunction button)"
+      },
+      {
+        "en": "Talk-through",
+        "tr": "Konuşma modu",
+        "note": "ATH-SQ1TW2: enhances external sounds and lowers music volume (touch and hold right sensor ~2 s)"
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification found; control is via the proprietary Audio-Technica | Connect app."
+  },
+  "pairingMode": {
+    "en": "Turn the headphones on from off (earbuds: take both out of the case); the lamp flashes white and the product appears in your device's Bluetooth list.",
+    "tr": "Kulaklığı kapalıyken açın (kulakiçi: ikisini de kutudan çıkarın); ışık beyaz yanıp söner ve ürün cihazınızın Bluetooth listesinde görünür.",
+    "source": "https://docs.audio-technica.com/all/ATH-M50xBT2-UM-EN.pdf"
+  },
+  "multipointHowTo": {
+    "en": "Multipoint is always available: pair the first device, turn its Bluetooth off, pair the second device, then turn the first device's Bluetooth back on.",
+    "tr": "Çoklu bağlantı her zaman açıktır: ilk cihazı eşleyin, Bluetooth'unu kapatın, ikinci cihazı eşleyin, ardından ilk cihazın Bluetooth'unu yeniden açın.",
+    "source": "https://docs.audio-technica.com/all/ATH-M50xBT2-UM-EN.pdf"
+  },
+  "models": [
+    {
+      "id": "audio-technica-ath-m50xbt2",
+      "name": "ATH-M50xBT2",
+      "btNamePatterns": [
+        "ath-m50xbt2"
+      ],
+      "form": "overEar",
+      "year": 2021,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": false,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "If it won't pair, with the headphones on press and hold both volume buttons (+/–) for about 3 seconds to enter pairing mode.",
+          "tr": "Eşleşmezse, kulaklık açıkken iki ses düğmesini (+/–) birlikte yaklaşık 3 saniye basılı tutarak eşleme moduna geçin."
+        },
+        "multipoint": {
+          "en": "Pair the first device, turn its Bluetooth off, pair the second device, then turn the first device's Bluetooth back on.",
+          "tr": "İlk cihazı eşleyin, Bluetooth'unu kapatın, ikinci cihazı eşleyin, sonra ilk cihazın Bluetooth'unu yeniden açın."
+        }
+      },
+      "sources": [
+        "https://docs.audio-technica.com/all/ATH-M50xBT2-UM-EN.pdf",
+        "https://www.audio-technica.com/en-us/ath-m50xbt2",
+        "https://www.audio-technica.com/en-us/press/audio-technica-updates-flagship-wireless-ath-m50x-model-with-ath-m50xbt2-wireless-over-ear-headphones"
+      ]
+    },
+    {
+      "id": "audio-technica-ath-m20xbt",
+      "name": "ATH-M20xBT",
+      "btNamePatterns": [
+        "ath-m20xbt"
+      ],
+      "form": "overEar",
+      "year": 2022,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": false,
+      "batteryHours": 60,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "If it won't pair, with the headphones on press and hold both volume buttons (+/–) for about 6 seconds to enter pairing mode.",
+          "tr": "Eşleşmezse, kulaklık açıkken iki ses düğmesini (+/–) birlikte yaklaşık 6 saniye basılı tutarak eşleme moduna geçin."
+        },
+        "multipoint": {
+          "en": "Pair the first device, turn its Bluetooth off, pair the second device, then turn the first device's Bluetooth back on.",
+          "tr": "İlk cihazı eşleyin, Bluetooth'unu kapatın, ikinci cihazı eşleyin, sonra ilk cihazın Bluetooth'unu yeniden açın."
+        }
+      },
+      "sources": [
+        "https://docs.audio-technica.com/all/ATH-M20xBT-UM-EN.pdf",
+        "https://www.audio-technica.com/en-us/press/audio-technica-releases-new-ath-m20xbt-wireless-headphones-to-critically-acclaimed-m-series-line"
+      ]
+    },
+    {
+      "id": "audio-technica-ath-twx9",
+      "name": "ATH-TWX9",
+      "btNamePatterns": [
+        "ath-twx9"
+      ],
+      "form": "inEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "off",
+        "ambient",
+        "extra:quick-hear-through"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": 18.5,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left earbud's touch sensor twice to cycle Noise-cancelling → Off → Hear-through.",
+          "tr": "Gürültü engelleme → Kapalı → Dış sesi duyma arasında geçmek için sol kulakiçinin dokunmatik sensörüne iki kez dokunun."
+        },
+        "pairing": {
+          "en": "If it won't pair, about 5 s after placing both earbuds in the case, touch and hold both touch sensors ~4 s until the lamps turn red, then take them out.",
+          "tr": "Eşleşmezse, iki kulakiçini kutuya koyduktan ~5 sn sonra iki sensörü ışıklar kırmızı olana kadar ~4 sn basılı tutun, sonra çıkarın."
+        },
+        "multipoint": {
+          "en": "Pair the first device, turn its Bluetooth off, pair the second device, then turn the first device's Bluetooth back on.",
+          "tr": "İlk cihazı eşleyin, Bluetooth'unu kapatın, ikinci cihazı eşleyin, sonra ilk cihazın Bluetooth'unu yeniden açın."
+        }
+      },
+      "sources": [
+        "https://docs.audio-technica.com/all/ATH-TWX9-UM-EN.pdf",
+        "https://www.audio-technica.com/en-us/ath-twx9",
+        "https://www.audio-technica.com/en-us/press/audio-technica-launches-ath-twx9-truly-wireless-headphones-with-digital-hybrid-noise-cancelling-technology"
+      ]
+    },
+    {
+      "id": "audio-technica-ath-s300bt",
+      "name": "ATH-S300BT",
+      "btNamePatterns": [
+        "ath-s300bt"
+      ],
+      "form": "overEar",
+      "year": 2024,
+      "modes": [
+        "off",
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": false,
+      "batteryHours": 60,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ambience control button to cycle Off → Noise-cancelling → Hear-through.",
+          "tr": "Kapalı → Gürültü engelleme → Dış sesi duyma arasında geçmek için ortam kontrol düğmesine basın."
+        },
+        "pairing": {
+          "en": "If it won't pair, with the headphones on press and hold the power/control button and volume + together for about 6 seconds.",
+          "tr": "Eşleşmezse, kulaklık açıkken güç/kontrol düğmesi ile ses + düğmesini birlikte yaklaşık 6 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair the first device, turn its Bluetooth off, pair the second device, then turn the first device's Bluetooth back on.",
+          "tr": "İlk cihazı eşleyin, Bluetooth'unu kapatın, ikinci cihazı eşleyin, sonra ilk cihazın Bluetooth'unu yeniden açın."
+        }
+      },
+      "sources": [
+        "https://docs.audio-technica.com/all/ATH-S300BT-UM-EN.pdf",
+        "https://www.audio-technica.com/en-us/ath-s300bt",
+        "https://www.audio-technica.com/en-us/press/audio-technica-launches-ath-s300bt-wireless-headphones",
+        "https://www.audio-technica.com/en-gb/support/using-google-fast-pair"
+      ]
+    },
+    {
+      "id": "audio-technica-ath-sq1tw2",
+      "name": "ATH-SQ1TW2",
+      "btNamePatterns": [
+        "ath-sq1tw2"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "off",
+        "ambient",
+        "extra:talk-through"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC"
+      ],
+      "wearDetection": false,
+      "batteryHours": 6.5,
+      "caseHours": 20,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Touch and hold the right earbud's sensor ~2 s to toggle Talk-through; Hear-through is turned on in the Connect app.",
+          "tr": "Konuşma modunu açıp kapatmak için sağ kulakiçinin sensörünü ~2 sn basılı tutun; Dış sesi duyma Connect uygulamasından açılır."
+        },
+        "pairing": {
+          "en": "If it won't pair, about 5 s after placing both earbuds in the case, touch and hold both touch sensors ~4 s until the lamps turn orange, then take them out.",
+          "tr": "Eşleşmezse, iki kulakiçini kutuya koyduktan ~5 sn sonra iki sensörü ışıklar turuncu olana kadar ~4 sn basılı tutun, sonra çıkarın."
+        },
+        "multipoint": {
+          "en": "Pair the first device, turn its Bluetooth off, pair the second device, then turn the first device's Bluetooth back on.",
+          "tr": "İlk cihazı eşleyin, Bluetooth'unu kapatın, ikinci cihazı eşleyin, sonra ilk cihazın Bluetooth'unu yeniden açın."
+        }
+      },
+      "sources": [
+        "https://docs.audio-technica.com/all/ATH-SQ1TW2-UM-EN.pdf",
+        "https://www.audio-technica.com/en-eu/ath-sq1tw2",
+        "https://docs.audio-technica.com/eu/ATH-SQ1TW2_DoC.pdf"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://apps.apple.com/us/app/audio-technica-connect/id1410663056",
+    "https://play.google.com/store/apps/details?id=jp.co.audiotechnica.connect",
+    "https://www.audio-technica.com/en-gb/support/using-google-fast-pair",
+    "https://docs.audio-technica.com/all/ATH-M50xBT2-UM-EN.pdf",
+    "https://docs.audio-technica.com/all/ATH-TWX9-UM-EN.pdf",
+    "https://docs.audio-technica.com/all/ATH-S300BT-UM-EN.pdf",
+    "https://docs.audio-technica.com/all/ATH-M20xBT-UM-EN.pdf",
+    "https://docs.audio-technica.com/all/ATH-SQ1TW2-UM-EN.pdf"
+  ],
+  "notes": "All mode names, button steps, codecs, battery figures and default BT names come from the official English user manuals (docs.audio-technica.com); default BT names equal the model name (e.g. \"ATH-M50xBT2\"). No official Turkish manual found (docs.audio-technica.com/all/<model>-UM-TR.pdf returns 404), so every TR string is a translation. audio-technica.com product/press pages blocked automated fetching (403); years, product facts and the Fast Pair support list come from official-page search excerpts: M50xBT2 press release 2021-08-18, TWX9 2022-11-09, M20xBT April 2022, S300BT 2024-06-13. SQ1TW2 year 2023 is inferred from its EU Declaration of Conformity date (2023-09-06); no launch press release was found. Fast Pair: the M50xBT2, M20xBT, TWX9 and SQ1TW2 manuals each have a 'Pairing with Fast Pair' section; the S300BT manual does not mention Fast Pair or the Connect app, so googleFastPair is null. The M20xBT manual does not mention the Connect app. wearDetection false = no wear/ear sensor described in the manual (only the TWX9 has 'Ear detection'). M50xBT2/M20xBT have no ANC or hear-through (modes empty). Multipoint (2 devices) has no on/off switch; it is always available. The TWX9 also has app-selectable NC presets and an 'optimized noise-cancelling' calibration (touch and hold left sensor ~3 s); this is a one-time calibration, not an adaptive mode, so adaptive is null. batteryHours for TWX9/S300BT are with NC on; for models without NC it is plain playback time. usbVendorIDs left empty (no official source checked). accentHex is a neutral black placeholder because the site's UI colour could not be checked (site blocked). Successor models (ATH-TWX9MK2, ATH-SQ1TW2NC) exist but were not researched."
+}

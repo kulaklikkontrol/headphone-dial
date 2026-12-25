@@ -1,0 +1,146 @@
+{
+  "id": "denon",
+  "displayName": "Denon",
+  "accentHex": "#0B0B0B",
+  "bluetoothCompanyIDs": [
+    "0x0531"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "denon"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Social Mode",
+      "tr": "Ortam sesi",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "denon-perl-pro",
+      "name": "Denon PerL Pro",
+      "btNamePatterns": [
+        "denon perl pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Lossless"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.denon.com/product/wireless-earbuds/perl-pro/AHC15PL.html"
+      ]
+    },
+    {
+      "id": "denon-perl",
+      "name": "Denon PerL",
+      "btNamePatterns": [
+        "denon perl"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.denon.com/product/wireless-earbuds/perl/AHC10PL.html"
+      ]
+    },
+    {
+      "id": "denon-ah-gc30",
+      "name": "Denon AH-GC30",
+      "btNamePatterns": [
+        "denon ah-gc30"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "aptX HD"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.denon.com/en-us/product/archive-noise-canceling/ah-gc30/137258.html"
+      ]
+    },
+    {
+      "id": "denon-ah-gc25w",
+      "name": "Denon AH-GC25W",
+      "btNamePatterns": [
+        "denon ah-gc25w"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "aptX HD"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.denon.com/en-us/product/archive-noise-canceling/ah-gc25w/137260.html"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.denon.com/category/shop-all-headphones/",
+    "https://www.denon.com/en-us/product/archive-noise-canceling/ah-gc25w/137260.html",
+    "https://www.denon.com/en-us/product/archive-noise-canceling/ah-gc30/137258.html",
+    "https://www.denon.com/product/wireless-earbuds/perl-pro/AHC15PL.html",
+    "https://www.denon.com/product/wireless-earbuds/perl/AHC10PL.html"
+  ],
+  "notes": ""
+}

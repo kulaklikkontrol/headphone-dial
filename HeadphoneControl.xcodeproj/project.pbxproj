@@ -1,0 +1,1182 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		012436E1B3DA97C508B2DC8A /* TechnicsAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E92DA7804140E3BD7402C0 /* TechnicsAdapter.swift */; };
+		049210F032535E7D44E214A1 /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8297578F054B471EE1316633 /* WidgetBridge.swift */; };
+		0606BDB61E9163DD2758B140 /* BluetoothObserverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B7E4972BE7F6923EE90733C /* BluetoothObserverTests.swift */; };
+		0716866BB50DB87F729FA079 /* AutomationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5F1FE73B24C25DEA389AEB /* AutomationTests.swift */; };
+		0747976689CA04D67A30AB88 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8773FF2830B6E0B5CA01013 /* SharedState.swift */; };
+		0756B6D6F34040B402FFD1C1 /* BrandSnapshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDF30595AE3F5E2ACC26A7E /* BrandSnapshots.swift */; };
+		0942A140057BF471AF514FF4 /* Profiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6CE4509157A863FCF78DD51 /* Profiles.swift */; };
+		0BD59B066670D295BF9CFE53 /* RowLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC1264E3335C362FF37660DB /* RowLayoutTests.swift */; };
+		0D6E2A4EC9331FD4FAD922F8 /* DiagnosticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833FC3737CA75EC4EC9694C6 /* DiagnosticsTests.swift */; };
+		0D9316FCA2FC99E651CEA5B7 /* DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC869964CAEA17E300367CD /* DeviceSettings.swift */; };
+		0EC550D126F051A094A0EE47 /* JBLAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36A22D61DC4136CA70C32AF4 /* JBLAdapterTests.swift */; };
+		10869A811CEC408C8528B101 /* HuaweiAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDEF9988AFAA1E4C94C3C0ED /* HuaweiAdapter.swift */; };
+		1138FCC8F036327CEEEE4997 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 948A3625DF7235A2939C0CA5 /* PrivacyInfo.xcprivacy */; };
+		11F1E1E285630AEFEB792D2F /* HardwareSelfTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 627EC583D57FFB12062546F3 /* HardwareSelfTest.swift */; };
+		12784298B9BE14A9790B5EF8 /* MacHandoffTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8488E177143218C4A76D0849 /* MacHandoffTests.swift */; };
+		13C57A36CF50C93F9A93E63F /* OutputVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD11981CC8A7D8E4E24DB080 /* OutputVolume.swift */; };
+		16B087BFCCB1900E174AF4CB /* SonyWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE3E93BC1487FCE2A93B4E0 /* SonyWire.swift */; };
+		1A25B55B58CE8911A406AD0B /* RFCOMMLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2760858E76D9630E98DAA37A /* RFCOMMLink.swift */; };
+		1B45D4FDD2A99C8A66FF3B3A /* BrandViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0226073358B92405EBF6D8F /* BrandViews.swift */; };
+		1EE33B2123BE05E40B692664 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04DF4BD1AEE1E307024EF06 /* Diagnostics.swift */; };
+		209C03D6142F314860468150 /* HeadphoneWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 151851F614B6FDCF08F5516E /* HeadphoneWidgets.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		21C9067B6059ACFD792DD140 /* BrandSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7115F5EEDB0687B1E57CDF6B /* BrandSession.swift */; };
+		224AF73CE724124155B2C919 /* DemoTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE864B1C1177A762F07A1F63 /* DemoTour.swift */; };
+		24ACA48798D84137F350EF8B /* SonyCommandLane.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE42FE76D6AF5F002D5A5E0E /* SonyCommandLane.swift */; };
+		295575C7D92DB5CFE0E1448E /* BoseAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1056CFA0ED2E3D4018FEA9DC /* BoseAdapterTests.swift */; };
+		29712F471F9FFEA24DEA641D /* QCYAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F4713D374A6A9855812A4D /* QCYAdapter.swift */; };
+		2A85A9359FA09170AFFCF9D8 /* HotKeyAndReviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBC1D97853EA17919E484E12 /* HotKeyAndReviewTests.swift */; };
+		2A9C31B47B8FC9803AE19C00 /* AutoConnectJobs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C2BD1D43038971E1A8B4155 /* AutoConnectJobs.swift */; };
+		2BE9F7C42BF8A58AC2B389E1 /* DeviceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC869964CAEA17E300367CD /* DeviceSettings.swift */; };
+		2CD7CC4B0DC6B7F63FE1F061 /* LEBrandAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB1259206ADDD968FFDBA80 /* LEBrandAdapter.swift */; };
+		2E6B927800E6E0D50930FFAE /* SonySessionSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19D6EACA57E02819CDBBDC1E /* SonySessionSupport.swift */; };
+		333793A5AAFEB7F5C6FDF6BC /* BatteryChartTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D3C4651920F0DE892884B70 /* BatteryChartTests.swift */; };
+		354AF204FCDF2A358F640846 /* TipJar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C8A8093FBA83EA01E53FCD /* TipJar.swift */; };
+		3A52E1298C15038D5D1A2CA0 /* LocalizationFallbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE994B2E9286753232F0BCC /* LocalizationFallbackTests.swift */; };
+		3B1EEC38D5C20A5560CA70F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5D073F50FF168E510D0F0461 /* Assets.xcassets */; };
+		3BF0763817BB278BBF6349FA /* BrandCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336D1857B6B810FAB6EF29D6 /* BrandCatalog.swift */; };
+		3C7CF6EF5D9AEBCC3609FBB5 /* CapturedAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ABE9E94BC67B691CF6278FD /* CapturedAdapterTests.swift */; };
+		3C9BC8FD2F7C494E8857D3AC /* DemoTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE864B1C1177A762F07A1F63 /* DemoTour.swift */; };
+		3D26BDB84A468EF4847B1F14 /* SonySessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94FA49231F6E37236455FBC1 /* SonySessionTests.swift */; };
+		3FDC564940C2CFEFC26C7466 /* HeadphoneCapabilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01E48162BAA186CD8E203C7 /* HeadphoneCapabilities.swift */; };
+		41880DC2B1181436222FC34C /* OutputVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD11981CC8A7D8E4E24DB080 /* OutputVolume.swift */; };
+		43D68C0AAD1805B3C74F645B /* StatsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C28DBDBC136C15A6C65248D3 /* StatsTests.swift */; };
+		43F648C2F86CDDD2ECC5DA5C /* CapturedAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FB193526F16CB98FAD445C /* CapturedAdapters.swift */; };
+		4482477CA452A1D8BA65C807 /* Extras.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD0C470ACA3E81776D07E29 /* Extras.swift */; };
+		462AEF8E87BFC3AD6643CBDF /* BrandStepsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 730737A63B06B48971845E45 /* BrandStepsTests.swift */; };
+		4669C843C1866998E676FFFB /* JBLTuneAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 964FEA4FA27F075E9DE880F4 /* JBLTuneAdapter.swift */; };
+		4AFABE3ED6259A0B295E64A7 /* QCYAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8F4713D374A6A9855812A4D /* QCYAdapter.swift */; };
+		4C113620DDD607E5876D3C80 /* BrandSteps.strings in Resources */ = {isa = PBXBuildFile; fileRef = BF066916E6541483548D4CE0 /* BrandSteps.strings */; };
+		4D300881C5116526DCB8D4AD /* SamsungAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1003629C8A2A757E2D92ACAB /* SamsungAdapter.swift */; };
+		4D4D85D925A48E42FCF706D4 /* FeatureViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812A9D90D5FB177F9B216BF1 /* FeatureViews.swift */; };
+		4E085C5F9A8E10C4B3EE21C4 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38073EAA6387AD2F0A89FF54 /* MainWindow.swift */; };
+		4F83DAD39F901C543AE3DE87 /* ExperimentalAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97022A6C5686C9E79A1FF0FD /* ExperimentalAdapters.swift */; };
+		500A1436F4E27CBFBDB17CFE /* DiagnosticsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEE60087ABAE589E003FD20 /* DiagnosticsViews.swift */; };
+		5066CE132DFEE6739262AB08 /* AutoConnectJobs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C2BD1D43038971E1A8B4155 /* AutoConnectJobs.swift */; };
+		533078C6B972943473ED8A38 /* RowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E09445E8BD14633413A70B7 /* RowLayout.swift */; };
+		53B6D7A25FCDDFAB4CA634FC /* TechnicsAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E92DA7804140E3BD7402C0 /* TechnicsAdapter.swift */; };
+		550DB65BE1E122C3F35CDEEE /* MigrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E2297B3ED69E2FBE2DA698 /* MigrationTests.swift */; };
+		55FD61A11143C4EC035C1176 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E554B3BFB2B181B6935A053C /* Localizable.strings */; };
+		56A4072E9116C1B33835D918 /* FeatureViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812A9D90D5FB177F9B216BF1 /* FeatureViews.swift */; };
+		56D511B3C093392E5BC1EC86 /* BrandViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0226073358B92405EBF6D8F /* BrandViews.swift */; };
+		580966739D41C1C8A87ECFD9 /* FastPairAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F657C21CB1D1369CABF9EB0 /* FastPairAdapter.swift */; };
+		5B2044AB8EC64CDD58E6CB77 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08CCA6CC092000EF7EE9BF0 /* Intents.swift */; };
+		5C9F30F626C0F8D5582E086C /* SamsungAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43AA68FA4E6C9F2A7B24FB5D /* SamsungAdapterTests.swift */; };
+		5E18A913FF5A15EA063B459F /* Extras.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD0C470ACA3E81776D07E29 /* Extras.swift */; };
+		5E414844DF48E44291A87142 /* HeadphoneCapabilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01E48162BAA186CD8E203C7 /* HeadphoneCapabilities.swift */; };
+		6096FFF66E834E59FF4DF855 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 948A3625DF7235A2939C0CA5 /* PrivacyInfo.xcprivacy */; };
+		63110EB1A4296E06C5010F87 /* BatteryHistoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0673CA6476449BA4DB974876 /* BatteryHistoryTests.swift */; };
+		63C19C3EBF3C5CF6E740AF62 /* FastPairAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B95C02255487E92E87CE528 /* FastPairAdapterTests.swift */; };
+		6569C9E93EEBFD7091A80C9D /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2B24ADB7DFDA5CC8B20CD9BA /* AppShortcuts.strings */; };
+		66D4CB462741EFF802E63C8D /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = 21534373600CDE0C06A04968 /* ThirdPartyNotices.txt */; };
+		68AE91C1CA37F9D7D0646290 /* CapturedAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FB193526F16CB98FAD445C /* CapturedAdapters.swift */; };
+		69C1CCABC68D4CCFDC29F027 /* CommandTimingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CFC9B3DB2E2FF31BA4FE663 /* CommandTimingTests.swift */; };
+		6AAB5F99B871B134078DB83D /* ReviewPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D6B7A4FD357BDC2EF29DF8B /* ReviewPrompt.swift */; };
+		6BC7572E5540302BE98203E8 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8773FF2830B6E0B5CA01013 /* SharedState.swift */; };
+		6BF78518B063DBD23DF43300 /* DiagnosticsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEE60087ABAE589E003FD20 /* DiagnosticsViews.swift */; };
+		6C1CC43990DF0AB3867BF301 /* AccessibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01D177C3D40642988E703E79 /* AccessibilityTests.swift */; };
+		6CCAC061BA797865ED0A8B05 /* BrandTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0878E318C100B1245FE25D /* BrandTests.swift */; };
+		6E0681E35BBF1FA44197C0EF /* BrandSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7115F5EEDB0687B1E57CDF6B /* BrandSession.swift */; };
+		7073DBDD856A11DB8B2D38B8 /* SonyWireTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7343E1733E7392708E491DE /* SonyWireTests.swift */; };
+		7094BA9B159DE2D34E5C409A /* SonyFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22E726BD7957DA2DA270C61 /* SonyFeatures.swift */; };
+		71F7211D31D976ABEA682AE5 /* HuaweiAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDEF9988AFAA1E4C94C3C0ED /* HuaweiAdapter.swift */; };
+		76129D1580BC31A134611905 /* UniversalHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B2955BF2019350C8AC748C /* UniversalHandoff.swift */; };
+		77CFBE49B45AAEAE7DA751B4 /* BuildChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30672E786CC4477596C88BCE /* BuildChannel.swift */; };
+		7942B0E0D13600DB6AADB219 /* GenericBluetoothAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E8AE72DEEF826FC2A23C24 /* GenericBluetoothAdapter.swift */; };
+		7C896EF391C7F36745B45990 /* BrandPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C988CE9510FBD2D788A9174D /* BrandPresentation.swift */; };
+		7D3BA01CCDBC33ADF9F3C8D5 /* BrandPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C988CE9510FBD2D788A9174D /* BrandPresentation.swift */; };
+		7F0833CC90BD209EE5BEDAFC /* BrandCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336D1857B6B810FAB6EF29D6 /* BrandCatalog.swift */; };
+		7F232AB6BCDABD94BA3FC8A6 /* JBLTuneAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 964FEA4FA27F075E9DE880F4 /* JBLTuneAdapter.swift */; };
+		8092E4E66A1ED5C3FED54422 /* GenericBluetoothAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E8AE72DEEF826FC2A23C24 /* GenericBluetoothAdapter.swift */; };
+		824041505C02C3012797E624 /* BoseQC35Adapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43734F0053D9BCBE6E549015 /* BoseQC35Adapter.swift */; };
+		82C43B5FAE4D0FFF11CA9AD3 /* SamsungAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1003629C8A2A757E2D92ACAB /* SamsungAdapter.swift */; };
+		83B00CFD530C7278C4982D59 /* SonyHeadsetAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF1D4B49DEA04870B9F1790 /* SonyHeadsetAdapter.swift */; };
+		843CCBF3DAE1067C3C448FCC /* NewBrandAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C94EC3F8E1041878D04F47 /* NewBrandAdapterTests.swift */; };
+		8A5886479AC9FFB1E838BDA6 /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2B24ADB7DFDA5CC8B20CD9BA /* AppShortcuts.strings */; };
+		8B0FF65EB882115A169C0540 /* SonyFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22E726BD7957DA2DA270C61 /* SonyFeatures.swift */; };
+		8BEA0E86FFB73AD11F8257A1 /* RowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E09445E8BD14633413A70B7 /* RowLayout.swift */; };
+		8CFA8ECFF1B4A45CFF524134 /* MacHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C3F1404265937F4A5F4E47 /* MacHandoff.swift */; };
+		8E02D2E3AD46CB64172CC75D /* BoseAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1C9C152219334F6F173323 /* BoseAdapter.swift */; };
+		8E36D5A8FA738E3E4C830BB5 /* ExperimentalAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97022A6C5686C9E79A1FF0FD /* ExperimentalAdapters.swift */; };
+		9068080E7454B52CE7C62A6D /* BLEDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5186D43C77091E92A92497 /* BLEDeviceInfo.swift */; };
+		90D888C0A2145C667F941DEE /* Profiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6CE4509157A863FCF78DD51 /* Profiles.swift */; };
+		910A6ACF6A8FB78EEFE281F1 /* BoseAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1C9C152219334F6F173323 /* BoseAdapter.swift */; };
+		93BF787A64DC09D83FDFF28B /* JBLAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669D5823CA6EB77287ADD86F /* JBLAdapter.swift */; };
+		96AA1CFA01CDDF9F1A82A24F /* UniversalHandoffTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F82958316C4442A3AC5FFABA /* UniversalHandoffTests.swift */; };
+		9A44E317903D1FC25AF858A7 /* OutputVolumeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE1EF2AEED09B998BBFA4A49 /* OutputVolumeTests.swift */; };
+		9B77A4AE3D4D92DD64566AA8 /* BLEDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5186D43C77091E92A92497 /* BLEDeviceInfo.swift */; };
+		9B999AC64DB3552003D063B8 /* BrandData.generated.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3A3D0DEB248CC6806C69FB /* BrandData.generated.swift */; };
+		9E98536BD5F74AF5915B0467 /* SonyModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0E0667E5294D76D6AEEE80E /* SonyModel.swift */; };
+		9F5452BFF4D05339D62D4A54 /* ListeningSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A44CC98AB8567E85F12C98 /* ListeningSettings.swift */; };
+		A0C754CD1A6B7D3965C7F440 /* HeadphoneAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8966A5970CE353AD35CD3237 /* HeadphoneAdapter.swift */; };
+		A37D5567A30FAF4917FD02D4 /* BLEDeviceInfoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA81307564DB166877BE9120 /* BLEDeviceInfoTests.swift */; };
+		A4BDBE2F68AE59C33DBEDF07 /* FastPairAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F657C21CB1D1369CABF9EB0 /* FastPairAdapter.swift */; };
+		A60DF49225053459E8D14459 /* SonyCommandLaneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A831179817E1416EE8EB0993 /* SonyCommandLaneTests.swift */; };
+		A628EFD4CDF4ABD6D27B93DF /* BrandScreenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91883A315AFE8EA2B3097A8B /* BrandScreenTests.swift */; };
+		A6373180C54EEED91E690EC0 /* Stats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7823CE06C0103F40EBA8D633 /* Stats.swift */; };
+		A7F3E20AC8F1F2D539455726 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AEF919AA18FCDB7E49F6D9A /* App.swift */; };
+		A8A023082EFF7B2E81DCCF75 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 797FCA4D724B357DAD6A3F4D /* Views.swift */; };
+		A96D13FBA496FBE93ACC109C /* SennheiserAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75528E23FB1D3788A32D9A24 /* SennheiserAdapter.swift */; };
+		A99159A2AACEEF2A7C71E7BD /* SennheiserAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75528E23FB1D3788A32D9A24 /* SennheiserAdapter.swift */; };
+		AA72460F0C4AB114CAD1B284 /* HuaweiAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 360A21F66D06CB01C710CB77 /* HuaweiAdapterTests.swift */; };
+		AC59CA3C923FD974A61BC8ED /* SonyHeadsetAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF1D4B49DEA04870B9F1790 /* SonyHeadsetAdapter.swift */; };
+		B6299A0FC173309DD88C5FE6 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7DA18FAFBB83AB66773DA6A5 /* InfoPlist.strings */; };
+		B8331BF3D339371EE65C91C5 /* HeadphoneWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55B5FAE3CA5D53D3B0AFDE2 /* HeadphoneWidgets.swift */; };
+		B8E3AAA8EFC35AE629617B5A /* BuildChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30672E786CC4477596C88BCE /* BuildChannel.swift */; };
+		BAB0925954BF2AB58AC02D2E /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 797FCA4D724B357DAD6A3F4D /* Views.swift */; };
+		BCACAD3102933C2B60A95BCD /* SonySlotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2BB9B15684BE7F8C7D242A /* SonySlotTests.swift */; };
+		C02FD6084C72A288650077F4 /* SonyHandshakeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2466F76FECDB87FAF950151 /* SonyHandshakeTests.swift */; };
+		C087EE06048FE3960048F524 /* BrandData.generated.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3A3D0DEB248CC6806C69FB /* BrandData.generated.swift */; };
+		C0BB32296F355FA42149B5F3 /* WindowBehaviorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C8C8B06DF4F9AB80F695A6 /* WindowBehaviorTests.swift */; };
+		C1E94472E02D3FEC282E8128 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8773FF2830B6E0B5CA01013 /* SharedState.swift */; };
+		C201BE464CA1B9CC4F0AFEED /* SonyFeatureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22078FA4E8FEF33A61F6164D /* SonyFeatureTests.swift */; };
+		C301ACDEBCA0DD5043769A12 /* DeviceReportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE426B7126B1256EA800438 /* DeviceReportTests.swift */; };
+		C457EDC870BEE6363F25E6EE /* RFCOMMLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2760858E76D9630E98DAA37A /* RFCOMMLink.swift */; };
+		C46D98E8A544A047306C754F /* SennheiserAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE13E64D1BD0AD420BDB1851 /* SennheiserAdapterTests.swift */; };
+		C70A949856AEE0A722BC98B8 /* ReviewPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D6B7A4FD357BDC2EF29DF8B /* ReviewPrompt.swift */; };
+		C7D2A23E2BBE01DB699133DD /* RealmeAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259AD23E009BB6ACD767229C /* RealmeAdapter.swift */; };
+		C7E185B5F4055EFBF3FEA348 /* JBLAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669D5823CA6EB77287ADD86F /* JBLAdapter.swift */; };
+		CB6C269A5F447D58D3AAC448 /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8297578F054B471EE1316633 /* WidgetBridge.swift */; };
+		D104B851A7FAA5B00D527505 /* MacHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C3F1404265937F4A5F4E47 /* MacHandoff.swift */; };
+		D4419072B9B864926979534D /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = 21534373600CDE0C06A04968 /* ThirdPartyNotices.txt */; };
+		D4AA7E41F642CA7A4DC8A5B7 /* Stats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7823CE06C0103F40EBA8D633 /* Stats.swift */; };
+		D5DA056684EF9D9946D18007 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E554B3BFB2B181B6935A053C /* Localizable.strings */; };
+		D61502F74BD3EBEC944D6953 /* SonyCommandLane.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE42FE76D6AF5F002D5A5E0E /* SonyCommandLane.swift */; };
+		DAB0177D3F96F6E29008617A /* HeadphoneAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8966A5970CE353AD35CD3237 /* HeadphoneAdapter.swift */; };
+		DC65CD3342D37F7B861F6093 /* BackgroundConnectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C6D5505A48BFE764FE980AD /* BackgroundConnectTests.swift */; };
+		DE1B902AEAD09E04C0D08514 /* BoseQC35Adapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43734F0053D9BCBE6E549015 /* BoseQC35Adapter.swift */; };
+		DEBAF7A7EFB5684E94ED2E6B /* ReconnectOrderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B097B17426D30A974907F810 /* ReconnectOrderTests.swift */; };
+		DECCA4668CF466B0B1386EF5 /* TechnicsAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F9AC5385F961FA6301C6B2 /* TechnicsAdapterTests.swift */; };
+		E14E65F8FD022F32985B1810 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7DA18FAFBB83AB66773DA6A5 /* InfoPlist.strings */; };
+		E20E2964CC302A69E77CBC66 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38073EAA6387AD2F0A89FF54 /* MainWindow.swift */; };
+		E232E2003EAFF5271A588DEB /* UniversalHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B2955BF2019350C8AC748C /* UniversalHandoff.swift */; };
+		E5382078E08DB3AB989F4812 /* HeadphoneController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99194CE64EEA10C91DE54F8E /* HeadphoneController.swift */; };
+		E6EFE93191A8015F037A2E00 /* BrandSnapshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDF30595AE3F5E2ACC26A7E /* BrandSnapshots.swift */; };
+		E721A0787939B14B4E4425E1 /* HeadphoneController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99194CE64EEA10C91DE54F8E /* HeadphoneController.swift */; };
+		E728C497D6C3630D61911A99 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08CCA6CC092000EF7EE9BF0 /* Intents.swift */; };
+		E888D49FB37844B67E213EF7 /* WidgetSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D361E9CD0B8B9BF72ACA1A6 /* WidgetSnapshotTests.swift */; };
+		EC482180A7E93D9E751CA935 /* HardwareSelfTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 627EC583D57FFB12062546F3 /* HardwareSelfTest.swift */; };
+		F006265063869D6E3412DAE3 /* LEBrandAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB1259206ADDD968FFDBA80 /* LEBrandAdapter.swift */; };
+		F0241067A3D3F647CFD8728E /* TipJar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C8A8093FBA83EA01E53FCD /* TipJar.swift */; };
+		F2DC0ED78F89113C44CD38AA /* HeadphoneCapabilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01E48162BAA186CD8E203C7 /* HeadphoneCapabilities.swift */; };
+		F33951BE7CCEFF6B5AF17C91 /* ListeningSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A44CC98AB8567E85F12C98 /* ListeningSettings.swift */; };
+		F5E3035D6A2D1825448AFDFA /* GenericAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE989ACC57A7F96348D3860F /* GenericAdapterTests.swift */; };
+		F60FC0B409F855CDE38B45AB /* RealmeAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259AD23E009BB6ACD767229C /* RealmeAdapter.swift */; };
+		F9A2917451F5A9D64D4B2105 /* SonyModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0E0667E5294D76D6AEEE80E /* SonyModel.swift */; };
+		FEF72880C0731759229386BF /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04DF4BD1AEE1E307024EF06 /* Diagnostics.swift */; };
+		FF4C25D1BEDF275E02A7903D /* SonyWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE3E93BC1487FCE2A93B4E0 /* SonyWire.swift */; };
+		FFB81A337B70B5DB1C243DA5 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08CCA6CC092000EF7EE9BF0 /* Intents.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2AA1E3A08ABA4B02AC97CA00 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FBF291AC13B882B0E19159EC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 997A0D14485219DBCA7C7C30;
+			remoteInfo = HeadphoneWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9872A72C48580D29EF558289 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				209C03D6142F314860468150 /* HeadphoneWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01D177C3D40642988E703E79 /* AccessibilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityTests.swift; sourceTree = "<group>"; };
+		0673CA6476449BA4DB974876 /* BatteryHistoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryTests.swift; sourceTree = "<group>"; };
+		075C82F386EFB4BCFAFAF94B /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		0918FB1C6D860EACAC7D62D6 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		0BE994B2E9286753232F0BCC /* LocalizationFallbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationFallbackTests.swift; sourceTree = "<group>"; };
+		0C6D5505A48BFE764FE980AD /* BackgroundConnectTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundConnectTests.swift; sourceTree = "<group>"; };
+		0F1C9C152219334F6F173323 /* BoseAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoseAdapter.swift; sourceTree = "<group>"; };
+		1003629C8A2A757E2D92ACAB /* SamsungAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamsungAdapter.swift; sourceTree = "<group>"; };
+		1056CFA0ED2E3D4018FEA9DC /* BoseAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoseAdapterTests.swift; sourceTree = "<group>"; };
+		151851F614B6FDCF08F5516E /* HeadphoneWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HeadphoneWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		152513E1E632AB50A11EC6F4 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/BrandSteps.strings; sourceTree = "<group>"; };
+		15CF0382D1250ECFE68348E1 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+		19D6EACA57E02819CDBBDC1E /* SonySessionSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonySessionSupport.swift; sourceTree = "<group>"; };
+		1CFC9B3DB2E2FF31BA4FE663 /* CommandTimingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandTimingTests.swift; sourceTree = "<group>"; };
+		1D7F2ABABF2FAB1D7563536D /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		1E3A3D0DEB248CC6806C69FB /* BrandData.generated.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandData.generated.swift; sourceTree = "<group>"; };
+		20FA51E240A965D608F03769 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		21534373600CDE0C06A04968 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ThirdPartyNotices.txt; sourceTree = "<group>"; };
+		22078FA4E8FEF33A61F6164D /* SonyFeatureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyFeatureTests.swift; sourceTree = "<group>"; };
+		259AD23E009BB6ACD767229C /* RealmeAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmeAdapter.swift; sourceTree = "<group>"; };
+		2760858E76D9630E98DAA37A /* RFCOMMLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RFCOMMLink.swift; sourceTree = "<group>"; };
+		2A6A83CE86D8DD84E7825BB6 /* HeadphoneControlTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HeadphoneControlTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D3C4651920F0DE892884B70 /* BatteryChartTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryChartTests.swift; sourceTree = "<group>"; };
+		2D6B7A4FD357BDC2EF29DF8B /* ReviewPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPrompt.swift; sourceTree = "<group>"; };
+		2E97AD4C33BB17609722DA10 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		2FF60949CB631EF481A287AE /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		30672E786CC4477596C88BCE /* BuildChannel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildChannel.swift; sourceTree = "<group>"; };
+		336D1857B6B810FAB6EF29D6 /* BrandCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandCatalog.swift; sourceTree = "<group>"; };
+		360A21F66D06CB01C710CB77 /* HuaweiAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HuaweiAdapterTests.swift; sourceTree = "<group>"; };
+		36A22D61DC4136CA70C32AF4 /* JBLAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JBLAdapterTests.swift; sourceTree = "<group>"; };
+		38073EAA6387AD2F0A89FF54 /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		3A0177755463D9D9F0F8C123 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3B4C406C1CE95ABA20AE7A72 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/AppShortcuts.strings"; sourceTree = "<group>"; };
+		3E09445E8BD14633413A70B7 /* RowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RowLayout.swift; sourceTree = "<group>"; };
+		3F03A951791EA33C5FC79E48 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/BrandSteps.strings; sourceTree = "<group>"; };
+		40FEE61F67A4FA2F72F32337 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/BrandSteps.strings; sourceTree = "<group>"; };
+		41BE6162E6BCF30B36F1FB22 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/BrandSteps.strings; sourceTree = "<group>"; };
+		43734F0053D9BCBE6E549015 /* BoseQC35Adapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoseQC35Adapter.swift; sourceTree = "<group>"; };
+		43AA68FA4E6C9F2A7B24FB5D /* SamsungAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamsungAdapterTests.swift; sourceTree = "<group>"; };
+		4ABE9E94BC67B691CF6278FD /* CapturedAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturedAdapterTests.swift; sourceTree = "<group>"; };
+		4D361E9CD0B8B9BF72ACA1A6 /* WidgetSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotTests.swift; sourceTree = "<group>"; };
+		51E2297B3ED69E2FBE2DA698 /* MigrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigrationTests.swift; sourceTree = "<group>"; };
+		51E92DA7804140E3BD7402C0 /* TechnicsAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TechnicsAdapter.swift; sourceTree = "<group>"; };
+		5297E46BF94A46054BC85BCD /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		5351328D8D0D0DBD8A3A77EA /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		56922B3EA0B33023C7FF2428 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		5B95C02255487E92E87CE528 /* FastPairAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastPairAdapterTests.swift; sourceTree = "<group>"; };
+		5C5F1FE73B24C25DEA389AEB /* AutomationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomationTests.swift; sourceTree = "<group>"; };
+		5D073F50FF168E510D0F0461 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5D4F30434A96268B1205573B /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/BrandSteps.strings; sourceTree = "<group>"; };
+		5F657C21CB1D1369CABF9EB0 /* FastPairAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastPairAdapter.swift; sourceTree = "<group>"; };
+		61C8A8093FBA83EA01E53FCD /* TipJar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipJar.swift; sourceTree = "<group>"; };
+		627EC583D57FFB12062546F3 /* HardwareSelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardwareSelfTest.swift; sourceTree = "<group>"; };
+		62F002D4825FBA901535D5B3 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		656488912AC111B6BEF7C39F /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		669D5823CA6EB77287ADD86F /* JBLAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JBLAdapter.swift; sourceTree = "<group>"; };
+		6A6806F6C798ADBF71D06C91 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6F989E7D1A529138D02C9D76 /* HeadphoneControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HeadphoneControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FEE60087ABAE589E003FD20 /* DiagnosticsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsViews.swift; sourceTree = "<group>"; };
+		7115F5EEDB0687B1E57CDF6B /* BrandSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandSession.swift; sourceTree = "<group>"; };
+		730737A63B06B48971845E45 /* BrandStepsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandStepsTests.swift; sourceTree = "<group>"; };
+		73CEA0B941AFB94DAD2D0E7D /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/BrandSteps.strings; sourceTree = "<group>"; };
+		75528E23FB1D3788A32D9A24 /* SennheiserAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SennheiserAdapter.swift; sourceTree = "<group>"; };
+		7823CE06C0103F40EBA8D633 /* Stats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stats.swift; sourceTree = "<group>"; };
+		790B6D48CCBB8349D7914B96 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/BrandSteps.strings"; sourceTree = "<group>"; };
+		797FCA4D724B357DAD6A3F4D /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		7AEF919AA18FCDB7E49F6D9A /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		7AF1D4B49DEA04870B9F1790 /* SonyHeadsetAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyHeadsetAdapter.swift; sourceTree = "<group>"; };
+		7C2BD1D43038971E1A8B4155 /* AutoConnectJobs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoConnectJobs.swift; sourceTree = "<group>"; };
+		7F05FC37965F5DEC55098635 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		812A9D90D5FB177F9B216BF1 /* FeatureViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureViews.swift; sourceTree = "<group>"; };
+		8297578F054B471EE1316633 /* WidgetBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetBridge.swift; sourceTree = "<group>"; };
+		833FC3737CA75EC4EC9694C6 /* DiagnosticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsTests.swift; sourceTree = "<group>"; };
+		83544C3E5F36979A52DD041A /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		8488E177143218C4A76D0849 /* MacHandoffTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacHandoffTests.swift; sourceTree = "<group>"; };
+		84FB193526F16CB98FAD445C /* CapturedAdapters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturedAdapters.swift; sourceTree = "<group>"; };
+		8966A5970CE353AD35CD3237 /* HeadphoneAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphoneAdapter.swift; sourceTree = "<group>"; };
+		8B7E4972BE7F6923EE90733C /* BluetoothObserverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothObserverTests.swift; sourceTree = "<group>"; };
+		8BE426B7126B1256EA800438 /* DeviceReportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceReportTests.swift; sourceTree = "<group>"; };
+		91883A315AFE8EA2B3097A8B /* BrandScreenTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandScreenTests.swift; sourceTree = "<group>"; };
+		948A3625DF7235A2939C0CA5 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		94FA49231F6E37236455FBC1 /* SonySessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonySessionTests.swift; sourceTree = "<group>"; };
+		964FEA4FA27F075E9DE880F4 /* JBLTuneAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JBLTuneAdapter.swift; sourceTree = "<group>"; };
+		97022A6C5686C9E79A1FF0FD /* ExperimentalAdapters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExperimentalAdapters.swift; sourceTree = "<group>"; };
+		99194CE64EEA10C91DE54F8E /* HeadphoneController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphoneController.swift; sourceTree = "<group>"; };
+		99552CE888677EA3C6457693 /* Configuration.storekit */ = {isa = PBXFileReference; path = Configuration.storekit; sourceTree = "<group>"; };
+		9BCF58666DF848B0867BD941 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A5363F34ECA39C0DD917E41F /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		A831179817E1416EE8EB0993 /* SonyCommandLaneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyCommandLaneTests.swift; sourceTree = "<group>"; };
+		AB2CAA8CD5D38FC2177D929E /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		ACDF30595AE3F5E2ACC26A7E /* BrandSnapshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandSnapshots.swift; sourceTree = "<group>"; };
+		ADE3E93BC1487FCE2A93B4E0 /* SonyWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyWire.swift; sourceTree = "<group>"; };
+		AE1EF2AEED09B998BBFA4A49 /* OutputVolumeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputVolumeTests.swift; sourceTree = "<group>"; };
+		AEB1259206ADDD968FFDBA80 /* LEBrandAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LEBrandAdapter.swift; sourceTree = "<group>"; };
+		AFA04682C41DF690C0B0B3A6 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		B01E48162BAA186CD8E203C7 /* HeadphoneCapabilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphoneCapabilities.swift; sourceTree = "<group>"; };
+		B097B17426D30A974907F810 /* ReconnectOrderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReconnectOrderTests.swift; sourceTree = "<group>"; };
+		B6CE4509157A863FCF78DD51 /* Profiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profiles.swift; sourceTree = "<group>"; };
+		B7F9AC5385F961FA6301C6B2 /* TechnicsAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TechnicsAdapterTests.swift; sourceTree = "<group>"; };
+		B8F4713D374A6A9855812A4D /* QCYAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QCYAdapter.swift; sourceTree = "<group>"; };
+		BB0878E318C100B1245FE25D /* BrandTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandTests.swift; sourceTree = "<group>"; };
+		BC1264E3335C362FF37660DB /* RowLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RowLayoutTests.swift; sourceTree = "<group>"; };
+		BE13E64D1BD0AD420BDB1851 /* SennheiserAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SennheiserAdapterTests.swift; sourceTree = "<group>"; };
+		BE864B1C1177A762F07A1F63 /* DemoTour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoTour.swift; sourceTree = "<group>"; };
+		BFD0C470ACA3E81776D07E29 /* Extras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extras.swift; sourceTree = "<group>"; };
+		C28DBDBC136C15A6C65248D3 /* StatsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsTests.swift; sourceTree = "<group>"; };
+		C55B5FAE3CA5D53D3B0AFDE2 /* HeadphoneWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphoneWidgets.swift; sourceTree = "<group>"; };
+		C988CE9510FBD2D788A9174D /* BrandPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandPresentation.swift; sourceTree = "<group>"; };
+		C9A44CC98AB8567E85F12C98 /* ListeningSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningSettings.swift; sourceTree = "<group>"; };
+		CDC869964CAEA17E300367CD /* DeviceSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSettings.swift; sourceTree = "<group>"; };
+		CDEF9988AFAA1E4C94C3C0ED /* HuaweiAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HuaweiAdapter.swift; sourceTree = "<group>"; };
+		D0B2955BF2019350C8AC748C /* UniversalHandoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalHandoff.swift; sourceTree = "<group>"; };
+		D17359220F2FA54C524F3B67 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		D2466F76FECDB87FAF950151 /* SonyHandshakeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyHandshakeTests.swift; sourceTree = "<group>"; };
+		DBC1D97853EA17919E484E12 /* HotKeyAndReviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyAndReviewTests.swift; sourceTree = "<group>"; };
+		E08CCA6CC092000EF7EE9BF0 /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
+		E0E0667E5294D76D6AEEE80E /* SonyModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyModel.swift; sourceTree = "<group>"; };
+		E4E8AE72DEEF826FC2A23C24 /* GenericBluetoothAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericBluetoothAdapter.swift; sourceTree = "<group>"; };
+		E5C94EC3F8E1041878D04F47 /* NewBrandAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewBrandAdapterTests.swift; sourceTree = "<group>"; };
+		E7C8C8B06DF4F9AB80F695A6 /* WindowBehaviorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowBehaviorTests.swift; sourceTree = "<group>"; };
+		E8773FF2830B6E0B5CA01013 /* SharedState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedState.swift; sourceTree = "<group>"; };
+		EA81307564DB166877BE9120 /* BLEDeviceInfoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEDeviceInfoTests.swift; sourceTree = "<group>"; };
+		EE42FE76D6AF5F002D5A5E0E /* SonyCommandLane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyCommandLane.swift; sourceTree = "<group>"; };
+		EE989ACC57A7F96348D3860F /* GenericAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericAdapterTests.swift; sourceTree = "<group>"; };
+		F0226073358B92405EBF6D8F /* BrandViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandViews.swift; sourceTree = "<group>"; };
+		F04DF4BD1AEE1E307024EF06 /* Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+		F22E726BD7957DA2DA270C61 /* SonyFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyFeatures.swift; sourceTree = "<group>"; };
+		F6172F2CAE65C529306C1DE0 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		F6A9FEEEA84618E15C7C1C0F /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+		F7343E1733E7392708E491DE /* SonyWireTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyWireTests.swift; sourceTree = "<group>"; };
+		F82958316C4442A3AC5FFABA /* UniversalHandoffTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalHandoffTests.swift; sourceTree = "<group>"; };
+		F8C3F1404265937F4A5F4E47 /* MacHandoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacHandoff.swift; sourceTree = "<group>"; };
+		FA5186D43C77091E92A92497 /* BLEDeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEDeviceInfo.swift; sourceTree = "<group>"; };
+		FC2BB9B15684BE7F8C7D242A /* SonySlotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonySlotTests.swift; sourceTree = "<group>"; };
+		FD11981CC8A7D8E4E24DB080 /* OutputVolume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputVolume.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2E4D3AEBB293822B5EB7C88B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B01E48162BAA186CD8E203C7 /* HeadphoneCapabilities.swift */,
+				E08CCA6CC092000EF7EE9BF0 /* Intents.swift */,
+				E8773FF2830B6E0B5CA01013 /* SharedState.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		3711954B9EB2D36DA3E02F5D /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				C55B5FAE3CA5D53D3B0AFDE2 /* HeadphoneWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		602242228EB1B1D72B2547E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6F989E7D1A529138D02C9D76 /* HeadphoneControl.app */,
+				2A6A83CE86D8DD84E7825BB6 /* HeadphoneControlTests.xctest */,
+				151851F614B6FDCF08F5516E /* HeadphoneWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		975078255383FE5058B0FB76 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				01D177C3D40642988E703E79 /* AccessibilityTests.swift */,
+				5C5F1FE73B24C25DEA389AEB /* AutomationTests.swift */,
+				0C6D5505A48BFE764FE980AD /* BackgroundConnectTests.swift */,
+				2D3C4651920F0DE892884B70 /* BatteryChartTests.swift */,
+				0673CA6476449BA4DB974876 /* BatteryHistoryTests.swift */,
+				EA81307564DB166877BE9120 /* BLEDeviceInfoTests.swift */,
+				8B7E4972BE7F6923EE90733C /* BluetoothObserverTests.swift */,
+				1056CFA0ED2E3D4018FEA9DC /* BoseAdapterTests.swift */,
+				91883A315AFE8EA2B3097A8B /* BrandScreenTests.swift */,
+				730737A63B06B48971845E45 /* BrandStepsTests.swift */,
+				BB0878E318C100B1245FE25D /* BrandTests.swift */,
+				4ABE9E94BC67B691CF6278FD /* CapturedAdapterTests.swift */,
+				1CFC9B3DB2E2FF31BA4FE663 /* CommandTimingTests.swift */,
+				8BE426B7126B1256EA800438 /* DeviceReportTests.swift */,
+				833FC3737CA75EC4EC9694C6 /* DiagnosticsTests.swift */,
+				5B95C02255487E92E87CE528 /* FastPairAdapterTests.swift */,
+				EE989ACC57A7F96348D3860F /* GenericAdapterTests.swift */,
+				DBC1D97853EA17919E484E12 /* HotKeyAndReviewTests.swift */,
+				360A21F66D06CB01C710CB77 /* HuaweiAdapterTests.swift */,
+				36A22D61DC4136CA70C32AF4 /* JBLAdapterTests.swift */,
+				0BE994B2E9286753232F0BCC /* LocalizationFallbackTests.swift */,
+				8488E177143218C4A76D0849 /* MacHandoffTests.swift */,
+				51E2297B3ED69E2FBE2DA698 /* MigrationTests.swift */,
+				E5C94EC3F8E1041878D04F47 /* NewBrandAdapterTests.swift */,
+				AE1EF2AEED09B998BBFA4A49 /* OutputVolumeTests.swift */,
+				B097B17426D30A974907F810 /* ReconnectOrderTests.swift */,
+				BC1264E3335C362FF37660DB /* RowLayoutTests.swift */,
+				43AA68FA4E6C9F2A7B24FB5D /* SamsungAdapterTests.swift */,
+				BE13E64D1BD0AD420BDB1851 /* SennheiserAdapterTests.swift */,
+				A831179817E1416EE8EB0993 /* SonyCommandLaneTests.swift */,
+				22078FA4E8FEF33A61F6164D /* SonyFeatureTests.swift */,
+				D2466F76FECDB87FAF950151 /* SonyHandshakeTests.swift */,
+				19D6EACA57E02819CDBBDC1E /* SonySessionSupport.swift */,
+				94FA49231F6E37236455FBC1 /* SonySessionTests.swift */,
+				FC2BB9B15684BE7F8C7D242A /* SonySlotTests.swift */,
+				F7343E1733E7392708E491DE /* SonyWireTests.swift */,
+				C28DBDBC136C15A6C65248D3 /* StatsTests.swift */,
+				B7F9AC5385F961FA6301C6B2 /* TechnicsAdapterTests.swift */,
+				F82958316C4442A3AC5FFABA /* UniversalHandoffTests.swift */,
+				4D361E9CD0B8B9BF72ACA1A6 /* WidgetSnapshotTests.swift */,
+				E7C8C8B06DF4F9AB80F695A6 /* WindowBehaviorTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		B9C2DA83D61EDC314C6A69E5 = {
+			isa = PBXGroup;
+			children = (
+				99552CE888677EA3C6457693 /* Configuration.storekit */,
+				D77F9CFE3330D30BFB027B7A /* Resources */,
+				2E4D3AEBB293822B5EB7C88B /* Shared */,
+				E80B968832F809D134F3AB5E /* Sources */,
+				975078255383FE5058B0FB76 /* Tests */,
+				3711954B9EB2D36DA3E02F5D /* Widgets */,
+				602242228EB1B1D72B2547E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D77F9CFE3330D30BFB027B7A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5D073F50FF168E510D0F0461 /* Assets.xcassets */,
+				948A3625DF7235A2939C0CA5 /* PrivacyInfo.xcprivacy */,
+				21534373600CDE0C06A04968 /* ThirdPartyNotices.txt */,
+				2B24ADB7DFDA5CC8B20CD9BA /* AppShortcuts.strings */,
+				BF066916E6541483548D4CE0 /* BrandSteps.strings */,
+				7DA18FAFBB83AB66773DA6A5 /* InfoPlist.strings */,
+				E554B3BFB2B181B6935A053C /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E80B968832F809D134F3AB5E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7AEF919AA18FCDB7E49F6D9A /* App.swift */,
+				7C2BD1D43038971E1A8B4155 /* AutoConnectJobs.swift */,
+				FA5186D43C77091E92A92497 /* BLEDeviceInfo.swift */,
+				0F1C9C152219334F6F173323 /* BoseAdapter.swift */,
+				43734F0053D9BCBE6E549015 /* BoseQC35Adapter.swift */,
+				336D1857B6B810FAB6EF29D6 /* BrandCatalog.swift */,
+				1E3A3D0DEB248CC6806C69FB /* BrandData.generated.swift */,
+				C988CE9510FBD2D788A9174D /* BrandPresentation.swift */,
+				7115F5EEDB0687B1E57CDF6B /* BrandSession.swift */,
+				ACDF30595AE3F5E2ACC26A7E /* BrandSnapshots.swift */,
+				F0226073358B92405EBF6D8F /* BrandViews.swift */,
+				30672E786CC4477596C88BCE /* BuildChannel.swift */,
+				84FB193526F16CB98FAD445C /* CapturedAdapters.swift */,
+				BE864B1C1177A762F07A1F63 /* DemoTour.swift */,
+				CDC869964CAEA17E300367CD /* DeviceSettings.swift */,
+				F04DF4BD1AEE1E307024EF06 /* Diagnostics.swift */,
+				6FEE60087ABAE589E003FD20 /* DiagnosticsViews.swift */,
+				97022A6C5686C9E79A1FF0FD /* ExperimentalAdapters.swift */,
+				BFD0C470ACA3E81776D07E29 /* Extras.swift */,
+				5F657C21CB1D1369CABF9EB0 /* FastPairAdapter.swift */,
+				812A9D90D5FB177F9B216BF1 /* FeatureViews.swift */,
+				E4E8AE72DEEF826FC2A23C24 /* GenericBluetoothAdapter.swift */,
+				627EC583D57FFB12062546F3 /* HardwareSelfTest.swift */,
+				8966A5970CE353AD35CD3237 /* HeadphoneAdapter.swift */,
+				99194CE64EEA10C91DE54F8E /* HeadphoneController.swift */,
+				CDEF9988AFAA1E4C94C3C0ED /* HuaweiAdapter.swift */,
+				669D5823CA6EB77287ADD86F /* JBLAdapter.swift */,
+				964FEA4FA27F075E9DE880F4 /* JBLTuneAdapter.swift */,
+				AEB1259206ADDD968FFDBA80 /* LEBrandAdapter.swift */,
+				C9A44CC98AB8567E85F12C98 /* ListeningSettings.swift */,
+				F8C3F1404265937F4A5F4E47 /* MacHandoff.swift */,
+				38073EAA6387AD2F0A89FF54 /* MainWindow.swift */,
+				FD11981CC8A7D8E4E24DB080 /* OutputVolume.swift */,
+				B6CE4509157A863FCF78DD51 /* Profiles.swift */,
+				B8F4713D374A6A9855812A4D /* QCYAdapter.swift */,
+				259AD23E009BB6ACD767229C /* RealmeAdapter.swift */,
+				2D6B7A4FD357BDC2EF29DF8B /* ReviewPrompt.swift */,
+				2760858E76D9630E98DAA37A /* RFCOMMLink.swift */,
+				3E09445E8BD14633413A70B7 /* RowLayout.swift */,
+				1003629C8A2A757E2D92ACAB /* SamsungAdapter.swift */,
+				75528E23FB1D3788A32D9A24 /* SennheiserAdapter.swift */,
+				EE42FE76D6AF5F002D5A5E0E /* SonyCommandLane.swift */,
+				F22E726BD7957DA2DA270C61 /* SonyFeatures.swift */,
+				7AF1D4B49DEA04870B9F1790 /* SonyHeadsetAdapter.swift */,
+				E0E0667E5294D76D6AEEE80E /* SonyModel.swift */,
+				ADE3E93BC1487FCE2A93B4E0 /* SonyWire.swift */,
+				7823CE06C0103F40EBA8D633 /* Stats.swift */,
+				51E92DA7804140E3BD7402C0 /* TechnicsAdapter.swift */,
+				61C8A8093FBA83EA01E53FCD /* TipJar.swift */,
+				D0B2955BF2019350C8AC748C /* UniversalHandoff.swift */,
+				797FCA4D724B357DAD6A3F4D /* Views.swift */,
+				8297578F054B471EE1316633 /* WidgetBridge.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1C659463CFD539DB21B2809B /* HeadphoneControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64D70DD8E1CE137E912E2C59 /* Build configuration list for PBXNativeTarget "HeadphoneControl" */;
+			buildPhases = (
+				B54E0DF6CA1F310DC3F5B91B /* Sources */,
+				07F6404DE2696219713E6B0F /* Resources */,
+				9872A72C48580D29EF558289 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				029D71D49B1498B13B2A8EC9 /* PBXTargetDependency */,
+			);
+			name = HeadphoneControl;
+			packageProductDependencies = (
+			);
+			productName = HeadphoneControl;
+			productReference = 6F989E7D1A529138D02C9D76 /* HeadphoneControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+		34915C657857390F52DB439D /* HeadphoneControlTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9492452672C51A2C061A1151 /* Build configuration list for PBXNativeTarget "HeadphoneControlTests" */;
+			buildPhases = (
+				9C23BC276AACEA1FC2874501 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeadphoneControlTests;
+			packageProductDependencies = (
+			);
+			productName = HeadphoneControlTests;
+			productReference = 2A6A83CE86D8DD84E7825BB6 /* HeadphoneControlTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		997A0D14485219DBCA7C7C30 /* HeadphoneWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110E1348C79C70162FA409D6 /* Build configuration list for PBXNativeTarget "HeadphoneWidgets" */;
+			buildPhases = (
+				8E3DB1B668EB103C863A8315 /* Sources */,
+				57549E09E3DEABCA0F204011 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeadphoneWidgets;
+			packageProductDependencies = (
+			);
+			productName = HeadphoneWidgets;
+			productReference = 151851F614B6FDCF08F5516E /* HeadphoneWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FBF291AC13B882B0E19159EC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1C659463CFD539DB21B2809B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					34915C657857390F52DB439D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					997A0D14485219DBCA7C7C30 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9586A9AA64FCA2E376919C90 /* Build configuration list for PBXProject "HeadphoneControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+				es,
+				fr,
+				it,
+				ja,
+				tr,
+				"zh-Hans",
+			);
+			mainGroup = B9C2DA83D61EDC314C6A69E5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 602242228EB1B1D72B2547E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1C659463CFD539DB21B2809B /* HeadphoneControl */,
+				997A0D14485219DBCA7C7C30 /* HeadphoneWidgets */,
+				34915C657857390F52DB439D /* HeadphoneControlTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		07F6404DE2696219713E6B0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A5886479AC9FFB1E838BDA6 /* AppShortcuts.strings in Resources */,
+				3B1EEC38D5C20A5560CA70F5 /* Assets.xcassets in Resources */,
+				4C113620DDD607E5876D3C80 /* BrandSteps.strings in Resources */,
+				E14E65F8FD022F32985B1810 /* InfoPlist.strings in Resources */,
+				55FD61A11143C4EC035C1176 /* Localizable.strings in Resources */,
+				6096FFF66E834E59FF4DF855 /* PrivacyInfo.xcprivacy in Resources */,
+				66D4CB462741EFF802E63C8D /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57549E09E3DEABCA0F204011 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6569C9E93EEBFD7091A80C9D /* AppShortcuts.strings in Resources */,
+				B6299A0FC173309DD88C5FE6 /* InfoPlist.strings in Resources */,
+				D5DA056684EF9D9946D18007 /* Localizable.strings in Resources */,
+				1138FCC8F036327CEEEE4997 /* PrivacyInfo.xcprivacy in Resources */,
+				D4419072B9B864926979534D /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8E3DB1B668EB103C863A8315 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E414844DF48E44291A87142 /* HeadphoneCapabilities.swift in Sources */,
+				B8331BF3D339371EE65C91C5 /* HeadphoneWidgets.swift in Sources */,
+				5B2044AB8EC64CDD58E6CB77 /* Intents.swift in Sources */,
+				C1E94472E02D3FEC282E8128 /* SharedState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C23BC276AACEA1FC2874501 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C1CC43990DF0AB3867BF301 /* AccessibilityTests.swift in Sources */,
+				5066CE132DFEE6739262AB08 /* AutoConnectJobs.swift in Sources */,
+				0716866BB50DB87F729FA079 /* AutomationTests.swift in Sources */,
+				9068080E7454B52CE7C62A6D /* BLEDeviceInfo.swift in Sources */,
+				A37D5567A30FAF4917FD02D4 /* BLEDeviceInfoTests.swift in Sources */,
+				DC65CD3342D37F7B861F6093 /* BackgroundConnectTests.swift in Sources */,
+				333793A5AAFEB7F5C6FDF6BC /* BatteryChartTests.swift in Sources */,
+				63110EB1A4296E06C5010F87 /* BatteryHistoryTests.swift in Sources */,
+				0606BDB61E9163DD2758B140 /* BluetoothObserverTests.swift in Sources */,
+				910A6ACF6A8FB78EEFE281F1 /* BoseAdapter.swift in Sources */,
+				295575C7D92DB5CFE0E1448E /* BoseAdapterTests.swift in Sources */,
+				824041505C02C3012797E624 /* BoseQC35Adapter.swift in Sources */,
+				7F0833CC90BD209EE5BEDAFC /* BrandCatalog.swift in Sources */,
+				C087EE06048FE3960048F524 /* BrandData.generated.swift in Sources */,
+				7C896EF391C7F36745B45990 /* BrandPresentation.swift in Sources */,
+				A628EFD4CDF4ABD6D27B93DF /* BrandScreenTests.swift in Sources */,
+				21C9067B6059ACFD792DD140 /* BrandSession.swift in Sources */,
+				0756B6D6F34040B402FFD1C1 /* BrandSnapshots.swift in Sources */,
+				462AEF8E87BFC3AD6643CBDF /* BrandStepsTests.swift in Sources */,
+				6CCAC061BA797865ED0A8B05 /* BrandTests.swift in Sources */,
+				1B45D4FDD2A99C8A66FF3B3A /* BrandViews.swift in Sources */,
+				77CFBE49B45AAEAE7DA751B4 /* BuildChannel.swift in Sources */,
+				3C7CF6EF5D9AEBCC3609FBB5 /* CapturedAdapterTests.swift in Sources */,
+				43F648C2F86CDDD2ECC5DA5C /* CapturedAdapters.swift in Sources */,
+				69C1CCABC68D4CCFDC29F027 /* CommandTimingTests.swift in Sources */,
+				224AF73CE724124155B2C919 /* DemoTour.swift in Sources */,
+				C301ACDEBCA0DD5043769A12 /* DeviceReportTests.swift in Sources */,
+				0D9316FCA2FC99E651CEA5B7 /* DeviceSettings.swift in Sources */,
+				FEF72880C0731759229386BF /* Diagnostics.swift in Sources */,
+				0D6E2A4EC9331FD4FAD922F8 /* DiagnosticsTests.swift in Sources */,
+				6BF78518B063DBD23DF43300 /* DiagnosticsViews.swift in Sources */,
+				4F83DAD39F901C543AE3DE87 /* ExperimentalAdapters.swift in Sources */,
+				5E18A913FF5A15EA063B459F /* Extras.swift in Sources */,
+				580966739D41C1C8A87ECFD9 /* FastPairAdapter.swift in Sources */,
+				63C19C3EBF3C5CF6E740AF62 /* FastPairAdapterTests.swift in Sources */,
+				4D4D85D925A48E42FCF706D4 /* FeatureViews.swift in Sources */,
+				F5E3035D6A2D1825448AFDFA /* GenericAdapterTests.swift in Sources */,
+				8092E4E66A1ED5C3FED54422 /* GenericBluetoothAdapter.swift in Sources */,
+				11F1E1E285630AEFEB792D2F /* HardwareSelfTest.swift in Sources */,
+				A0C754CD1A6B7D3965C7F440 /* HeadphoneAdapter.swift in Sources */,
+				F2DC0ED78F89113C44CD38AA /* HeadphoneCapabilities.swift in Sources */,
+				E5382078E08DB3AB989F4812 /* HeadphoneController.swift in Sources */,
+				2A85A9359FA09170AFFCF9D8 /* HotKeyAndReviewTests.swift in Sources */,
+				71F7211D31D976ABEA682AE5 /* HuaweiAdapter.swift in Sources */,
+				AA72460F0C4AB114CAD1B284 /* HuaweiAdapterTests.swift in Sources */,
+				FFB81A337B70B5DB1C243DA5 /* Intents.swift in Sources */,
+				C7E185B5F4055EFBF3FEA348 /* JBLAdapter.swift in Sources */,
+				0EC550D126F051A094A0EE47 /* JBLAdapterTests.swift in Sources */,
+				4669C843C1866998E676FFFB /* JBLTuneAdapter.swift in Sources */,
+				F006265063869D6E3412DAE3 /* LEBrandAdapter.swift in Sources */,
+				9F5452BFF4D05339D62D4A54 /* ListeningSettings.swift in Sources */,
+				3A52E1298C15038D5D1A2CA0 /* LocalizationFallbackTests.swift in Sources */,
+				8CFA8ECFF1B4A45CFF524134 /* MacHandoff.swift in Sources */,
+				12784298B9BE14A9790B5EF8 /* MacHandoffTests.swift in Sources */,
+				E20E2964CC302A69E77CBC66 /* MainWindow.swift in Sources */,
+				550DB65BE1E122C3F35CDEEE /* MigrationTests.swift in Sources */,
+				843CCBF3DAE1067C3C448FCC /* NewBrandAdapterTests.swift in Sources */,
+				13C57A36CF50C93F9A93E63F /* OutputVolume.swift in Sources */,
+				9A44E317903D1FC25AF858A7 /* OutputVolumeTests.swift in Sources */,
+				90D888C0A2145C667F941DEE /* Profiles.swift in Sources */,
+				4AFABE3ED6259A0B295E64A7 /* QCYAdapter.swift in Sources */,
+				C457EDC870BEE6363F25E6EE /* RFCOMMLink.swift in Sources */,
+				F60FC0B409F855CDE38B45AB /* RealmeAdapter.swift in Sources */,
+				DEBAF7A7EFB5684E94ED2E6B /* ReconnectOrderTests.swift in Sources */,
+				6AAB5F99B871B134078DB83D /* ReviewPrompt.swift in Sources */,
+				533078C6B972943473ED8A38 /* RowLayout.swift in Sources */,
+				0BD59B066670D295BF9CFE53 /* RowLayoutTests.swift in Sources */,
+				82C43B5FAE4D0FFF11CA9AD3 /* SamsungAdapter.swift in Sources */,
+				5C9F30F626C0F8D5582E086C /* SamsungAdapterTests.swift in Sources */,
+				A99159A2AACEEF2A7C71E7BD /* SennheiserAdapter.swift in Sources */,
+				C46D98E8A544A047306C754F /* SennheiserAdapterTests.swift in Sources */,
+				0747976689CA04D67A30AB88 /* SharedState.swift in Sources */,
+				24ACA48798D84137F350EF8B /* SonyCommandLane.swift in Sources */,
+				A60DF49225053459E8D14459 /* SonyCommandLaneTests.swift in Sources */,
+				C201BE464CA1B9CC4F0AFEED /* SonyFeatureTests.swift in Sources */,
+				8B0FF65EB882115A169C0540 /* SonyFeatures.swift in Sources */,
+				C02FD6084C72A288650077F4 /* SonyHandshakeTests.swift in Sources */,
+				83B00CFD530C7278C4982D59 /* SonyHeadsetAdapter.swift in Sources */,
+				9E98536BD5F74AF5915B0467 /* SonyModel.swift in Sources */,
+				2E6B927800E6E0D50930FFAE /* SonySessionSupport.swift in Sources */,
+				3D26BDB84A468EF4847B1F14 /* SonySessionTests.swift in Sources */,
+				BCACAD3102933C2B60A95BCD /* SonySlotTests.swift in Sources */,
+				16B087BFCCB1900E174AF4CB /* SonyWire.swift in Sources */,
+				7073DBDD856A11DB8B2D38B8 /* SonyWireTests.swift in Sources */,
+				A6373180C54EEED91E690EC0 /* Stats.swift in Sources */,
+				43D68C0AAD1805B3C74F645B /* StatsTests.swift in Sources */,
+				53B6D7A25FCDDFAB4CA634FC /* TechnicsAdapter.swift in Sources */,
+				DECCA4668CF466B0B1386EF5 /* TechnicsAdapterTests.swift in Sources */,
+				354AF204FCDF2A358F640846 /* TipJar.swift in Sources */,
+				76129D1580BC31A134611905 /* UniversalHandoff.swift in Sources */,
+				96AA1CFA01CDDF9F1A82A24F /* UniversalHandoffTests.swift in Sources */,
+				BAB0925954BF2AB58AC02D2E /* Views.swift in Sources */,
+				049210F032535E7D44E214A1 /* WidgetBridge.swift in Sources */,
+				E888D49FB37844B67E213EF7 /* WidgetSnapshotTests.swift in Sources */,
+				C0BB32296F355FA42149B5F3 /* WindowBehaviorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B54E0DF6CA1F310DC3F5B91B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7F3E20AC8F1F2D539455726 /* App.swift in Sources */,
+				2A9C31B47B8FC9803AE19C00 /* AutoConnectJobs.swift in Sources */,
+				9B77A4AE3D4D92DD64566AA8 /* BLEDeviceInfo.swift in Sources */,
+				8E02D2E3AD46CB64172CC75D /* BoseAdapter.swift in Sources */,
+				DE1B902AEAD09E04C0D08514 /* BoseQC35Adapter.swift in Sources */,
+				3BF0763817BB278BBF6349FA /* BrandCatalog.swift in Sources */,
+				9B999AC64DB3552003D063B8 /* BrandData.generated.swift in Sources */,
+				7D3BA01CCDBC33ADF9F3C8D5 /* BrandPresentation.swift in Sources */,
+				6E0681E35BBF1FA44197C0EF /* BrandSession.swift in Sources */,
+				E6EFE93191A8015F037A2E00 /* BrandSnapshots.swift in Sources */,
+				56D511B3C093392E5BC1EC86 /* BrandViews.swift in Sources */,
+				B8E3AAA8EFC35AE629617B5A /* BuildChannel.swift in Sources */,
+				68AE91C1CA37F9D7D0646290 /* CapturedAdapters.swift in Sources */,
+				3C9BC8FD2F7C494E8857D3AC /* DemoTour.swift in Sources */,
+				2BE9F7C42BF8A58AC2B389E1 /* DeviceSettings.swift in Sources */,
+				1EE33B2123BE05E40B692664 /* Diagnostics.swift in Sources */,
+				500A1436F4E27CBFBDB17CFE /* DiagnosticsViews.swift in Sources */,
+				8E36D5A8FA738E3E4C830BB5 /* ExperimentalAdapters.swift in Sources */,
+				4482477CA452A1D8BA65C807 /* Extras.swift in Sources */,
+				A4BDBE2F68AE59C33DBEDF07 /* FastPairAdapter.swift in Sources */,
+				56A4072E9116C1B33835D918 /* FeatureViews.swift in Sources */,
+				7942B0E0D13600DB6AADB219 /* GenericBluetoothAdapter.swift in Sources */,
+				EC482180A7E93D9E751CA935 /* HardwareSelfTest.swift in Sources */,
+				DAB0177D3F96F6E29008617A /* HeadphoneAdapter.swift in Sources */,
+				3FDC564940C2CFEFC26C7466 /* HeadphoneCapabilities.swift in Sources */,
+				E721A0787939B14B4E4425E1 /* HeadphoneController.swift in Sources */,
+				10869A811CEC408C8528B101 /* HuaweiAdapter.swift in Sources */,
+				E728C497D6C3630D61911A99 /* Intents.swift in Sources */,
+				93BF787A64DC09D83FDFF28B /* JBLAdapter.swift in Sources */,
+				7F232AB6BCDABD94BA3FC8A6 /* JBLTuneAdapter.swift in Sources */,
+				2CD7CC4B0DC6B7F63FE1F061 /* LEBrandAdapter.swift in Sources */,
+				F33951BE7CCEFF6B5AF17C91 /* ListeningSettings.swift in Sources */,
+				D104B851A7FAA5B00D527505 /* MacHandoff.swift in Sources */,
+				4E085C5F9A8E10C4B3EE21C4 /* MainWindow.swift in Sources */,
+				41880DC2B1181436222FC34C /* OutputVolume.swift in Sources */,
+				0942A140057BF471AF514FF4 /* Profiles.swift in Sources */,
+				29712F471F9FFEA24DEA641D /* QCYAdapter.swift in Sources */,
+				1A25B55B58CE8911A406AD0B /* RFCOMMLink.swift in Sources */,
+				C7D2A23E2BBE01DB699133DD /* RealmeAdapter.swift in Sources */,
+				C70A949856AEE0A722BC98B8 /* ReviewPrompt.swift in Sources */,
+				8BEA0E86FFB73AD11F8257A1 /* RowLayout.swift in Sources */,
+				4D300881C5116526DCB8D4AD /* SamsungAdapter.swift in Sources */,
+				A96D13FBA496FBE93ACC109C /* SennheiserAdapter.swift in Sources */,
+				6BC7572E5540302BE98203E8 /* SharedState.swift in Sources */,
+				D61502F74BD3EBEC944D6953 /* SonyCommandLane.swift in Sources */,
+				7094BA9B159DE2D34E5C409A /* SonyFeatures.swift in Sources */,
+				AC59CA3C923FD974A61BC8ED /* SonyHeadsetAdapter.swift in Sources */,
+				F9A2917451F5A9D64D4B2105 /* SonyModel.swift in Sources */,
+				FF4C25D1BEDF275E02A7903D /* SonyWire.swift in Sources */,
+				D4AA7E41F642CA7A4DC8A5B7 /* Stats.swift in Sources */,
+				012436E1B3DA97C508B2DC8A /* TechnicsAdapter.swift in Sources */,
+				F0241067A3D3F647CFD8728E /* TipJar.swift in Sources */,
+				E232E2003EAFF5271A588DEB /* UniversalHandoff.swift in Sources */,
+				A8A023082EFF7B2E81DCCF75 /* Views.swift in Sources */,
+				CB6C269A5F447D58D3AAC448 /* WidgetBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		029D71D49B1498B13B2A8EC9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 997A0D14485219DBCA7C7C30 /* HeadphoneWidgets */;
+			targetProxy = 2AA1E3A08ABA4B02AC97CA00 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		2B24ADB7DFDA5CC8B20CD9BA /* AppShortcuts.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1D7F2ABABF2FAB1D7563536D /* de */,
+				0918FB1C6D860EACAC7D62D6 /* en */,
+				A5363F34ECA39C0DD917E41F /* es */,
+				AFA04682C41DF690C0B0B3A6 /* fr */,
+				2E97AD4C33BB17609722DA10 /* it */,
+				56922B3EA0B33023C7FF2428 /* ja */,
+				F6A9FEEEA84618E15C7C1C0F /* tr */,
+				3B4C406C1CE95ABA20AE7A72 /* zh-Hans */,
+			);
+			name = AppShortcuts.strings;
+			sourceTree = "<group>";
+		};
+		7DA18FAFBB83AB66773DA6A5 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2FF60949CB631EF481A287AE /* de */,
+				62F002D4825FBA901535D5B3 /* en */,
+				075C82F386EFB4BCFAFAF94B /* es */,
+				7F05FC37965F5DEC55098635 /* fr */,
+				20FA51E240A965D608F03769 /* it */,
+				9BCF58666DF848B0867BD941 /* ja */,
+				656488912AC111B6BEF7C39F /* tr */,
+				F6172F2CAE65C529306C1DE0 /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		BF066916E6541483548D4CE0 /* BrandSteps.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				73CEA0B941AFB94DAD2D0E7D /* de */,
+				5D4F30434A96268B1205573B /* en */,
+				41BE6162E6BCF30B36F1FB22 /* es */,
+				152513E1E632AB50A11EC6F4 /* fr */,
+				3F03A951791EA33C5FC79E48 /* it */,
+				40FEE61F67A4FA2F72F32337 /* ja */,
+				790B6D48CCBB8349D7914B96 /* zh-Hans */,
+			);
+			name = BrandSteps.strings;
+			sourceTree = "<group>";
+		};
+		E554B3BFB2B181B6935A053C /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				15CF0382D1250ECFE68348E1 /* de */,
+				5351328D8D0D0DBD8A3A77EA /* en */,
+				D17359220F2FA54C524F3B67 /* es */,
+				5297E46BF94A46054BC85BCD /* fr */,
+				6A6806F6C798ADBF71D06C91 /* it */,
+				AB2CAA8CD5D38FC2177D929E /* ja */,
+				3A0177755463D9D9F0F8C123 /* tr */,
+				83544C3E5F36979A52DD041A /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0F382E7E90CE110D20E347FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ruzgar.kulaklikkontrol.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		434738AC88978796FB74AD74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeadphoneControl.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ruzgar.kulaklikkontrol;
+				PRODUCT_NAME = HeadphoneControl;
+				SDKROOT = macosx;
+				WRAPPER_NAME = "Headphone Dial.app";
+			};
+			name = Release;
+		};
+		473ACE7B247E6918FCAD4320 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_GROUP = "$(TeamIdentifierPrefix)com.ruzgar.kulaklikkontrol";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 44;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.8;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7BA711DB81026750ECBD276B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/Widgets.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ruzgar.kulaklikkontrol.widgets;
+				PRODUCT_NAME = HeadphoneWidgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+			};
+			name = Debug;
+		};
+		8E86C53DC9D75FD797878AB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/Widgets.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ruzgar.kulaklikkontrol.widgets;
+				PRODUCT_NAME = HeadphoneWidgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+			};
+			name = Release;
+		};
+		A6243E9573B1AE215B3BF2F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ruzgar.kulaklikkontrol.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		AEF73A114C8D078A3943AC3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeadphoneControl.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ruzgar.kulaklikkontrol;
+				PRODUCT_NAME = HeadphoneControl;
+				SDKROOT = macosx;
+				WRAPPER_NAME = "Headphone Dial.app";
+			};
+			name = Debug;
+		};
+		FFB038E70726EBC5C054627B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_GROUP = "$(TeamIdentifierPrefix)com.ruzgar.kulaklikkontrol";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 44;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.8;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		110E1348C79C70162FA409D6 /* Build configuration list for PBXNativeTarget "HeadphoneWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BA711DB81026750ECBD276B /* Debug */,
+				8E86C53DC9D75FD797878AB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		64D70DD8E1CE137E912E2C59 /* Build configuration list for PBXNativeTarget "HeadphoneControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEF73A114C8D078A3943AC3D /* Debug */,
+				434738AC88978796FB74AD74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9492452672C51A2C061A1151 /* Build configuration list for PBXNativeTarget "HeadphoneControlTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F382E7E90CE110D20E347FF /* Debug */,
+				A6243E9573B1AE215B3BF2F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9586A9AA64FCA2E376919C90 /* Build configuration list for PBXProject "HeadphoneControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FFB038E70726EBC5C054627B /* Debug */,
+				473ACE7B247E6918FCAD4320 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FBF291AC13B882B0E19159EC /* Project object */;
+}

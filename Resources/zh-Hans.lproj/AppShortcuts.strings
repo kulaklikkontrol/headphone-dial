@@ -1,0 +1,9 @@
+"${applicationName} ile gürültü modunu değiştir" = "在${applicationName}中切换降噪模式";
+"${applicationName} modu değiştir" = "${applicationName}切换模式";
+"${applicationName} ile ${mode} moduna geç" = "将${applicationName}切换到${mode}";
+"${applicationName} ${mode}" = "${applicationName} ${mode}";
+"${applicationName} pil durumu" = "${applicationName} 电量";
+"${applicationName} ile kulaklık pilini söyle" = "用${applicationName}查看耳机电量";
+"${applicationName} ile ${profile} profilini uygula" = "在${applicationName}中应用${profile}";
+"${applicationName} ${profile}" = "${applicationName} ${profile}";
+"${applicationName} ile sesi Mac'e al" = "用${applicationName}在 Mac 上播放";

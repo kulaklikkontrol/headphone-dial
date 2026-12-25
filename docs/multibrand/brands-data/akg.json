@@ -1,0 +1,263 @@
+{
+  "id": "akg",
+  "displayName": "AKG",
+  "accentHex": "#18B0B0",
+  "bluetoothCompanyIDs": [
+    "0x0057"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "akg"
+  ],
+  "companionApp": {
+    "name": "AKG Headphones",
+    "ios": "https://apps.apple.com/us/app/akg-headphones/id1190188297",
+    "android": "https://play.google.com/store/apps/details?id=com.harman.akgn20lt",
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "ANC",
+      "tr": "ANC",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Ambient Aware",
+      "tr": "Ortam Farkındalığı",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "True Adaptive Noise Cancelling",
+      "tr": "Gerçek Uyarlanabilir Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "extra": [
+      {
+        "en": "TalkThru",
+        "tr": "TalkThru",
+        "note": "Lowers music and lets you talk to people nearby without removing the headphones; Turkish QSGs (N9 Hybrid, N400) keep the English name 'TalkThru'."
+      },
+      {
+        "en": "SilentNow",
+        "tr": "Sessiz",
+        "note": "ANC without Bluetooth/music (N9 Hybrid, N5 Hybrid QSG); Turkish N9 Hybrid QSG renders it as 'SESSİZ' / 'Sessiz AÇIK/KAPALI'. Not a listening mode for the app to switch; informational."
+      }
+    ],
+    "off": {
+      "en": "ANC OFF",
+      "tr": "ANC KAPALI"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public, freely licensed headphone control protocol spec found on akg.com; control is via the proprietary AKG Headphones app (Harman). N9 Hybrid and N5 Hybrid support Google Fast Pair and Microsoft Swift Pair per official spec sheets."
+  },
+  "pairingMode": {
+    "en": "Over-ear models: slide the power switch on the right earcup down and hold it until the headphones enter pairing mode (about 10 s on N9 Hybrid); earbuds: hold the touch panel (see model steps).",
+    "tr": "Kulak üstü modeller: sağ kulaklıktaki güç anahtarını aşağı kaydırıp eşleştirme moduna girene kadar tutun (N9 Hybrid'de yaklaşık 10 sn); kulak içi modeller: dokunmatik paneli basılı tutun (model adımlarına bakın).",
+    "source": "https://support.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73427795/pdfs/AKG_N9_Hybrid_QSG_Multilingual.pdf"
+  },
+  "multipointHowTo": {
+    "en": "Pair the first device, slide the power switch down again to make the headphones discoverable, then pair the second device (maximum 2 devices).",
+    "tr": "İlk cihazı eşleştirin, kulaklığı yeniden görünür yapmak için güç anahtarını tekrar aşağı kaydırın, ardından ikinci cihazı eşleştirin (en fazla 2 cihaz).",
+    "source": "https://support.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73427795/pdfs/AKG_N9_Hybrid_QSG_Multilingual.pdf"
+  },
+  "models": [
+    {
+      "id": "akg-n9-hybrid",
+      "name": "N9 Hybrid",
+      "btNamePatterns": [
+        "akg n9 hybrid"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 55,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the ANC button on the left earcup once to toggle ANC and Ambient Aware; tap it twice for TalkThru.",
+          "tr": "ANC ile Ambient Aware (Ortam Farkındalığı) arasında geçiş için sol kulaklıktaki ANC düğmesine bir kez, TalkThru için iki kez dokunun."
+        },
+        "pairing": {
+          "en": "Slide the power switch on the right earcup down and hold it for 10 seconds to start manual pairing.",
+          "tr": "Manuel eşleştirmeyi başlatmak için sağ kulaklıktaki güç anahtarını aşağı kaydırıp 10 saniye tutun."
+        },
+        "multipoint": {
+          "en": "After pairing the first device, slide the power switch down again and pair a second device from its Bluetooth menu (maximum 2).",
+          "tr": "İlk cihazı eşleştirdikten sonra güç anahtarını tekrar aşağı kaydırın ve ikinci cihazı Bluetooth menüsünden eşleştirin (en fazla 2)."
+        }
+      },
+      "sources": [
+        "https://support.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73427795/pdfs/AKG_N9_Hybrid_QSG_Multilingual.pdf",
+        "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw780c6b41/pdfs/AKG-N9-HYBRID_%20Specsheet_EN.pdf",
+        "https://www.akg.com/headphones/over-ear-and-on-ear/AKG-N9-HYBRID.html"
+      ]
+    },
+    {
+      "id": "akg-n5-hybrid",
+      "name": "N5 Hybrid",
+      "btNamePatterns": [
+        "akg n5 hybrid"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 40,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left earbud once to toggle ANC and Ambient Aware; triple-tap it for TalkThru.",
+          "tr": "ANC ile Ambient Aware (Ortam Farkındalığı) arasında geçiş için sol kulaklığa bir kez, TalkThru için üç kez dokunun."
+        },
+        "pairing": {
+          "en": "With the earbuds in your ears, tap either earbud once and then hold it for 5 seconds to connect a new Bluetooth device.",
+          "tr": "Kulaklıklar takılıyken yeni bir Bluetooth cihazı bağlamak için herhangi bir kulaklığa bir kez dokunup ardından 5 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw21a5fa6e/pdfs/AKG%20N5%20Hybrid_QSG_Multilingual.pdf",
+        "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1a1a77fc/pdfs/AKG_N5-HYBRID_%20Specsheet_EN.pdf",
+        "https://www.akg.com/headphones/earbuds/AKG-N5-HYBRID.html"
+      ]
+    },
+    {
+      "id": "akg-n700nc-m2",
+      "name": "N700NC M2 Wireless",
+      "btNamePatterns": [
+        "akg n700ncm2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "Samsung Scalable Codec"
+      ],
+      "wearDetection": null,
+      "batteryHours": 23,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the Ambient Aware/TalkThru button on the earcup once to turn it on or off; choose Ambient Aware or TalkThru in the AKG Headphones app.",
+          "tr": "Ambient Aware (Ortam Farkındalığı)/TalkThru düğmesine bir kez basarak açıp kapatın; Ambient Aware veya TalkThru seçimini AKG Headphones uygulamasından yapın."
+        },
+        "pairing": {
+          "en": "Slide the power switch down and hold until the LED flashes, then select \"AKG N700NCM2\" in your device's Bluetooth menu.",
+          "tr": "LED yanıp sönene kadar güç anahtarını aşağı kaydırıp tutun, ardından cihazınızın Bluetooth menüsünde \"AKG N700NCM2\" öğesini seçin."
+        },
+        "multipoint": {
+          "en": "After pairing the first device, slide the power switch down again and pair the second device.",
+          "tr": "İlk cihazı eşleştirdikten sonra güç anahtarını tekrar aşağı kaydırın ve ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://jp.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw54870e45/pdfs/AKG_N700NC%20M2_WIRELESS_QSG_Multilingual.pdf",
+        "https://au.akg.com/wireless-headphones/N700NCM2+Wireless.html",
+        "https://www.akg.com/grads-sale/grads-sale-5/N700NCM2+Wireless.html"
+      ]
+    },
+    {
+      "id": "akg-n400nc-tws",
+      "name": "N400NC TWS",
+      "btNamePatterns": [
+        "akg n400nc tws",
+        "akg n400"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:TalkThru",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5,
+      "caseHours": 12,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Swipe on the left earbud to switch between ANC and TalkThru/Ambient Aware (advanced swipe controls must be enabled in the AKG Headphones app).",
+          "tr": "ANC ile TalkThru/Ortam Farkındalığı arasında geçiş için sol kulaklıkta kaydırın (gelişmiş kaydırma kontrollerini AKG Headphones uygulamasında etkinleştirin)."
+        },
+        "pairing": {
+          "en": "Earbuds enter pairing automatically when first powered on; for manual pairing, tap the right earbud once and then hold for 5 seconds.",
+          "tr": "Kulaklıklar ilk açılışta eşleştirmeyi otomatik başlatır; manuel eşleştirme için sağ kulaklığa bir kez dokunup 5 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw641ee84a/pdfs/AKG_N400%20TWS_Quick%20Start%20Guide_.pdf",
+        "https://support.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4c977695/pdfs/AKG_N400NC_TWS_Spec_Sheet_English.pdf",
+        "https://www.akg.com/Headphones/Earbuds/AKGN400BLK.html"
+      ]
+    },
+    {
+      "id": "akg-y600nc",
+      "name": "Y600NC Wireless",
+      "btNamePatterns": [
+        "akg y600nc",
+        "akg y600nc wireless"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 25,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://support.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw679b070d/pdfs/AKG_Y600NC_Wireless_Spec_Sheet_English.pdf"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://apps.apple.com/us/app/akg-headphones/id1190188297",
+    "https://play.google.com/store/apps/details?id=com.harman.akgn20lt",
+    "https://support.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73427795/pdfs/AKG_N9_Hybrid_QSG_Multilingual.pdf",
+    "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw780c6b41/pdfs/AKG-N9-HYBRID_%20Specsheet_EN.pdf",
+    "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1a1a77fc/pdfs/AKG_N5-HYBRID_%20Specsheet_EN.pdf",
+    "https://www.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw641ee84a/pdfs/AKG_N400%20TWS_Quick%20Start%20Guide_.pdf",
+    "https://support.akg.com/us/en/howto/akg-headphones-app-software-update-release-notes-us/000044681.html"
+  ],
+  "notes": "AKG is a Harman (Samsung) brand; no AKG-specific Bluetooth SIG company ID exists, so 0x0057 'Harman International Industries, Inc.' is used (0x075A 'HARMAN CO.,LTD.' also exists but its use by AKG headphones is unconfirmed; Samsung 0x0075 not included). accentHex is the teal used in AKG's official quick-start-guide graphics (akg.com pages blocked automated fetch, so web UI color unverified). Official Turkish sections exist in the N9 Hybrid and N400 QSGs: 'Ambient Aware (Ortam Farkındalığı)', 'ANC AÇIK / KAPALI', 'TalkThru' unchanged; N700NC M2 QSG has no Turkish section. QSG button instructions are pictorial; one-sentence steps are written from the diagrams. 'adaptive' term: N9/N5 market their ANC as 'True Adaptive Noise Cancelling' (ANC automatically adapts, plus app ANC level) rather than a separate mode, so models list only 'anc'. 'off' is only confirmed for N400 (ANC ON/OFF); N9/N5/N700NC M2 off state not confirmed in official docs. Codecs: N9/N5 official docs name LDAC only; other codecs not listed, so not added. N5 caseHours=40 is ANC off (10 earbuds + 30 case); ANC-on total not published. N400 caseHours=12 is combined total (6+6, ANC off); batteryHours 5 = earbuds with ANC on. N400 marketed as 'Designed for Samsung' (Multi Device Experience); multipoint and Fast Pair not stated. Years not stated on the official pages read (N400 QSG file is dated Jan 2020). N700NC M2 pairing LED detail is from the QSG diagram (power switch slid down; LED blinking then solid)."
+}

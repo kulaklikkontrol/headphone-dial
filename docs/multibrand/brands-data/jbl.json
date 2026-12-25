@@ -1,0 +1,541 @@
+{
+  "id": "jbl",
+  "displayName": "JBL",
+  "accentHex": "#FF3300",
+  "bluetoothCompanyIDs": [
+    "0x0057",
+    "0x075A"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "jbl"
+  ],
+  "companionApp": {
+    "name": "JBL Headphones",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise Cancelling (ANC)",
+      "tr": "ANC (Aktif gürültü engelleyici)",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Ambient Aware",
+      "tr": "Ambient Aware (Ortam Farkındalığı)",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "True Adaptive Noise Cancelling",
+      "tr": "Uyarlanabilir Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "extra": [
+      {
+        "en": "TalkThru",
+        "tr": "TalkThru (Aracılığıyla konuşma)",
+        "note": "Lowers music and lets voices through for conversation; part of 'Smart Ambient' together with Ambient Aware. TR from official multilingual QSGs."
+      },
+      {
+        "en": "Smart Talk",
+        "tr": "AKILLI KONUŞMA",
+        "note": "Auto-switches to TalkThru when you speak (Tour One M2 / Tour Pro 3). TR from official QSG."
+      },
+      {
+        "en": "Silent Now",
+        "tr": "ŞİMDİ SESSİZ",
+        "note": "ANC-only mode with Bluetooth off (Tour series). TR from official QSG."
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No public, freely licensed control protocol/spec published by JBL/HARMAN; control is only via the proprietary JBL Headphones app."
+  },
+  "pairingMode": {
+    "en": "Headphones: hold the power/Bluetooth control for 2 s (or power off, then hold 5 s on some models); earbuds: open the case or hold the case button 2 s.",
+    "tr": "Kulaklık: güç/Bluetooth tuşunu 2 saniye basılı tutun (bazı modellerde kapatıp 5 saniye basılı tutun); kulak içi: kutuyu açın veya kutu düğmesine 2 saniye basın.",
+    "source": "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa4d89688/pdfs/JBL_LIVE%20770NC_QSG_Multilingual.pdf"
+  },
+  "multipointHowTo": {
+    "en": "With one device connected, put the headphones back in pairing mode (model-specific button action) and connect a second device; maximum 2 devices.",
+    "tr": "Bir cihaz bağlıyken kulaklığı tekrar eşleştirme moduna alın (modele özel tuş hareketi) ve ikinci cihazı bağlayın; en fazla 2 cihaz.",
+    "source": "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw975ff667/pdfs/JBL_Live%20Beam%203_QSG.pdf"
+  },
+  "models": [
+    {
+      "id": "jbl-tour-one-m2",
+      "name": "JBL Tour One M2",
+      "btNamePatterns": [
+        "jbl tour one m2"
+      ],
+      "form": "overEar",
+      "year": 2022,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": true,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ANC button on the left ear cup once to toggle ANC and Ambient Aware; press twice for TalkThru.",
+          "tr": "Sol kulaklıktaki ANC tuşuna bir kez basarak ANC ile Ambient Aware arasında geçin; TalkThru için iki kez basın."
+        },
+        "pairing": {
+          "en": "Slide the power switch to the bottom and hold it for 2 seconds.",
+          "tr": "Tekrar eşleştirme moduna girmek için en aşağıya kaydırınız ve 2 saniye tutunuz."
+        },
+        "multipoint": {
+          "en": "Slide the power switch to the Bluetooth position again to connect a second device (max 2).",
+          "tr": "İkinci cihazı bağlamak için güç anahtarını tekrar Bluetooth konumuna kaydırın (en fazla 2 cihaz)."
+        }
+      },
+      "sources": [
+        "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9ad3c8fe/pdfs/JBL%20Tour%20One%20M2_Specsheet_EN.pdf",
+        "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2ce42900/pdfs/JBL_TOUR%20One%20M2_QSG%20Multilingual.pdf"
+      ]
+    },
+    {
+      "id": "jbl-tour-pro-3",
+      "name": "JBL Tour Pro 3",
+      "btNamePatterns": [
+        "jbl tour pro 3"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": 32,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left earbud once to toggle ANC and Ambient Aware; tap twice for TalkThru.",
+          "tr": "ANC ile Ambient Aware arasında geçmek için sol kulaklığa bir kez dokunun; TalkThru için iki kez dokunun."
+        },
+        "pairing": {
+          "en": "Take the earbuds out of the case; to re-enter pairing, hold the case button for 2 seconds.",
+          "tr": "Kulaklıkları kutudan çıkarın; tekrar eşleştirme için kutu düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Tap once, then hold for 5 seconds on either earbud and connect the second device (max 2).",
+          "tr": "Herhangi bir kulaklığa bir kez dokunup 5 saniye basılı tutun ve ikinci cihazı bağlayın (en fazla 2 cihaz)."
+        }
+      },
+      "sources": [
+        "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7afc2a39/pdfs/LS_JBL_Tour%20Pro%203_QSG_Multilingual.pdf",
+        "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf139e58c/pdfs/JBL_Tour_Pro_3_Specsheet_ES.pdf",
+        "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw419e59d3/pdfs/JBL_Tour_Pro_3_Specsheet_DE.pdf"
+      ]
+    },
+    {
+      "id": "jbl-live-770nc",
+      "name": "JBL Live 770NC",
+      "btNamePatterns": [
+        "jbl live770nc",
+        "jbl live 770nc"
+      ],
+      "form": "overEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": true,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ANC button on the right ear cup once to toggle ANC and Ambient Aware; press twice for TalkThru.",
+          "tr": "Sağ kulaklıktaki ANC tuşuna bir kez basarak ANC ile Ambient Aware arasında geçin; TalkThru için iki kez basın."
+        },
+        "pairing": {
+          "en": "Hold the Bluetooth button for 2 seconds to enter pairing mode.",
+          "tr": "Tekrar eşleştirme moduna girmek için tuşunu 2 saniye boyunca basılı tutun."
+        },
+        "multipoint": {
+          "en": "Press the Bluetooth button once and connect the second device (max 2).",
+          "tr": "Bluetooth tuşuna bir kez basın ve ikinci cihazı bağlayın (en fazla 2 cihaz)."
+        }
+      },
+      "sources": [
+        "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw793d5eb0/pdfs/JBL%20LIVE%20770NC_Specsheet_EN.pdf",
+        "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa4d89688/pdfs/JBL_LIVE%20770NC_QSG_Multilingual.pdf"
+      ]
+    },
+    {
+      "id": "jbl-live-beam-3",
+      "name": "JBL Live Beam 3",
+      "btNamePatterns": [
+        "jbl live beam 3"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": true,
+      "batteryHours": 10,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left earbud once to toggle ANC and Ambient Aware; tap twice for TalkThru.",
+          "tr": "ANC ile Ambient Aware arasında geçmek için sol kulaklığa bir kez dokunun; TalkThru için iki kez dokunun."
+        },
+        "pairing": {
+          "en": "Open the case and take the earbuds out, then choose \"JBL Live Beam 3\" on your device.",
+          "tr": "Kutuyu açıp kulaklıkları çıkarın, ardından cihazınızda \"JBL Live Beam 3\" seçeneğini seçin."
+        },
+        "multipoint": {
+          "en": "Tap once, then hold for 5 seconds on either earbud and connect the second device (max 2).",
+          "tr": "Herhangi bir kulaklığa bir kez dokunup 5 saniye basılı tutun ve ikinci cihazı bağlayın (en fazla 2 cihaz)."
+        }
+      },
+      "sources": [
+        "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2dee256e/pdfs/JBL_Live_Beam_3_Specsheet_DE.pdf",
+        "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw975ff667/pdfs/JBL_Live%20Beam%203_QSG.pdf"
+      ]
+    },
+    {
+      "id": "jbl-tune-770nc",
+      "name": "JBL Tune 770NC",
+      "btNamePatterns": [
+        "jbl tune770nc",
+        "jbl tune 770nc"
+      ],
+      "form": "overEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 44,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the ANC button on the right ear cup once to toggle ANC and Ambient Aware; press twice for TalkThru.",
+          "tr": "Sağ kulaklıktaki ANC tuşuna bir kez basarak ANC ile Ambient Aware arasında geçin; TalkThru için iki kez basın."
+        },
+        "pairing": {
+          "en": "Power off, then hold the power button for 5 seconds to enter pairing mode again.",
+          "tr": "Tekrar eşleştirme moduna girmek için kulaklıkları kapatın ve ardından tuşunu 5 saniye boyunca basılı tutun."
+        },
+        "multipoint": {
+          "en": "Press the power button twice and connect the second device (max 2).",
+          "tr": "Güç tuşuna iki kez basın ve ikinci cihazı bağlayın (en fazla 2 cihaz)."
+        }
+      },
+      "sources": [
+        "https://uy.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd14d26a3/pdfs/JBL%20Tune%20770NC_Specsheet_EN.pdf",
+        "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfb159592/pdfs/JBL_TUNE%20770NC_QSG_Multilingual.pdf"
+      ]
+    },
+    {
+      "id": "jbl-tune-beam",
+      "name": "JBL Tune Beam",
+      "btNamePatterns": [
+        "jbl tune beam"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 10,
+      "caseHours": 40,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left earbud once to toggle ANC and Ambient Aware; tap twice for TalkThru.",
+          "tr": "ANC ile Ambient Aware arasında geçmek için sol kulaklığa bir kez dokunun; TalkThru için iki kez dokunun."
+        },
+        "pairing": {
+          "en": "Open the case and take the earbuds out, then choose \"JBL TUNE BEAM\" on your device.",
+          "tr": "Kutuyu açıp kulaklıkları çıkarın, ardından cihazınızda \"JBL TUNE BEAM\" seçeneğini seçin."
+        },
+        "multipoint": {
+          "en": "Tap once, then hold for 5 seconds on either earbud and connect the second device (max 2).",
+          "tr": "Herhangi bir kulaklığa bir kez dokunup 5 saniye basılı tutun ve ikinci cihazı bağlayın (en fazla 2 cihaz)."
+        }
+      },
+      "sources": [
+        "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw227482cb/pdfs/JBL%20Tune%20BEAM%20(Ghost)_%20Specsheet_EN.pdf",
+        "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0f20188e/pdfs/JBL_TUNE%20BEAM_QSG_Multlingual.pdf",
+        "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd2ac5870/pdfs/JBL%20Tune%20BEAM_%20Specsheet_PL.pdf"
+      ]
+    },
+    {
+      "id": "jbl-tour-one-m3",
+      "name": "JBL Tour One M3",
+      "btNamePatterns": [
+        "jbl tour one m3"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LC3",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://uk.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5278815e/pdfs/JBL_Tour_One_M3_Specsheet_EN.pdf"
+      ]
+    },
+    {
+      "id": "jbl-live-buds-3",
+      "name": "JBL Live Buds 3",
+      "btNamePatterns": [
+        "jbl live buds 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "extra:TalkThru"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwecea734c/pdfs/JBL_LIVE_BUDS_3_Specsheet_EN.pdf"
+      ]
+    },
+    {
+      "id": "jbl-live-flex-3",
+      "name": "JBL Live Flex 3",
+      "btNamePatterns": [
+        "jbl live flex 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 50,
+      "googleFastPair": null,
+      "sources": [
+        "https://uk.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw79fd5e9c/pdfs/JBL_LIVE_FLEX_3_Specsheet_EN.pdf"
+      ]
+    },
+    {
+      "id": "jbl-live-660nc",
+      "name": "JBL Live 660NC",
+      "btNamePatterns": [
+        "jbl live660nc",
+        "jbl live 660nc"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": true,
+      "sources": [
+        "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw910f4343/pdfs/JBL_Live_660NC_SpecSheet_English.pdf"
+      ]
+    },
+    {
+      "id": "jbl-live-670nc",
+      "name": "JBL Live 670NC",
+      "btNamePatterns": [
+        "jbl live670nc",
+        "jbl live 670nc"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw00624e08/pdfs/JBL%20LIVE%20670NC_Specsheet_EN.pdf"
+      ]
+    },
+    {
+      "id": "jbl-tune-720bt",
+      "name": "JBL Tune 720BT",
+      "btNamePatterns": [
+        "jbl tune720bt",
+        "jbl tune 720bt"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 76,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw881de004/pdfs/JBL%20Tune%20720BT_%20Specsheet_EN.pdf"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "jbl-tune-670nc",
+      "name": "JBL Tune 670NC",
+      "btNamePatterns": [
+        "jbl tune670nc",
+        "jbl tune 670nc"
+      ],
+      "form": "onEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 44,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://mm.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc22f2a13/pdfs/JBL%20Tune%20670NC_Specsheet_EN.pdf"
+      ]
+    },
+    {
+      "id": "jbl-wave-buds-2",
+      "name": "JBL Wave Buds 2",
+      "btNamePatterns": [
+        "jbl wave buds 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9750d752/pdfs/JBL_Wave_Buds_2_Specsheet_EN.pdf"
+      ]
+    },
+    {
+      "id": "jbl-wave-beam-2",
+      "name": "JBL Wave Beam 2",
+      "btNamePatterns": [
+        "jbl wave beam 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://mm.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1463c3a1/pdfs/JBL_Wave_Beam_2_Specsheet_EN.pdf"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9ad3c8fe/pdfs/JBL%20Tour%20One%20M2_Specsheet_EN.pdf",
+    "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2ce42900/pdfs/JBL_TOUR%20One%20M2_QSG%20Multilingual.pdf",
+    "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7afc2a39/pdfs/LS_JBL_Tour%20Pro%203_QSG_Multilingual.pdf",
+    "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf139e58c/pdfs/JBL_Tour_Pro_3_Specsheet_ES.pdf",
+    "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw419e59d3/pdfs/JBL_Tour_Pro_3_Specsheet_DE.pdf",
+    "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw793d5eb0/pdfs/JBL%20LIVE%20770NC_Specsheet_EN.pdf",
+    "https://ca.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa4d89688/pdfs/JBL_LIVE%20770NC_QSG_Multilingual.pdf",
+    "https://ch.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2dee256e/pdfs/JBL_Live_Beam_3_Specsheet_DE.pdf",
+    "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw975ff667/pdfs/JBL_Live%20Beam%203_QSG.pdf",
+    "https://uy.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd14d26a3/pdfs/JBL%20Tune%20770NC_Specsheet_EN.pdf",
+    "https://be.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfb159592/pdfs/JBL_TUNE%20770NC_QSG_Multilingual.pdf",
+    "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw227482cb/pdfs/JBL%20Tune%20BEAM%20(Ghost)_%20Specsheet_EN.pdf",
+    "https://id.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0f20188e/pdfs/JBL_TUNE%20BEAM_QSG_Multlingual.pdf",
+    "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd2ac5870/pdfs/JBL%20Tune%20BEAM_%20Specsheet_PL.pdf"
+  ],
+  "notes": "Two SIG company IDs: 0x0057 'Harman International Industries, Inc.' (classic JBL/Harman) and 0x075A 'HARMAN CO.,LTD.'; match either. jbl.com / support.jbl.com HTML pages return 403 to automated fetch and jbl.com.tr fails TLS, so all facts come from official JBL spec sheets and multilingual QSG PDFs (demandware.static on jbl.com regional domains). TR terms are from the official multilingual QSGs except 'adaptive' and 'off' (no official TR wording found). 'year' = spec-sheet copyright year, not verified launch date. codecs: only Tour Pro 3 officially lists LDAC; other specs don't list codecs (SBC is implied by Bluetooth A2DP but not stated, so left empty). Live Beam 3 LDAC is reported by third parties only; spec says 'Hi-Res Audio Wireless' — unverified. caseHours: Tour Pro 3 = 8+24 with ANC on (44 total with ANC off); Tune Beam = 10+30 with ANC on (48 total with ANC off); Live Beam 3 spec gives 48 total with ANC off only (12+36), ANC-on total not stated -> null. Tune 770NC uses 'Adaptive Noise Cancelling' (not 'True Adaptive'); Tour Pro 3 uses 'True Adaptive Noise Cancelling 2.0'. Tune Beam has no adaptive ANC. Mode cycling on single press is ANC <-> Ambient Aware; TalkThru is a double press; JBL Headphones app can customize. Fast Pair: shown in QSG pairing pages (Android 'linked with my account' prompt / Fast Pair logo) for all six; Microsoft Swift Pair also supported. wearDetection null where QSG shows no auto play/pause (Tune 770NC, Tune Beam). Companion app store URLs not verified (null)."
+}

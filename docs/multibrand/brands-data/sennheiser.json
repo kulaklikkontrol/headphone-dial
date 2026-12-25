@@ -1,0 +1,588 @@
+{
+  "id": "sennheiser",
+  "displayName": "Sennheiser",
+  "accentHex": "#1D1D1B",
+  "bluetoothCompanyIDs": [
+    "0x0494",
+    "0x0BA3"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "sennheiser",
+    "momentum",
+    "accentum",
+    "cx plus",
+    "mtw"
+  ],
+  "companionApp": {
+    "name": "Sennheiser Smart Control",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation (ANC)",
+      "tr": "Etkin ANC gürültü bastırma",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparent Hearing / Transparency mode",
+      "tr": "Saydamlık modu",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Adaptive (Adaptive ANC)",
+      "tr": "Adaptive",
+      "trSource": "official"
+    },
+    "extra": [
+      {
+        "en": "Wind noise reduction (Off / Auto / Max)",
+        "tr": "Rüzgar gürültüsü indirgeme",
+        "trSource": "official",
+        "note": "Smart Control app setting on ACCENTUM Plus (official TR manual); not a separate listening mode"
+      }
+    ],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No public, freely licensed headphone control-protocol spec found on Sennheiser/Sonova official sites; control is only via the proprietary Smart Control app."
+  },
+  "pairingMode": {
+    "en": "Hold the multi-function button for 5 s until the LED flashes white and red.",
+    "tr": "LED beyaz ve kırmızı yanıp sönene kadar çok işlevli düğmeyi 5 sn basılı tutun.",
+    "source": "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/accentum-plus-wireless/Instruction%20manual%20ACCENTUM%20Plus/Instruction_manual_ACCENTUM_Plus/translations/tr/Kullanma_k%C4%B1lavuzu_ACCENTUM_Plus.pdf"
+  },
+  "multipointHowTo": {
+    "en": "No setup needed: at power-on the headphones reconnect automatically to the last two used devices (up to 6 pairings stored).",
+    "tr": "Ayar gerekmez: kulaklık açıldığında son kullanılan iki cihaza otomatik bağlanır (en fazla 6 eşleşme saklanır).",
+    "source": "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/accentum-plus-wireless/Instruction%20manual%20ACCENTUM%20Plus/Instruction_manual_ACCENTUM_Plus/translations/tr/Kullanma_k%C4%B1lavuzu_ACCENTUM_Plus.pdf"
+  },
+  "models": [
+    {
+      "id": "sennheiser-momentum-4-wireless",
+      "name": "MOMENTUM 4 Wireless",
+      "btNamePatterns": [
+        "momentum 4"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 60,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://support.sennheiser-hearing.com/hc/en-us/articles/37791406604189-MOMENTUM-4-Wireless-Specifications",
+        "https://support.sennheiser-hearing.com/hc/en-us/articles/34973152956061-Will-the-ANC-Transparent-Hearing-feature-be-affected-by-windy-conditions"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-true-wireless-4",
+      "name": "MOMENTUM True Wireless 4",
+      "btNamePatterns": [
+        "momentum tw 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive",
+        "aptX Lossless",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Press both touchpads for at least 3 seconds to enter pairing mode.",
+          "tr": "Eşleştirme moduna girmek için iki dokunmatik yüzeye en az 3 saniye basın."
+        }
+      },
+      "sources": [
+        "https://support.sennheiser-hearing.com/hc/en-us/articles/37818069144221-MOMENTUM-True-Wireless-4-Specifications",
+        "https://us.sennheiser-hearing.com/pages/mtw4-faq"
+      ]
+    },
+    {
+      "id": "sennheiser-accentum-wireless",
+      "name": "ACCENTUM Wireless",
+      "btNamePatterns": [
+        "accentum"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD"
+      ],
+      "wearDetection": null,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://support.sennheiser-hearing.com/hc/en-us/articles/37817763029789-ACCENTUM-Wireless-Specifications"
+      ]
+    },
+    {
+      "id": "sennheiser-accentum-plus-wireless",
+      "name": "ACCENTUM Plus Wireless",
+      "btNamePatterns": [
+        "accentum plus"
+      ],
+      "form": "overEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "adaptive",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": true,
+      "batteryHours": 50,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Double-tap the touchpad to switch between ANC and Transparency mode.",
+          "tr": "Modlar arasında geçiş yapmak için dokunmatik yüzeye 2 kez basın."
+        },
+        "pairing": {
+          "en": "Hold the multi-function button for 5 s until the LED flashes white and red.",
+          "tr": "LED beyaz ve kırmızı yanıp sönene kadar çok işlevli düğmeyi 5 sn basılı tutun."
+        },
+        "multipoint": {
+          "en": "Power on: it reconnects automatically to the last two used devices; audio plays from one at a time.",
+          "tr": "Açın: son kullanılan iki cihaza otomatik bağlanır; ses aynı anda tek cihazdan çalar."
+        }
+      },
+      "sources": [
+        "https://support.sennheiser-hearing.com/hc/en-us/articles/37817890197021-ACCENTUM-Plus-Wireless-Specifications",
+        "https://us.sennheiser-hearing.com/products/accentum-plus",
+        "https://cdn.shopify.com/s/files/1/0322/8962/0101/files/ACCENTUM_Plus_Manual_TR.pdf"
+      ]
+    },
+    {
+      "id": "sennheiser-accentum-open",
+      "name": "ACCENTUM Open",
+      "btNamePatterns": [
+        "accentum open"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://support.sennheiser-hearing.com/hc/en-us/articles/37845317107997-ACCENTUM-Open-Specifications"
+      ]
+    },
+    {
+      "id": "sennheiser-cx-plus-true-wireless",
+      "name": "CX Plus True Wireless",
+      "btNamePatterns": [
+        "cx plus"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://newsroom.sennheiser.com/cx-plus-true-wireless-superior-sound-no-compromise-oq5uhc"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-3-wireless",
+      "name": "MOMENTUM 3 Wireless",
+      "btNamePatterns": [
+        "momentum 3",
+        "m3 aebt"
+      ],
+      "form": "overEar",
+      "year": 2019,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX LL"
+      ],
+      "wearDetection": true,
+      "batteryHours": 17,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://newsroom.sennheiser.com/a-third-generation-of-superior-sound-258396"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-true-wireless-2",
+      "name": "MOMENTUM True Wireless 2",
+      "btNamePatterns": [
+        "momentum tw 2",
+        "momentum true wireless 2"
+      ],
+      "form": "inEar",
+      "year": 2020,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX"
+      ],
+      "wearDetection": true,
+      "batteryHours": 7,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "sources": [
+        "https://newsroom.sennheiser.com/earbuds-that-put-sound-first-298607",
+        "https://sg.sennheiser-hearing.com/blogs/stories/sennheiser-momentum-true-wireless-2-improved-listening-experience"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-true-wireless-3",
+      "name": "MOMENTUM True Wireless 3",
+      "btNamePatterns": [
+        "momentum tw 3",
+        "momentum true wireless 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 7,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "sources": [
+        "https://global.sennheiser-hearing.com/products/momentum-true-wireless-3",
+        "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/momentum-true-wireless-3/instruction_manual/Instruction_Manual_MOMENTUM_True_Wireless_3.pdf"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-true-wireless-5",
+      "name": "MOMENTUM True Wireless 5",
+      "btNamePatterns": [
+        "momentum tw 5",
+        "momentum true wireless 5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": null,
+      "batteryHours": 12,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "sources": [
+        "https://us.sennheiser-hearing.com/products/momentum-true-wireless-5"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-5-wireless",
+      "name": "MOMENTUM 5 Wireless",
+      "btNamePatterns": [
+        "momentum 5"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "AAC",
+        "aptX Adaptive",
+        "aptX Lossless"
+      ],
+      "wearDetection": null,
+      "batteryHours": 57,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://us.sennheiser-hearing.com/products/momentum-5-wireless",
+        "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/momentum-5-wireless/1779187603497-MOMENTUM-5_Manual_EN.pdf"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-sport",
+      "name": "MOMENTUM Sport",
+      "btNamePatterns": [
+        "momentum sport"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 24,
+      "googleFastPair": null,
+      "sources": [
+        "https://eu.sennheiser-hearing.com/en-at/products/momentum-sport",
+        "https://mx.sennheiser-hearing.com/products/momentum-sport-refurbished"
+      ]
+    },
+    {
+      "id": "sennheiser-hdb-630",
+      "name": "HDB 630",
+      "btNamePatterns": [
+        "hdb 630"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX HD",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 60,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://us.sennheiser-hearing.com/products/hdb-630"
+      ]
+    },
+    {
+      "id": "sennheiser-accentum-true-wireless",
+      "name": "ACCENTUM True Wireless",
+      "btNamePatterns": [
+        "accentum true wireless",
+        "accentum tw"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": 6,
+      "caseHours": 28,
+      "googleFastPair": null,
+      "sources": [
+        "https://ae.sennheiser-hearing.com/products/accentum-true-wireless"
+      ]
+    },
+    {
+      "id": "sennheiser-hd-450bt",
+      "name": "HD 450BT",
+      "btNamePatterns": [
+        "hd 450bt"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX LL"
+      ],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://global.sennheiser-hearing.com/products/hd-450bt",
+        "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/hd-450bt/Instruction%20manual%20HD%20450BT/Instruction_manual_HD_450BT.pdf"
+      ]
+    },
+    {
+      "id": "sennheiser-hd-350bt",
+      "name": "HD 350BT",
+      "btNamePatterns": [
+        "hd 350bt"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "AAC",
+        "aptX LL"
+      ],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://global.sennheiser-hearing.com/products/hd-350bt"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "sennheiser-pxc-550-ii",
+      "name": "PXC 550-II Wireless",
+      "btNamePatterns": [
+        "pxc 550-ii",
+        "pxc 550 ii"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX LL"
+      ],
+      "wearDetection": null,
+      "batteryHours": 20,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://cdn.sennheiser-hearing.com/product-documents/product-downloads/pxc-550-ii-wireless/instruction_manual/Instruction_manual_PXC_550_II.pdf",
+        "https://global.sennheiser-hearing.com/products/pxc-550-ii-wireless"
+      ]
+    },
+    {
+      "id": "sennheiser-cx-true-wireless",
+      "name": "CX True Wireless",
+      "btNamePatterns": [
+        "cx true wireless"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX"
+      ],
+      "wearDetection": null,
+      "batteryHours": 9,
+      "caseHours": 27,
+      "googleFastPair": null,
+      "sources": [
+        "https://global.sennheiser-hearing.com/collections/over-ear-headphones/products/cx-true-wireless"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.usb.org/sites/default/files/vendor_ids032322.pdf_1.pdf",
+    "https://us.sennheiser-hearing.com/products/accentum-plus",
+    "https://cdn.shopify.com/s/files/1/0322/8962/0101/files/ACCENTUM_Plus_Manual_TR.pdf",
+    "https://support.sennheiser-hearing.com/hc/en-us/articles/34973152956061-Will-the-ANC-Transparent-Hearing-feature-be-affected-by-windy-conditions",
+    "https://support.sennheiser-hearing.com/hc/en-us/articles/34975159152925-Sensor-used-for-Smart-Pause",
+    "https://us.sennheiser-hearing.com/pages/mtw4-faq",
+    "https://support.sennheiser-hearing.com/api/v2/help_center/articles/search.json?locale=en-us&query=Fast%20Pair"
+  ],
+  "notes": "Sennheiser consumer audio is run by Sonova Consumer Hearing GmbH under a Sennheiser license, so both SIG IDs are listed: 0x0494 SENNHEISER electronic GmbH & Co. KG and 0x0BA3 Sonova Consumer Hearing GmbH. Ignore 0x0082 DSEA A/S (EPOS, not consumer). usbVendorIDs is [] because the USB-IF list names 'Sennheiser Electronic' but the ID could not be extracted and no official Sennheiser source states it. accentHex is a neutral dark tint, not from an official source. App store URLs were not verified, so they are null. The ACCENTUM Plus TR manual (ACPAEBT, 'Sürüm 02/24 A01', publisher Sonova Consumer Hearing GmbH) is hosted on a Shopify CDN store whose link to the official sennheiser-hearing.com regional stores was not confirmed. TR terms, all buttonSteps and the brand-level pairing/multipoint text come from it, and the EN text is translated from TR. ACCENTUM Plus year 2024 is inferred from the manual version 02/24. No official EN manuals were found on official domains (only retailer copies, which were not used), so buttonSteps are omitted for the other models. MOMENTUM 4 'ambient' is based on the generic Transparent Hearing support article. Its multipoint and wear sensor are not confirmed by an official page, so they are null. MTW4: 2 devices connected at once and 6 paired per the official FAQ; Bluetooth name 'MOMENTUM TW 4'; Transparency is set in the app; Auracast is promised via a firmware update; battery is 7 h with ANC (7.5 h with ANC off). ACCENTUM Wireless has Hybrid ANC but not adaptive ANC per its spec, and transparency was not confirmed. ACCENTUM Open is in-concha, without ANC ('n/a') and without transparency. form is 'inEar' because the spec says in-concha earbuds, not open-ear. CX Plus True Wireless has no spec article on the current support site, and the legacy assets.sennheiser.com manual returns 404, so almost all its fields are null (likely discontinued). Google Fast Pair appears on official support pages only for MOMENTUM 5 Wireless and MOMENTUM True Wireless 5 (newer models, not included here), so it is null for all listed models. The nameMarker 'momentum' could collide with other brands' device names, so match it together with the model number. Years are null where no official launch date was found."
+}

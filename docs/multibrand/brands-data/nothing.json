@@ -1,0 +1,693 @@
+{
+  "id": "nothing",
+  "displayName": "Nothing",
+  "accentHex": "#D71921",
+  "bluetoothCompanyIDs": [
+    "0x0CCB"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "nothing ear",
+    "nothing headphone",
+    "cmf buds",
+    "cmf headphone"
+  ],
+  "companionApp": {
+    "name": "Nothing X",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Transparency Mode",
+      "tr": "Şeffaflık Modu",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "official"
+    },
+    "extra": [
+      {
+        "en": "High / Mid / Low",
+        "tr": "Yüksek / Orta / Düşük",
+        "note": "Fixed ANC strength levels in Nothing X Noise Control (Ear, Ear (3), Headphone models); TR official per support.nothing.tech/hc/tr"
+      },
+      {
+        "en": "Maximum / Light",
+        "tr": "Maksimum / Hafif",
+        "note": "Ear (1) ANC levels; TR is a translation"
+      },
+      {
+        "en": "Personalised ANC",
+        "tr": "Kişiselleştirilmiş ANC",
+        "note": "Ear (2) feature, not a separate mode; TR is a translation"
+      },
+      {
+        "en": "Smart ANC",
+        "tr": "Akıllı ANC",
+        "note": "Ear (3) / CMF Buds Pro 2 feature; TR is a translation"
+      }
+    ],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public, freely licensed control protocol spec found on nothing.tech or support.nothing.tech; control is via the proprietary Nothing X app."
+  },
+  "pairingMode": {
+    "en": "With the earbuds in the open charging case, press and hold the case (pairing) button for 2 seconds; on headphones, hold the Bluetooth pairing button for 2 seconds until the LED blinks.",
+    "tr": "Kulaklıklar açık şarj kutusundayken kutu (eşleştirme) düğmesini 2 saniye basılı tutun; kafa üstü kulaklıkta LED yanıp sönene kadar Bluetooth eşleştirme düğmesini 2 saniye basılı tutun.",
+    "source": "https://support.nothing.tech/hc/en-us/articles/7455052416145"
+  },
+  "multipointHowTo": {
+    "en": "Turn on Dual Connection in the Nothing X app (Headphone (1): off by default), then pair the second device.",
+    "tr": "Nothing X uygulamasında Çift Bağlantı'yı açın (Headphone (1)'de varsayılan olarak kapalı), ardından ikinci cihazı eşleştirin.",
+    "source": "https://support.nothing.tech/hc/en-us/articles/36671773402769"
+  },
+  "models": [
+    {
+      "id": "nothing-ear-3",
+      "name": "Ear (3)",
+      "btNamePatterns": [
+        "nothing ear (3)"
+      ],
+      "form": "inEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5.5,
+      "caseHours": 22,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch and hold either earbud's pinch control for 1 second to switch between Active Noise Cancellation and Transparency Mode.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaflık Modu arasında geçiş yapmak için kulaklıklardan birinin sıkıştırma kontrolünü 1 saniye basılı tutun."
+        },
+        "pairing": {
+          "en": "Press and hold the pairing button on the charging case for 2 seconds to enter pairing mode.",
+          "tr": "Eşleştirme moduna girmek için şarj kutusundaki eşleştirme düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Turn on Dual Connection in the Nothing X app, then pair the second device.",
+          "tr": "Nothing X uygulamasında Çift Bağlantı'yı açın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://nothing.tech/products/ear-3",
+        "https://support.nothing.tech/hc/en-us/articles/38937919648273",
+        "https://support.nothing.tech/hc/en-us/articles/38937862654225",
+        "https://support.nothing.tech/hc/en-us/articles/38937876073105",
+        "https://support.nothing.tech/hc/en-us/articles/38937923083537",
+        "https://support.nothing.tech/hc/en-us/articles/38937879139729"
+      ]
+    },
+    {
+      "id": "nothing-headphone-1",
+      "name": "Headphone (1)",
+      "btNamePatterns": [
+        "nothing headphone (1)"
+      ],
+      "form": "overEar",
+      "year": 2025,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 35,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold the Roller to switch between Active Noise Cancellation and Transparency Mode.",
+          "tr": "Aktif Gürültü Engelleme ve Şeffaflık Modu arasında geçiş yapmak için Silindiri basılı tutun."
+        },
+        "pairing": {
+          "en": "Press and hold the Bluetooth pairing button for 2 seconds until the white LED blinks.",
+          "tr": "Beyaz LED yanıp sönene kadar Bluetooth eşleştirme düğmesini 2 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Dual Connection is off by default; turn it on in the Nothing X app, then pair the second device.",
+          "tr": "Çift Bağlantı varsayılan olarak kapalıdır; Nothing X uygulamasından açın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://nothing.tech/products/headphone-1",
+        "https://us.nothing.tech/products/headphone-1",
+        "https://support.nothing.tech/hc/en-us/articles/36671773535121",
+        "https://support.nothing.tech/hc/en-us/articles/36671773481489",
+        "https://support.nothing.tech/hc/en-us/articles/36671773402769",
+        "https://support.nothing.tech/hc/en-us/articles/36671758904593",
+        "https://support.nothing.tech/hc/en-us/articles/36671744482449",
+        "https://support.nothing.tech/hc/en-us/articles/36671759848977",
+        "https://support.nothing.tech/hc/tr/articles/50928317031185"
+      ]
+    },
+    {
+      "id": "nothing-ear-2024",
+      "name": "Ear",
+      "btNamePatterns": [
+        "nothing ear"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LHDC 5.0"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5.2,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch and hold either earbud's pinch control for 1 second to switch between Active Noise Cancellation and Transparency Mode.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaflık Modu arasında geçiş yapmak için kulaklıklardan birinin sıkıştırma kontrolünü 1 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Turn on Dual Connection in the Nothing X app, then pair the second device.",
+          "tr": "Nothing X uygulamasında Çift Bağlantı'yı açın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://us.nothing.tech/products/ear",
+        "https://support.nothing.tech/hc/en-us/articles/23726224064145",
+        "https://support.nothing.tech/hc/en-us/articles/23726191204113",
+        "https://support.nothing.tech/hc/en-us/articles/23726186502673",
+        "https://support.nothing.tech/hc/en-us/articles/23726281408785",
+        "https://support.nothing.tech/hc/en-us/articles/23726267801361"
+      ]
+    },
+    {
+      "id": "nothing-ear-a",
+      "name": "Ear (a)",
+      "btNamePatterns": [
+        "nothing ear (a)"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5.5,
+      "caseHours": 24.5,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Pinch and hold either earbud's pinch control for 1 second to switch between Active Noise Cancellation and Transparency Mode.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaflık Modu arasında geçiş yapmak için kulaklıklardan birinin sıkıştırma kontrolünü 1 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Turn on Dual Connection in the Nothing X app, then pair the second device.",
+          "tr": "Nothing X uygulamasında Çift Bağlantı'yı açın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://nothing.tech/products/ear-a",
+        "https://us.nothing.tech/products/ear-a",
+        "https://support.nothing.tech/hc/en-us/articles/23726153804177",
+        "https://support.nothing.tech/hc/en-us/articles/23726142854161",
+        "https://support.nothing.tech/hc/en-us/articles/23726182764305",
+        "https://support.nothing.tech/hc/en-us/articles/23726233292561"
+      ]
+    },
+    {
+      "id": "nothing-ear-2",
+      "name": "Ear (2)",
+      "btNamePatterns": [
+        "nothing ear (2)"
+      ],
+      "form": "inEar",
+      "year": 2023,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": null,
+      "wearDetection": null,
+      "batteryHours": 4,
+      "caseHours": 22.5,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press and hold either earbud to switch between Active Noise Cancellation and Transparency Mode.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaflık Modu arasında geçiş yapmak için kulaklıklardan birini basılı tutun."
+        },
+        "multipoint": {
+          "en": "Turn on Dual Connection in the Nothing X app, then pair the second device.",
+          "tr": "Nothing X uygulamasında Çift Bağlantı'yı açın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://in.nothing.tech/products/ear-2",
+        "https://support.nothing.tech/hc/en-us/articles/13597627483409",
+        "https://support.nothing.tech/hc/en-us/articles/13597608399377",
+        "https://support.nothing.tech/hc/en-us/articles/13597609838737",
+        "https://support.nothing.tech/hc/en-us/articles/13597629068817",
+        "https://support.nothing.tech/hc/en-us/articles/13597612865553",
+        "https://support.nothing.tech/hc/en-us/articles/13597589628049",
+        "https://support.nothing.tech/hc/en-us/articles/13599374007441",
+        "https://support.nothing.tech/hc/en-us/articles/13599360125841"
+      ]
+    },
+    {
+      "id": "nothing-ear-1",
+      "name": "Ear (1)",
+      "btNamePatterns": [
+        "nothing ear (1)"
+      ],
+      "form": "inEar",
+      "year": 2021,
+      "modes": [
+        "anc",
+        "ambient",
+        "off",
+        "extra:Light"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 4,
+      "caseHours": 24,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "With the earbuds in the open charging case, press and hold the case button for 2 seconds to enter pairing mode.",
+          "tr": "Kulaklıklar açık şarj kutusundayken eşleştirme moduna girmek için kutu düğmesini 2 saniye basılı tutun."
+        }
+      },
+      "sources": [
+        "https://support.nothing.tech/hc/en-us/articles/7455085360657",
+        "https://support.nothing.tech/hc/en-us/articles/7455045977489",
+        "https://support.nothing.tech/hc/en-us/articles/7455061644689",
+        "https://support.nothing.tech/hc/en-us/articles/7455069176593",
+        "https://support.nothing.tech/hc/en-us/articles/7455060278545",
+        "https://support.nothing.tech/hc/en-us/articles/7455052416145"
+      ]
+    },
+    {
+      "id": "cmf-buds-pro-2",
+      "name": "CMF Buds Pro 2 (CMF by Nothing)",
+      "btNamePatterns": [
+        "cmf buds pro 2"
+      ],
+      "form": "inEar",
+      "year": 2024,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6.5,
+      "caseHours": 26,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap and hold either earbud for 1 second to switch between Active Noise Cancellation and Transparency Mode.",
+          "tr": "Aktif Gürültü Engelleme ile Şeffaflık Modu arasında geçiş yapmak için kulaklıklardan birine 1 saniye dokunup basılı tutun."
+        },
+        "multipoint": {
+          "en": "Turn on Dual Connection in the Nothing X app, then pair the second device.",
+          "tr": "Nothing X uygulamasında Çift Bağlantı'yı açın, ardından ikinci cihazı eşleştirin."
+        }
+      },
+      "sources": [
+        "https://nothing.tech/products/cmf-buds-pro-2",
+        "https://support.nothing.tech/hc/en-us/articles/26468721287697",
+        "https://support.nothing.tech/hc/en-us/articles/26468738026385",
+        "https://support.nothing.tech/hc/en-us/articles/26468706091409",
+        "https://support.nothing.tech/hc/en-us/articles/26468726226833",
+        "https://support.nothing.tech/hc/tr/articles/49934748473105"
+      ]
+    },
+    {
+      "id": "nothing-cmf-buds",
+      "name": "CMF Buds",
+      "btNamePatterns": [
+        "cmf buds",
+        "cmf by nothing buds"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/cmf-buds",
+        "https://nothing.tech/products/cmf-buds"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-cmf-buds-2",
+      "name": "CMF Buds 2",
+      "btNamePatterns": [
+        "cmf buds 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/cmf-buds-2"
+      ]
+    },
+    {
+      "id": "nothing-cmf-buds-2-plus",
+      "name": "CMF Buds 2 Plus",
+      "btNamePatterns": [
+        "cmf buds 2 plus"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/cmf-buds-2-plus"
+      ]
+    },
+    {
+      "id": "nothing-cmf-buds-2a",
+      "name": "CMF Buds 2a",
+      "btNamePatterns": [
+        "cmf buds 2a"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/cmf-buds-2a"
+      ]
+    },
+    {
+      "id": "nothing-cmf-buds-pro",
+      "name": "CMF Buds Pro",
+      "btNamePatterns": [
+        "cmf buds pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://nothing.tech/products/cmf-buds-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-cmf-headphone-pro",
+      "name": "CMF Headphone Pro",
+      "btNamePatterns": [
+        "cmf headphone pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/cmf-headphone-pro"
+      ]
+    },
+    {
+      "id": "nothing-cmf-clip-pro",
+      "name": "CMF Clip Pro",
+      "btNamePatterns": [
+        "cmf clip pro"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/cmf-clip-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-cmf-neckband-pro",
+      "name": "CMF Neckband Pro",
+      "btNamePatterns": [
+        "cmf neckband pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://nothing.tech/products/cmf-neckband-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-ear-3a",
+      "name": "Ear (3a)",
+      "btNamePatterns": [
+        "nothing ear (3a)",
+        "ear (3a)"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/ear-3a"
+      ]
+    },
+    {
+      "id": "nothing-ear-open",
+      "name": "Ear (open)",
+      "btNamePatterns": [
+        "nothing ear (open)",
+        "ear (open)"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/ear-open"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-ear-stick",
+      "name": "Ear (stick)",
+      "btNamePatterns": [
+        "nothing ear (stick)",
+        "ear (stick)"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/ear-stick"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-headphone-a",
+      "name": "Headphone (a)",
+      "btNamePatterns": [
+        "nothing headphone (a)",
+        "headphone (a)"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/headphone-a"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "nothing-headphone-1-pro",
+      "name": "Headphone (1) Pro",
+      "btNamePatterns": [
+        "nothing headphone (1) pro",
+        "headphone (1) pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://us.nothing.tech/products/headphone-1-pro"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://nothing.tech/products/ear-3",
+    "https://support.nothing.tech/api/v2/help_center/en-us/articles.json",
+    "https://support.nothing.tech/api/v2/help_center/tr/articles.json",
+    "https://support.nothing.tech/hc/tr/articles/50928317031185",
+    "https://support.nothing.tech/hc/tr/articles/49934810508305",
+    "https://support.nothing.tech/hc/tr/articles/50928302236433",
+    "https://support.nothing.tech/hc/tr/articles/48012755231633"
+  ],
+  "notes": "Support centre HTML is Cloudflare-blocked; facts read from the public Zendesk API of support.nothing.tech (same official articles). TR terms are official (support.nothing.tech/hc/tr). Unverified: Ear (2) codecs and in-ear detection (product page had no spec text) -> null; Ear (1) wear detection -> null; Nothing X store links not found on an official page -> null; accentHex is Nothing's red brand accent, not taken from a style sheet; btNamePatterns are product names (only 'Nothing Ear (1)' is confirmed by an official article); model years are from launch timing, not a spec page. 'nothing' alone is a common word, so nameMarkers use 'nothing ear'/'nothing headphone'. Battery values are with ANC on (AAC where stated). Other models exist (Ear (3a), Headphone (a), Headphone (1) Pro, Ear (open), Ear (stick), CMF Buds 2/2a/2 Plus) but are not covered. Ear (2) and Ear (3) also support Microsoft Swift Pair."
+}

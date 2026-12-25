@@ -1,0 +1,177 @@
+{
+  "id": "haylou",
+  "displayName": "Haylou",
+  "accentHex": "#FF6A00",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "haylou"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "haylou-s40",
+      "name": "HAYLOU S40",
+      "btNamePatterns": [
+        "haylou s40"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.haylou.com/products/haylou-s40"
+      ]
+    },
+    {
+      "id": "haylou-s35-anc",
+      "name": "HAYLOU S35 ANC",
+      "btNamePatterns": [
+        "haylou s35 anc",
+        "haylou s35"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 40,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.haylou.com/products/haylou-s35-anc"
+      ]
+    },
+    {
+      "id": "haylou-s30",
+      "name": "HAYLOU S30",
+      "btNamePatterns": [
+        "haylou s30"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.haylou.com/products/haylou-s30-anc-headphones"
+      ]
+    },
+    {
+      "id": "haylou-flowbuds-n55",
+      "name": "HAYLOU Flowbuds N55",
+      "btNamePatterns": [
+        "haylou flowbuds n55"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.haylou.com/products/haylou-flowbuds-n55"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "haylou-flowbuds-n50",
+      "name": "HAYLOU Flowbuds N50",
+      "btNamePatterns": [
+        "haylou flowbuds n50"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.haylou.com/products/haylou-flowbuds-n50"
+      ]
+    },
+    {
+      "id": "haylou-w1-anc",
+      "name": "HAYLOU W1 ANC",
+      "btNamePatterns": [
+        "haylou w1 anc",
+        "haylou w1"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.haylou.com/products/haylou-w1-anc-tws-earbuds"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.haylou.com/products/haylou-flowbuds-n50",
+    "https://www.haylou.com/products/haylou-flowbuds-n55",
+    "https://www.haylou.com/products/haylou-s30-anc-headphones",
+    "https://www.haylou.com/products/haylou-s35-anc",
+    "https://www.haylou.com/products/haylou-s40",
+    "https://www.haylou.com/products/haylou-w1-anc-tws-earbuds"
+  ],
+  "notes": "SIG lists Dongguan Liesheng Electronic (0x071F), likely the maker, but not confirmed from an official page."
+}

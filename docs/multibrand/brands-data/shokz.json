@@ -1,0 +1,181 @@
+{
+  "id": "shokz",
+  "displayName": "Shokz",
+  "accentHex": "#FF5A00",
+  "bluetoothCompanyIDs": [
+    "0x0CAC"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "shokz",
+    "openrun",
+    "openfit",
+    "opendots",
+    "opencomm",
+    "openswim"
+  ],
+  "companionApp": {
+    "name": "Shokz",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "shokz-openfit-pro",
+      "name": "OpenFit Pro",
+      "btNamePatterns": [
+        "openfit pro",
+        "shokz openfit pro"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 50,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://shokz.com/products/openfit-pro"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "shokz-openfit-2-plus",
+      "name": "OpenFit 2+",
+      "btNamePatterns": [
+        "openfit 2+",
+        "shokz openfit 2+"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 48,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://shokz.com/products/openfit2plus"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "shokz-openfit-2",
+      "name": "OpenFit 2",
+      "btNamePatterns": [
+        "openfit 2",
+        "shokz openfit 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 48,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://shokz.com/products/openfit2"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "shokz-opendots-2",
+      "name": "OpenDots 2",
+      "btNamePatterns": [
+        "opendots 2",
+        "shokz opendots 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 40,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://shokz.com/products/opendots-2"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "shokz-openrun-pro-2",
+      "name": "OpenRun Pro 2",
+      "btNamePatterns": [
+        "openrun pro 2",
+        "shokz openrun pro 2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://shokz.com/products/openrunpro2"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "shokz-opencomm2-2025",
+      "name": "OpenComm2 (2025)",
+      "btNamePatterns": [
+        "opencomm2",
+        "shokz opencomm2"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://shokz.com/products/opencomm2-2025-upgrade"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://shokz.com/products/opencomm2-2025-upgrade",
+    "https://shokz.com/products/opendots-2",
+    "https://shokz.com/products/openfit-pro",
+    "https://shokz.com/products/openfit2",
+    "https://shokz.com/products/openfit2plus",
+    "https://shokz.com/products/openrunpro2"
+  ],
+  "notes": ""
+}

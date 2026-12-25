@@ -1,0 +1,58 @@
+{
+  "id": "motorola",
+  "displayName": "Motorola",
+  "accentHex": "#E1140A",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "moto buds",
+    "motorola"
+  ],
+  "companionApp": {
+    "name": "Moto Buds",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": null,
+    "ambient": null,
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "motorola-moto-buds-loop",
+      "name": "moto buds loop",
+      "btNamePatterns": [
+        "moto buds loop"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.motorola.com/us/en/p/motoaccessories/moto-buds-loop/pg38c07168"
+      ],
+      "modesUnknown": true
+    }
+  ],
+  "sources": [
+    "https://www.motorola.com/us/en/p/motoaccessories/moto-buds-loop/pg38c07168"
+  ],
+  "notes": "Only one model had a reachable official page (moto buds / moto buds+ URLs returned 404). App is Android only per Motorola support."
+}

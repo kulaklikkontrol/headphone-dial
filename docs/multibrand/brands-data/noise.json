@@ -1,0 +1,196 @@
+{
+  "id": "noise",
+  "displayName": "Noise",
+  "accentHex": "#000000",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "noise master",
+    "noise airwave",
+    "noise buds",
+    "noise air buds"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "noise-master-buds",
+      "name": "Noise Master Buds",
+      "btNamePatterns": [
+        "noise master buds"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.gonoise.com/products/noise-master-buds-truly-wireless-earbuds"
+      ]
+    },
+    {
+      "id": "noise-master-buds-2",
+      "name": "Noise Master Buds 2",
+      "btNamePatterns": [
+        "noise master buds 2"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC 5.0"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.gonoise.com/products/noise-master-buds-2-truly-wireless-bluetooth-earbuds"
+      ]
+    },
+    {
+      "id": "noise-master-buds-max",
+      "name": "Noise Master Buds Max",
+      "btNamePatterns": [
+        "noise master buds max"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LHDC"
+      ],
+      "wearDetection": true,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.gonoise.com/products/noise-master-buds-max-wireless-headphone"
+      ]
+    },
+    {
+      "id": "noise-airwave-max-5",
+      "name": "Noise Airwave Max 5",
+      "btNamePatterns": [
+        "noise airwave max 5"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.gonoise.com/products/noise-airwave-max-5-headphone"
+      ]
+    },
+    {
+      "id": "noise-airwave-max-6",
+      "name": "Noise Airwave Max 6",
+      "btNamePatterns": [
+        "noise airwave max 6"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.gonoise.com/products/noise-airwave-max-6-headphone"
+      ]
+    },
+    {
+      "id": "noise-air-buds-pro-6",
+      "name": "Noise Air Buds Pro 6",
+      "btNamePatterns": [
+        "noise air buds pro 6"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.gonoise.com/products/noise-air-buds-pro-6-earbuds"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.gonoise.com/products/noise-air-buds-pro-6-earbuds",
+    "https://www.gonoise.com/products/noise-airwave-max-5-headphone",
+    "https://www.gonoise.com/products/noise-airwave-max-6-headphone",
+    "https://www.gonoise.com/products/noise-master-buds-2-truly-wireless-bluetooth-earbuds",
+    "https://www.gonoise.com/products/noise-master-buds-max-wireless-headphone",
+    "https://www.gonoise.com/products/noise-master-buds-truly-wireless-earbuds"
+  ],
+  "notes": ""
+}

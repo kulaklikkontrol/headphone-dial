@@ -1,0 +1,6 @@
+build/
+site/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+.claude/

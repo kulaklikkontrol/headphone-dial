@@ -1,0 +1,197 @@
+{
+  "id": "earfun",
+  "displayName": "EarFun",
+  "accentHex": "#F26522",
+  "bluetoothCompanyIDs": [
+    "0x0D72"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "earfun"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "earfun-air-pro-4",
+      "name": "EarFun Air Pro 4",
+      "btNamePatterns": [
+        "earfun air pro 4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Lossless",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.myearfun.com/headphones/earfun-air-pro-4-adaptive-anc-true-wireless-earbuds-glossy-white"
+      ]
+    },
+    {
+      "id": "earfun-air-pro-4-plus",
+      "name": "EarFun Air Pro 4+",
+      "btNamePatterns": [
+        "earfun air pro 4+",
+        "earfun air pro 4 plus"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [
+        "aptX Lossless",
+        "LC3"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.myearfun.com/headphones/earfun-air-pro-4-plus-hi-res-adaptive-anc-true-wireless-earbuds-black"
+      ]
+    },
+    {
+      "id": "earfun-air-pro-3",
+      "name": "EarFun Air Pro 3",
+      "btNamePatterns": [
+        "earfun air pro 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.myearfun.com/headphones/earfun-air-pro-3-le-audio-anc-true-wireless-earbuds-black"
+      ]
+    },
+    {
+      "id": "earfun-free-pro-3",
+      "name": "EarFun Free Pro 3",
+      "btNamePatterns": [
+        "earfun free pro 3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.myearfun.com/headphones/earfun-free-pro-3-hi-res-anc-true-wireless-earbuds-white"
+      ]
+    },
+    {
+      "id": "earfun-tune-pro",
+      "name": "EarFun Tune Pro",
+      "btNamePatterns": [
+        "earfun tune pro"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.myearfun.com/headphones/earfun-tune-pro-hi-res-wireless-headphone-black"
+      ]
+    },
+    {
+      "id": "earfun-wave-life",
+      "name": "EarFun Wave Life",
+      "btNamePatterns": [
+        "earfun wave life"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc"
+      ],
+      "multipoint": true,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 37,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.myearfun.com/headphones/earfun-wave-life-hybrid-anc-wireless-headphones-black"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.myearfun.com/headphones/earfun-air-pro-3-le-audio-anc-true-wireless-earbuds-black",
+    "https://www.myearfun.com/headphones/earfun-air-pro-4-adaptive-anc-true-wireless-earbuds-glossy-white",
+    "https://www.myearfun.com/headphones/earfun-air-pro-4-plus-hi-res-adaptive-anc-true-wireless-earbuds-black",
+    "https://www.myearfun.com/headphones/earfun-free-pro-3-hi-res-anc-true-wireless-earbuds-white",
+    "https://www.myearfun.com/headphones/earfun-tune-pro-hi-res-wireless-headphone-black",
+    "https://www.myearfun.com/headphones/earfun-wave-life-hybrid-anc-wireless-headphones-black"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,93 @@
+# XcodeGen spec. Generate the Xcode project with:  xcodegen generate
+name: HeadphoneControl
+options:
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.8"
+    CURRENT_PROJECT_VERSION: "44"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: ""   # your own Apple developer team, needed for widgets
+    CODE_SIGN_STYLE: Automatic
+    APP_GROUP: $(TeamIdentifierPrefix)com.ruzgar.kulaklikkontrol
+    ENABLE_HARDENED_RUNTIME: YES
+    ENABLE_APP_SANDBOX: YES
+    DEAD_CODE_STRIPPING: YES
+    SWIFT_EMIT_LOC_STRINGS: NO
+targets:
+  HeadphoneControl:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      - path: Shared
+      - path: Resources
+        excludes:
+          - "AppIcon.icns"
+      - path: Configuration.storekit
+        buildPhase: none
+    dependencies:
+      - target: HeadphoneWidgets
+        embed: true
+        codeSign: true
+    settings:
+      base:
+        PRODUCT_NAME: HeadphoneControl
+        # Finder shows the localized name only when the file name matches CFBundleDisplayName.
+        WRAPPER_NAME: Headphone Dial.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.ruzgar.kulaklikkontrol
+        CODE_SIGN_ENTITLEMENTS: HeadphoneControl.entitlements
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+    scheme:
+      storeKitConfiguration: Configuration.storekit
+      testTargets:
+        - HeadphoneControlTests
+  HeadphoneWidgets:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Widgets
+        excludes:
+          - "Info.plist"
+          - "Widgets.entitlements"
+      - path: Shared
+      - path: Resources
+        excludes:
+          - "AppIcon.icns"
+          - "Assets.xcassets"
+          - "*.lproj/BrandSteps.strings"     # the app only
+    settings:
+      base:
+        PRODUCT_NAME: HeadphoneWidgets
+        PRODUCT_BUNDLE_IDENTIFIER: com.ruzgar.kulaklikkontrol.widgets
+        CODE_SIGN_ENTITLEMENTS: Widgets/Widgets.entitlements
+        INFOPLIST_FILE: Widgets/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) WIDGET_EXTENSION
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: $(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks
+  # Logic tests (no host app: the real app would start Bluetooth and talk to real headphones).
+  HeadphoneControlTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+      - path: Sources
+        excludes:
+          - "App.swift"
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ruzgar.kulaklikkontrol.tests
+        GENERATE_INFOPLIST_FILE: YES
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: NO
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""

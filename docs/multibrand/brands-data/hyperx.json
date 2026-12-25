@@ -1,0 +1,138 @@
+{
+  "id": "hyperx",
+  "displayName": "HyperX",
+  "accentHex": "#E21836",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "hyperx",
+    "cirro buds"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Ambient Sound Mode",
+      "tr": "Ortam sesi",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "hyperx-cloud-iii-s-wireless",
+      "name": "HyperX Cloud III S Wireless",
+      "btNamePatterns": [
+        "hyperx cloud iii s wireless",
+        "hyperx cloud iii s"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 200,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://hyperx.com/products/hyperx-cloud-iii-s-wireless-gaming-headset"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "hyperx-cloud-alpha-2-wireless",
+      "name": "HyperX Cloud Alpha 2 Wireless",
+      "btNamePatterns": [
+        "hyperx cloud alpha 2 wireless",
+        "hyperx cloud alpha 2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://hyperx.com/products/hyperx-cloud-alpha-2-wireless-gaming-headset"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "hyperx-cloud-flight-2",
+      "name": "HyperX Cloud Flight 2 Wireless",
+      "btNamePatterns": [
+        "hyperx cloud flight 2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 150,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://hyperx.com/products/hyperx-cloud-flight-2-wireless-gaming-headset"
+      ],
+      "modesUnknown": true
+    },
+    {
+      "id": "hyperx-cirro-buds-pro",
+      "name": "HyperX Cirro Buds Pro",
+      "btNamePatterns": [
+        "hyperx cirro buds pro",
+        "cirro buds pro"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 35,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://row.hyperx.com/products/hyperx-cirro-buds-pro-true-wireless-earbuds"
+      ]
+    }
+  ],
+  "sources": [
+    "https://hyperx.com/products/hyperx-cloud-alpha-2-wireless-gaming-headset",
+    "https://hyperx.com/products/hyperx-cloud-flight-2-wireless-gaming-headset",
+    "https://hyperx.com/products/hyperx-cloud-iii-s-wireless-gaming-headset",
+    "https://row.hyperx.com/products/hyperx-cirro-buds-pro-true-wireless-earbuds"
+  ],
+  "notes": "batteryHours for headsets is the Bluetooth-mode figure."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "focal",
+  "displayName": "Focal",
+  "accentHex": "#B5121B",
+  "bluetoothCompanyIDs": [],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "focal bathys",
+    "bathys"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": null,
+    "extra": [
+      {
+        "en": "Silent / Soft",
+        "tr": "Sessiz / Yumuşak",
+        "note": "Bathys MG noise cancellation levels"
+      }
+    ],
+    "off": null
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "focal-bathys",
+      "name": "Focal Bathys",
+      "btNamePatterns": [
+        "focal bathys",
+        "bathys"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX Adaptive"
+      ],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.focal.com/products/bathys"
+      ]
+    },
+    {
+      "id": "focal-bathys-mg",
+      "name": "Focal Bathys MG",
+      "btNamePatterns": [
+        "focal bathys mg",
+        "bathys mg"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.focal.com/products/bathys-mg"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.focal.com/products/bathys",
+    "https://www.focal.com/products/bathys-mg"
+  ],
+  "notes": ""
+}

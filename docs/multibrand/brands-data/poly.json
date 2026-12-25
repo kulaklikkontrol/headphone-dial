@@ -1,0 +1,130 @@
+{
+  "id": "poly",
+  "displayName": "Poly (Plantronics)",
+  "accentHex": "#EB3A3A",
+  "bluetoothCompanyIDs": [
+    "0x0055"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "poly voyager",
+    "plantronics",
+    "voyager"
+  ],
+  "companionApp": null,
+  "terms": {
+    "anc": {
+      "en": "Active Noise Cancellation",
+      "tr": "Aktif Gürültü Engelleme",
+      "trSource": "translation"
+    },
+    "ambient": {
+      "en": "Transparency",
+      "tr": "Şeffaflık",
+      "trSource": "translation"
+    },
+    "adaptive": {
+      "en": "Adaptive",
+      "tr": "Uyarlanabilir",
+      "trSource": "translation"
+    },
+    "extra": [],
+    "off": {
+      "en": "Off",
+      "tr": "Kapalı",
+      "trSource": "translation"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public control-protocol specification seen on the pages used (not exhaustively searched)."
+  },
+  "pairingMode": null,
+  "multipointHowTo": null,
+  "models": [
+    {
+      "id": "poly-voyager-free-60",
+      "name": "Poly Voyager Free 60",
+      "btNamePatterns": [
+        "poly voyager free 60",
+        "poly vfree 60",
+        "voyager free 60"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.hp.com/us-en/poly/headsets/bluetooth-headsets-and-earbuds/voyager-free-60.html"
+      ]
+    },
+    {
+      "id": "poly-voyager-surround-80",
+      "name": "Poly Voyager Surround 80",
+      "btNamePatterns": [
+        "poly voyager surround 80",
+        "poly vsurround 80",
+        "voyager surround 80"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "adaptive"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.hp.com/emea_middle_east-en/poly/headsets/bluetooth-headsets-and-earbuds/voyager-surround-series.html"
+      ]
+    },
+    {
+      "id": "poly-voyager-focus-2",
+      "name": "Poly Voyager Focus 2",
+      "btNamePatterns": [
+        "poly voyager focus 2",
+        "poly vfocus2",
+        "voyager focus 2"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "off"
+      ],
+      "multipoint": null,
+      "codecs": [],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {},
+      "sources": [
+        "https://www.hp.com/us-en/poly/headsets/bluetooth-headsets-and-earbuds/voyager-focus-2.html"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://www.hp.com/emea_middle_east-en/poly/headsets/bluetooth-headsets-and-earbuds/voyager-surround-series.html",
+    "https://www.hp.com/us-en/poly/headsets/bluetooth-headsets-and-earbuds/voyager-focus-2.html",
+    "https://www.hp.com/us-en/poly/headsets/bluetooth-headsets-and-earbuds/voyager-free-60.html"
+  ],
+  "notes": "Short \"vfree/vfocus\" name variants are guesses at the advertised name; verify on a device."
+}

@@ -1,0 +1,884 @@
+{
+  "id": "sony",
+  "displayName": "Sony",
+  "accentHex": "#000000",
+  "bluetoothCompanyIDs": [
+    "0x012D"
+  ],
+  "usbVendorIDs": [],
+  "nameMarkers": [
+    "wh-1000xm",
+    "wf-1000xm",
+    "linkbuds",
+    "wh-ch720n",
+    "ult wear",
+    "wh-xb910n",
+    "wf-c700n",
+    "wf-c710n",
+    "wf-c510"
+  ],
+  "companionApp": {
+    "name": "Sony | Sound Connect",
+    "ios": null,
+    "android": null,
+    "mac": null
+  },
+  "terms": {
+    "anc": {
+      "en": "Noise canceling",
+      "tr": "Gürültü engelleme",
+      "trSource": "official"
+    },
+    "ambient": {
+      "en": "Ambient Sound Mode",
+      "tr": "Ortam Sesi Modu",
+      "trSource": "official"
+    },
+    "adaptive": {
+      "en": "Adaptive Sound Control",
+      "tr": "Uyarlanabilir Ses Kontrolü",
+      "trSource": "official"
+    },
+    "extra": [
+      {
+        "en": "Auto Ambient Sound",
+        "tr": "Otomatik Ortam Sesi",
+        "trSource": "translation",
+        "note": "WH-1000XM6, WF-1000XM6, LinkBuds Fit: adjusts ambient sound level automatically"
+      },
+      {
+        "en": "Auto NC Optimizer",
+        "tr": "Otomatik NC Optimize Edici",
+        "trSource": "translation",
+        "note": "WH-1000XM4/XM5/XM6, LinkBuds Fit"
+      },
+      {
+        "en": "Speak-to-Chat",
+        "tr": "Speak-to-Chat",
+        "trSource": "official",
+        "note": "Not on WH-CH720N, ULT WEAR"
+      },
+      {
+        "en": "Quick Attention Mode",
+        "tr": "Hızlı Dikkat Modu",
+        "trSource": "official",
+        "note": "WH-1000XM4/XM5/XM6, WF-1000XM4/XM5/XM6, LinkBuds S, ULT WEAR"
+      }
+    ],
+    "off": {
+      "en": "OFF",
+      "tr": "KAPALI"
+    }
+  },
+  "openControlSpec": {
+    "exists": false,
+    "url": null,
+    "note": "No official public Sony headphone control protocol spec. Several models (WH-1000XM6, WF-1000XM5, WF-1000XM6, LinkBuds S/Fit/Open) officially reference Google Fast Pair, whose spec is public: https://developers.google.com/nearby/fast-pair (pairing/battery only, not mode control)."
+  },
+  "pairingMode": {
+    "en": "On first use the headset enters pairing mode automatically. Otherwise: over-ear — hold the power (XM4: ~7 s; XM5/CH720N: ~5 s) or Bluetooth button (XM6/ULT WEAR: ~5 s) until the indicator flashes blue twice repeatedly; earbuds with case button — units in case, lid open, hold the case pairing button ~5 s. Pairing mode ends after 5 minutes.",
+    "tr": "İlk kullanımda kulaklık otomatik olarak eşleştirme moduna girer. Aksi halde: kulak üstü modellerde gösterge mavi renkte art arda iki kez yanıp sönene kadar güç (XM4: ~7 sn; XM5/CH720N: ~5 sn) veya Bluetooth düğmesini (XM6/ULT WEAR: ~5 sn) basılı tutun; kılıf düğmeli kulak içi modellerde birimler kılıftayken ve kapak açıkken kılıfın arkasındaki eşleştirme düğmesini ~5 sn basılı tutun. Eşleştirme modu 5 dakika sonra sona erer.",
+    "source": "https://helpguide.sony.net/mdr/wh1000xm5/v1/en/print.pdf"
+  },
+  "multipointHowTo": {
+    "en": "Most models: turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app. WF-1000XM5, WF-1000XM6, LinkBuds Fit, LinkBuds Open: no toggle needed — pair both devices and connect to each.",
+    "tr": "Çoğu modelde: Sony | Sound Connect uygulamasında [Connect to 2 devices simultaneously] öğesini açın. WF-1000XM5, WF-1000XM6, LinkBuds Fit, LinkBuds Open: ayar gerekmez — iki cihazı eşleştirip her birine bağlayın.",
+    "source": "https://helpguide.sony.net/mdr/wh1000xm5/v1/en/print.pdf"
+  },
+  "models": [
+    {
+      "id": "sony-wh-1000xm2",
+      "name": "Sony WH-1000XM2",
+      "btNamePatterns": [
+        "wh-1000xm2"
+      ],
+      "form": "overEar",
+      "modes": [
+        "anc",
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD",
+        "LDAC"
+      ],
+      "batteryHours": null,
+      "year": null,
+      "wearDetection": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://helpguide.sony.net/mdr/wh1000xm2/v1/en/index.html",
+        "https://helpguide.sony.net/mdr/wh1000xm2/v1/en/contents/TP0001513209.html"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm3",
+      "name": "Sony WH-1000XM3",
+      "btNamePatterns": [
+        "wh-1000xm3"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "aptX",
+        "aptX HD",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 24,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC/AMBIENT button. Each press cycles: Ambient Sound Mode ON, NC/Ambient Sound Mode OFF, Noise canceling ON.",
+          "tr": "NC/AMBIENT düğmesine basın. Her basışta sırasıyla değişir: Ortam Sesi Modu AÇIK, Gürültü engelleme/Ortam Sesi Modu KAPALI, Gürültü engelleme AÇIK."
+        },
+        "pairing": {
+          "en": "With the headset off, press and hold the power button for about 7 seconds until the indicator flashes blue twice repeatedly and you hear \"Bluetooth pairing\".",
+          "tr": "Mikrofonlu kulaklık kapalıyken, gösterge art arda ikişer kez mavi yanıp sönene ve \"Bluetooth pairing\" sesini duyana kadar güç düğmesini yaklaşık 7 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair the headset with both devices, connect the music player (A2DP), then connect the phone (HFP/HSP).",
+          "tr": "Mikrofonlu kulaklığı her iki aygıtla eşleştirin, önce müzik çalarla (A2DP), ardından telefonla (HFP/HSP) bağlantı kurun."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/wh1000xm3/v1/en/print.pdf"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm4",
+      "name": "WH-1000XM4",
+      "btNamePatterns": [
+        "wh-1000xm4"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the CUSTOM button. Each press cycles Ambient Sound Mode: ON → Noise canceling OFF/Ambient Sound Mode OFF → Noise canceling ON (voice guidance announces each).",
+          "tr": "CUSTOM düğmesine basın. Her basışta Ortam Sesi Modu: AÇIK → Gürültü engelleme KAPALI/Ortam Sesi Modu KAPALI → Gürültü engelleme AÇIK sırasıyla değişir (sesli yönlendirme duyurur)."
+        },
+        "pairing": {
+          "en": "With the headset off, press and hold the power button for about 7 seconds. The indicator flashes blue twice repeatedly and voice guidance says “Bluetooth pairing”.",
+          "tr": "Mikrofonlu kulaklık kapalıyken güç düğmesini yaklaşık 7 saniye basılı tutun. Gösterge mavi renkte art arda iki kez yanıp söner ve “Bluetooth pairing” sesli yönlendirmesi duyulur."
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device. Note: LDAC cannot be used while connected to 2 devices.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın. Not: 2 cihaza bağlıyken LDAC kullanılamaz."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/wh1000xm4/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/wh1000xm4/v1/en/index.html"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm5",
+      "name": "WH-1000XM5",
+      "btNamePatterns": [
+        "wh-1000xm5"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC/AMB (noise canceling/Ambient Sound Mode) button. Each press toggles Ambient Sound Mode: ON ↔ Noise canceling function: ON (the pattern, including OFF, can be changed in the Sony | Sound Connect app).",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için NC/AMB düğmesine basın. Düğmeye her basıldığında, işlev Ortam Sesi Modu: AÇIK ↔ Gürültü engelleme işlevi: AÇIK şeklinde değişiklik gösterir."
+        },
+        "pairing": {
+          "en": "With the headset off, press and hold the power button for about 5 seconds. The indicator (blue) flashes twice in a row and voice guidance says “Pairing”. (First pairing starts automatically when turned on.)",
+          "tr": "Mikrofonlu kulaklık kapalıyken, manuel olarak eşleştirme moduna girmek için (güç) düğmesini yaklaşık 5 saniye süreyle basılı tutun. Gösterge (mavi) arka arkaya iki kez yanıp söner. (İlk eşleştirme açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/wh1000xm5/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/wh1000xm5/v1/en/index.html",
+        "https://helpguide.sony.net/mdr/wh1000xm5/v1/tr/print.pdf"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm6",
+      "name": "WH-1000XM6",
+      "btNamePatterns": [
+        "wh-1000xm6"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Auto Ambient Sound"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC/AMB (noise canceling/Ambient Sound Mode) button. Each press toggles Ambient Sound Mode: ON ↔ Noise canceling function: ON (the pattern, including OFF, can be changed in the Sony | Sound Connect app).",
+          "tr": "NC/AMB (gürültü engelleme/Ortam Sesi Modu) düğmesine basın. Her basışta Ortam Sesi Modu: AÇIK ↔ Gürültü engelleme işlevi: AÇIK arasında geçiş yapılır (KAPALI dahil düzen Sony | Sound Connect uygulamasından değiştirilebilir)."
+        },
+        "pairing": {
+          "en": "Press and hold the Bluetooth button for about 5 seconds or more until the indicator flashes blue twice repeatedly and voice guidance says “Pairing”. (First pairing starts automatically when turned on.)",
+          "tr": "Gösterge (mavi) art arda iki kez yanıp sönene ve “Pairing” sesli yönlendirmesi duyulana kadar Bluetooth düğmesini yaklaşık 5 saniye veya daha uzun süre basılı tutun. (İlk eşleştirme açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2984/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2984/v1/en/index.html",
+        "https://support.google.com/android/answer/9417604"
+      ]
+    },
+    {
+      "id": "sony-wf-1000xm3",
+      "name": "Sony WF-1000XM3",
+      "btNamePatterns": [
+        "wf-1000xm3"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": false,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left unit's touch sensor to switch between noise canceling and Ambient Sound Mode.",
+          "tr": "Gürültü engelleme ile Ortam Sesi Modu arasında geçiş yapmak için sol birimin dokunmatik sensörüne dokunun."
+        },
+        "pairing": {
+          "en": "Put both units in your ears, then hold your fingers on both touch sensors for about 7 seconds until you hear \"Bluetooth pairing\".",
+          "tr": "Her iki birimi kulaklarınıza takın, ardından \"Bluetooth pairing\" sesini duyana kadar parmaklarınızı her iki dokunmatik sensörün üzerinde yaklaşık 7 saniye tutun."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/wf1000xm3/v1/en/print.pdf"
+      ]
+    },
+    {
+      "id": "sony-wf-1000xm4",
+      "name": "WF-1000XM4",
+      "btNamePatterns": [
+        "wf-1000xm4"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the touch sensor on the left unit. Each tap toggles Noise canceling function: ON ↔ Ambient Sound Mode: ON (OFF can be added in the Sony | Sound Connect app).",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için sol birimdeki dokunmatik sensöre dokunun. Her dokunuşta Gürültü engelleme işlevi: AÇIK ↔ Ortam Sesi Modu: AÇIK arasında geçiş yapılır (KAPALI, Sony | Sound Connect uygulamasından eklenebilir)."
+        },
+        "pairing": {
+          "en": "Wear both units, then hold your fingers on the touch sensors of both units for about 5 seconds until voice guidance says “Bluetooth pairing”. (First pairing starts automatically when taken out of the case.)",
+          "tr": "Her iki birimi takın, ardından “Bluetooth pairing” sesli yönlendirmesi duyulana kadar iki birimin dokunmatik sensörlerine yaklaşık 5 saniye parmaklarınızla dokunup basılı tutun. (İlk eşleştirme kılıftan çıkarınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/wf1000xm4/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/wf1000xm4/v1/en/index.html"
+      ]
+    },
+    {
+      "id": "sony-wf-1000xm5",
+      "name": "WF-1000XM5",
+      "btNamePatterns": [
+        "wf-1000xm5"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the touch sensor on the left unit. Each tap toggles Noise canceling function: ON ↔ Ambient Sound Mode: ON (OFF can be added in the Sony | Sound Connect app).",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için sol mikrofonlu kulaklık birimindeki dokunmatik sensöre dokunun. Her dokunuşta Gürültü engelleme işlevi: AÇIK ↔ Ortam Sesi Modu: AÇIK arasında geçiş yapılır."
+        },
+        "pairing": {
+          "en": "Put both units in the charging case and, with the lid open, press and hold the pairing button on the back of the case for about 5 seconds or more until the indicator flashes blue. (First pairing starts automatically when the case is opened.)",
+          "tr": "Her iki birimi şarj kılıfına yerleştirin. Şarj kılıfı kapağı açıkken, şarj kılıfının arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun; gösterge mavi yanıp söner. (İlk eşleştirme kılıf açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Pair the headset with both devices, then connect it to the first device and then to the second; it stays connected to both.",
+          "tr": "Mikrofonlu kulaklığı her iki cihazla eşleştirin; ardından önce birinci, sonra ikinci cihaza bağlayın. Kulaklık ikisine birden bağlı kalır."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2963/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2963/v1/en/index.html",
+        "https://helpguide.sony.net/mdr/2963/v1/tr/print.pdf",
+        "https://support.google.com/android/answer/9417604"
+      ]
+    },
+    {
+      "id": "sony-wf-1000xm6",
+      "name": "WF-1000XM6",
+      "btNamePatterns": [
+        "wf-1000xm6"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Auto Ambient Sound"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the touch sensor on the left unit. Each tap toggles Noise canceling function: ON ↔ Ambient Sound Mode: ON (OFF can be added in the Sony | Sound Connect app).",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için sol birimdeki dokunmatik sensöre dokunun. Her dokunuşta Gürültü engelleme işlevi: AÇIK ↔ Ortam Sesi Modu: AÇIK arasında geçiş yapılır (KAPALI, Sony | Sound Connect uygulamasından eklenebilir)."
+        },
+        "pairing": {
+          "en": "Put both units in the charging case and, with the lid open, press and hold the pairing button on the back of the case for about 5 seconds or more until the indicator flashes blue. (First pairing starts automatically when the case is opened.)",
+          "tr": "Her iki birimi şarj kılıfına yerleştirin. Şarj kılıfı kapağı açıkken, şarj kılıfının arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun; gösterge mavi yanıp söner. (İlk eşleştirme kılıf açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Pair the headset with both devices, then connect it to the first device and then to the second; it stays connected to both.",
+          "tr": "Mikrofonlu kulaklığı her iki cihazla eşleştirin; ardından önce birinci, sonra ikinci cihaza bağlayın. Kulaklık ikisine birden bağlı kalır."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2985/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2985/v1/en/index.html",
+        "https://support.google.com/android/answer/9417604"
+      ]
+    },
+    {
+      "id": "sony-linkbuds-s",
+      "name": "LinkBuds S",
+      "btNamePatterns": [
+        "linkbuds s"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 6,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the touch sensor on the left unit. Each tap toggles Noise canceling function: ON ↔ Ambient Sound Mode: ON (OFF can be added in the Sony | Sound Connect app).",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için sol birimdeki dokunmatik sensöre dokunun. Her dokunuşta Gürültü engelleme işlevi: AÇIK ↔ Ortam Sesi Modu: AÇIK arasında geçiş yapılır (KAPALI, Sony | Sound Connect uygulamasından eklenebilir)."
+        },
+        "pairing": {
+          "en": "Put both units in the charging case and, with the lid open, press and hold the pairing button on the back of the case for about 5 seconds or more until the indicator flashes blue. (First pairing starts automatically when the case is opened.)",
+          "tr": "Her iki birimi şarj kılıfına yerleştirin. Şarj kılıfının kapağı açıkken şarj kılıfının arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun; gösterge mavi yanıp söner."
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/linkbudss/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/linkbudss/v1/en/index.html",
+        "https://helpguide.sony.net/mdr/linkbudss/v1/tr/print.pdf",
+        "https://support.google.com/android/answer/9417604"
+      ]
+    },
+    {
+      "id": "sony-linkbuds-fit",
+      "name": "LinkBuds Fit",
+      "btNamePatterns": [
+        "linkbuds fit"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off",
+        "extra:Auto Ambient Sound"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 5.5,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left unit, or the area near your ear, twice quickly. Each double-tap toggles Ambient Sound Mode: ON ↔ Noise canceling function: ON (OFF can be added in the Sony | Sound Connect app).",
+          "tr": "Sol birime veya kulağınızın yakınındaki bölgeye hızlıca iki kez dokunun. Her çift dokunuşta Ortam Sesi Modu: AÇIK ↔ Gürültü engelleme işlevi: AÇIK arasında geçiş yapılır (KAPALI, Sony | Sound Connect uygulamasından eklenebilir)."
+        },
+        "pairing": {
+          "en": "Put both units in the charging case and, with the lid open, press and hold the pairing button on the back of the case for about 5 seconds or more until the indicator flashes blue. (First pairing starts automatically when the case is opened.)",
+          "tr": "Her iki birimi şarj kılıfına yerleştirin. Şarj kılıfı kapağı açıkken, şarj kılıfının arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun; gösterge mavi yanıp söner. (İlk eşleştirme kılıf açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Pair the headset with both devices, then connect it to the first device and then to the second; it stays connected to both.",
+          "tr": "Mikrofonlu kulaklığı her iki cihazla eşleştirin; ardından önce birinci, sonra ikinci cihaza bağlayın. Kulaklık ikisine birden bağlı kalır."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2975/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2975/v1/en/index.html",
+        "https://support.google.com/android/answer/9417604"
+      ]
+    },
+    {
+      "id": "sony-linkbuds-open",
+      "name": "LinkBuds Open",
+      "btNamePatterns": [
+        "linkbuds open"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LC3"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8,
+      "caseHours": null,
+      "googleFastPair": true,
+      "buttonSteps": {
+        "pairing": {
+          "en": "Put both units in the charging case and, with the lid open, press and hold the pairing button on the back of the case for about 5 seconds or more until the indicator flashes blue. (First pairing starts automatically when the case is opened.)",
+          "tr": "Her iki birimi şarj kılıfına yerleştirin. Şarj kılıfı kapağı açıkken, şarj kılıfının arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun; gösterge mavi yanıp söner. (İlk eşleştirme kılıf açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Pair the headset with both devices, then connect it to the first device and then to the second; it stays connected to both.",
+          "tr": "Mikrofonlu kulaklığı her iki cihazla eşleştirin; ardından önce birinci, sonra ikinci cihaza bağlayın. Kulaklık ikisine birden bağlı kalır."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2964/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2964/v1/en/index.html",
+        "https://support.google.com/android/answer/9417604"
+      ]
+    },
+    {
+      "id": "sony-linkbuds-clip",
+      "name": "Sony LinkBuds Clip",
+      "btNamePatterns": [
+        "linkbuds clip",
+        "wf-lc900"
+      ],
+      "form": "openEar",
+      "year": null,
+      "modes": [],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": null,
+      "caseHours": 37,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Double-tap the left unit to switch listening mode: Standard, Voice boost, Sound leakage reduction.",
+          "tr": "Dinleme modunu değiştirmek için sol birime iki kez dokunun: Standart, Ses yükseltme, Ses sızıntısını azaltma."
+        },
+        "pairing": {
+          "en": "Put the units in the charging case and leave the lid open. Press and hold the pairing button on the back of the case for about 5 seconds or more.",
+          "tr": "Birimleri şarj kılıfına yerleştirin ve kapağı açık bırakın. Kılıfın arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süre basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair the headset with 2 devices. Connect the first device, then connect the second device.",
+          "tr": "Mikrofonlu kulaklığı 2 aygıtla eşleştirin. Önce birinci aygıtla, ardından ikinci aygıtla Bluetooth bağlantısı kurun."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2999/v1/en/print.pdf",
+        "https://www.sony.co.uk/headphones/gallery"
+      ]
+    },
+    {
+      "id": "sony-wh-ch720n",
+      "name": "WH-CH720N",
+      "btNamePatterns": [
+        "wh-ch720n"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 35,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC/AMB (noise canceling/Ambient Sound Mode) button. Each press toggles Ambient Sound Mode: ON ↔ Noise canceling function: ON (the pattern, including OFF, can be changed in the Sony | Sound Connect app).",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için NC/AMB (gürültü engelleme/Ortam Sesi Modu) düğmesine basın. Her basışta Ortam Sesi Modu: AÇIK ↔ Gürültü engelleme işlevi: AÇIK arasında geçiş yapılır."
+        },
+        "pairing": {
+          "en": "With the headset off, press and hold the power button for about 5 seconds or more until the indicator (blue) flashes twice in a row. (First pairing starts automatically when turned on.)",
+          "tr": "Mikrofonlu kulaklık kapalıyken, manuel olarak eşleştirme moduna girmek için (güç) düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun. Gösterge (mavi) arka arkaya iki kez yanıp söner."
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2966/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2966/v1/en/index.html",
+        "https://helpguide.sony.net/mdr/2966/v1/tr/print.pdf"
+      ]
+    },
+    {
+      "id": "sony-wh-xb910n",
+      "name": "Sony WH-XB910N",
+      "btNamePatterns": [
+        "wh-xb910n"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC/AMB button to switch between Noise canceling ON and Ambient Sound Mode ON.",
+          "tr": "Gürültü engelleme AÇIK ile Ortam Sesi Modu AÇIK arasında geçiş yapmak için NC/AMB düğmesine basın."
+        },
+        "pairing": {
+          "en": "With the headset off, press and hold the power button for about 5 seconds until the indicator flashes blue twice repeatedly and you hear \"Bluetooth pairing\".",
+          "tr": "Mikrofonlu kulaklık kapalıyken, gösterge art arda ikişer kez mavi yanıp sönene ve \"Bluetooth pairing\" sesini duyana kadar güç düğmesini yaklaşık 5 saniye basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair with 2 devices, connect the device with the app, turn on [Connect to 2 devices simultaneously] in Sony | Headphones Connect, then connect the second device.",
+          "tr": "Mikrofonlu kulaklığı 2 aygıtla eşleştirin, uygulamanın yüklü olduğu aygıtla bağlantı kurun, \"Sony | Headphones Connect\" uygulamasında [Connect to 2 devices simultaneously] öğesini açın, ardından ikinci aygıtla bağlantı kurun."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/whxb910n/v1/en/print.pdf"
+      ]
+    },
+    {
+      "id": "sony-wf-c510",
+      "name": "Sony WF-C510",
+      "btNamePatterns": [
+        "wf-c510"
+      ],
+      "form": "inEar",
+      "modes": [
+        "ambient",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "batteryHours": 11,
+      "year": null,
+      "wearDetection": null,
+      "caseHours": null,
+      "googleFastPair": null,
+      "sources": [
+        "https://helpguide.sony.net/mdr/2982/v1/en/print.pdf"
+      ]
+    },
+    {
+      "id": "sony-wf-c700n",
+      "name": "Sony WF-C700N",
+      "btNamePatterns": [
+        "wf-c700n"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": null,
+      "batteryHours": 7.5,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the button on the left unit. Each press switches: Ambient Sound Mode ON, Noise canceling ON.",
+          "tr": "Gürültü engelleme işlevinin ayarlarını değiştirmek için sol mikrofonlu kulaklık birimindeki düğmeye basın. Düğmeye her basıldığında, işlev aşağıdaki şekilde değişiklik gösterir: Ortam Sesi Modu: AÇIK / Gürültü engelleme işlevi: AÇIK."
+        },
+        "pairing": {
+          "en": "Put the units in the charging case and leave the lid open. Press and hold the pairing button on the back of the case for about 5 seconds or more.",
+          "tr": "Mikrofonlu kulaklık birimlerini şarj kılıfına yerleştirin. Şarj kılıfı kapağını açık bırakın. Şarj kılıfı kapağı açıkken, şarj kılıfının arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süreyle basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair with 2 devices, connect the device with the app, turn on [Connect to 2 devices simultaneously] in Sony | Headphones Connect, then connect the second device.",
+          "tr": "Mikrofonlu kulaklığı 2 aygıtla sırasıyla eşleştirin. “Sony | Headphones Connect” uygulamasının yüklü olduğu aygıtı, mikrofonlu kulaklıkla bir Bluetooth bağlantısı kurmak için çalıştırın. [Connect to 2 devices simultaneously] öğesini “Sony | Headphones Connect” uygulamasıyla açın. Mikrofonlu kulaklıkla bir Bluetooth bağlantısı kurmak için ikinci aygıtı çalıştırın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2968/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2968/v1/tr/contents/TP1000784540.html",
+        "https://helpguide.sony.net/mdr/2968/v1/tr/contents/TP1000785223.html",
+        "https://helpguide.sony.net/mdr/2968/v1/tr/contents/TP1001273509.html",
+        "https://www.sony.co.uk/headphones/products/wf-c700n/spec"
+      ]
+    },
+    {
+      "id": "sony-wf-c710n",
+      "name": "Sony WF-C710N",
+      "btNamePatterns": [
+        "wf-c710n"
+      ],
+      "form": "inEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 8.5,
+      "caseHours": 30,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Tap the left unit's touch sensor to switch between Ambient Sound Mode and noise canceling.",
+          "tr": "Ortam Sesi Modu ile gürültü engelleme arasında geçiş yapmak için sol birimin dokunmatik sensörüne dokunun."
+        },
+        "pairing": {
+          "en": "Put the units in the charging case and leave the lid open. Press and hold the pairing button on the back of the case for about 5 seconds or more.",
+          "tr": "Birimleri şarj kılıfına yerleştirin ve kapağı açık bırakın. Kılıfın arkasındaki eşleştirme düğmesini yaklaşık 5 saniye ya da daha uzun süre basılı tutun."
+        },
+        "multipoint": {
+          "en": "Pair the headset with 2 devices. Connect the first device, then connect the second device.",
+          "tr": "Mikrofonlu kulaklığı 2 aygıtla eşleştirin. Önce birinci aygıtla, ardından ikinci aygıtla Bluetooth bağlantısı kurun."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2986/v1/en/print.pdf",
+        "https://www.sony.co.uk/headphones/products/wf-c710n/spec",
+        "https://www.sony.co.uk/headphones/products/wf-c710n?sku=wfc710np.ce7"
+      ]
+    },
+    {
+      "id": "sony-ult-wear",
+      "name": "ULT WEAR",
+      "btNamePatterns": [
+        "ult wear"
+      ],
+      "form": "overEar",
+      "year": null,
+      "modes": [
+        "anc",
+        "ambient",
+        "adaptive",
+        "off"
+      ],
+      "multipoint": true,
+      "codecs": [
+        "SBC",
+        "AAC",
+        "LDAC"
+      ],
+      "wearDetection": true,
+      "batteryHours": 30,
+      "caseHours": null,
+      "googleFastPair": null,
+      "buttonSteps": {
+        "switchMode": {
+          "en": "Press the NC/AMB (noise canceling/Ambient Sound Mode) button. Each press toggles Ambient Sound Mode: ON ↔ Noise canceling function: ON (the pattern, including OFF, can be changed in the Sony | Sound Connect app).",
+          "tr": "NC/AMB (gürültü engelleme/Ortam Sesi Modu) düğmesine basın. Her basışta Ortam Sesi Modu: AÇIK ↔ Gürültü engelleme işlevi: AÇIK arasında geçiş yapılır (KAPALI dahil düzen Sony | Sound Connect uygulamasından değiştirilebilir)."
+        },
+        "pairing": {
+          "en": "Press and hold the Bluetooth button for about 5 seconds or more until the indicator flashes blue twice repeatedly and voice guidance says “Pairing”. (First pairing starts automatically when turned on.)",
+          "tr": "Gösterge (mavi) art arda iki kez yanıp sönene ve “Pairing” sesli yönlendirmesi duyulana kadar Bluetooth düğmesini yaklaşık 5 saniye veya daha uzun süre basılı tutun. (İlk eşleştirme açılınca otomatik başlar.)"
+        },
+        "multipoint": {
+          "en": "Turn on [Connect to 2 devices simultaneously] in the Sony | Sound Connect app, then pair and connect the second device.",
+          "tr": "[Connect to 2 devices simultaneously] öğesini “Sony | Sound Connect” (eski adıyla Headphones Connect) uygulamasıyla açın, ardından ikinci cihazı eşleştirip bağlayın."
+        }
+      },
+      "sources": [
+        "https://helpguide.sony.net/mdr/2981/v1/en/print.pdf",
+        "https://helpguide.sony.net/mdr/2981/v1/en/index.html"
+      ]
+    }
+  ],
+  "sources": [
+    "https://bitbucket.org/bluetooth-SIG/public/raw/main/assigned_numbers/company_identifiers/company_identifiers.yaml",
+    "https://helpguide.sony.net/mdr/hpc/v1/en/print.pdf",
+    "https://helpguide.sony.net/mdr/wh1000xm5/v1/en/print.pdf",
+    "https://helpguide.sony.net/mdr/wh1000xm5/v1/tr/print.pdf",
+    "https://developers.google.com/nearby/fast-pair",
+    "https://support.google.com/android/answer/9417604"
+  ],
+  "notes": "All facts from official helpguide.sony.net guides (EN; TR where available: WH-1000XM5, WF-1000XM5, LinkBuds S, WH-CH720N). Companion app renamed from 'Sony | Headphones Connect' to 'Sony | Sound Connect' (Oct 2024); TR guides still show old name. year=null and caseHours=null everywhere: sony.com spec pages returned HTTP 403, not verified. googleFastPair=null for WH-1000XM4, WH-1000XM5, WF-1000XM4, WH-CH720N, ULT WEAR (not mentioned in their guides). WH-CH720N wearDetection=null (guide has no wear sensor mention; likely false). LinkBuds Open has no NC/Ambient modes (modes=[]). Battery = max hours with NC ON (AAC); WH-1000XM5 SBC 28 h; LinkBuds Fit 5.5 h AAC; LinkBuds Open 8 h (no NC). USB VID 0x054C (Sony) not verified from an official source, left empty. Default BT names = model names per guides (e.g. 'WH-1000XM5', 'LinkBuds S', 'ULT WEAR'); 'Auto Ambient Sound'/'Auto NC Optimizer' TR are translations. WH-1000XM6 also supports Windows Swift Pair. TR step texts for models without a TR guide are translations based on official TR phrasing."
+}
