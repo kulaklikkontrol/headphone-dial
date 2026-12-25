@@ -58,4 +58,55 @@ final class RowLayoutTests: XCTestCase {
             }
         }
     }
+
+    // MARK: Profile buttons in the menu, 1.8 (46)
+
+    /// The menu is 340 points wide with a margin of 16 on both sides.
+    private let menuRow: CGFloat = 308
+
+    private func profiles(_ names: [String]) -> [HeadphoneProfile] {
+        names.map { HeadphoneProfile(name: $0, symbol: "briefcase.fill", noiseMode: .noiseCancelling) }
+    }
+
+    private func chip(_ profile: HeadphoneProfile) -> CGSize {
+        NSHostingController(rootView: ProfileChip(profile: profile, on: false)).sizeThatFits(in: CGSize(width: 2000, height: 1000))
+    }
+
+    private func menuRows(_ profiles: [HeadphoneProfile]) -> CGSize {
+        NSHostingController(rootView: ProfileChipRows(profiles: profiles, activeID: nil) { _ in }.frame(width: menuRow))
+            .sizeThatFits(in: CGSize(width: menuRow, height: 2000))
+    }
+
+    /// In Spanish the fourth default profile was outside the menu, and nothing showed that it was there.
+    func testTheMenuShowsEveryDefaultProfileInEveryLanguage() throws {
+        var wrapped: [String] = []
+        for language in ["tr", "en", "de", "fr", "es", "it", "ja", "zh-Hans"] {
+            let texts = try table(language)
+            let names = try ["Ofis", "Yolda", "Odak", "Görüşme"].map { language == "tr" ? texts[$0] ?? $0 : try XCTUnwrap(texts[$0], $0) }
+            let all = profiles(names)
+            let chips = all.map(chip)
+            for (name, size) in zip(names, chips) { XCTAssertLessThanOrEqual(size.width, menuRow, "\(language): \(name)") }
+            let line = try XCTUnwrap(chips.map(\.height).max())
+            // Rows filled from the left, as many chips in each as fit.
+            var rows = 1, used: CGFloat = 0
+            for size in chips {
+                if used > 0, used + 6 + size.width > menuRow { rows += 1; used = size.width } else { used += (used > 0 ? 6 : 0) + size.width }
+            }
+            XCTAssertEqual(menuRows(all).height, CGFloat(rows) * line + CGFloat(rows - 1) * 6, accuracy: 0.5, language)
+            if rows > 1 { wrapped.append(language) }
+        }
+        XCTAssertEqual(Set(wrapped).intersection(["es", "fr"]), ["es", "fr"], "These two need a second row")
+    }
+
+    func testALongProfileNameIsShortenedToTheMenuWidth() {
+        let long = profiles([String(repeating: "Benim uzun profil adım ", count: 6)])
+        XCTAssertGreaterThan(chip(long[0]).width, menuRow)
+        XCTAssertEqual(menuRows(long).height, chip(long[0]).height, accuracy: 0.5, "One line, not several")
+        let chips = NSHostingController(rootView: FlowLayout(spacing: 6) { ProfileChip(profile: long[0], on: false) })
+        XCTAssertLessThanOrEqual(chips.sizeThatFits(in: CGSize(width: menuRow, height: 1000)).width, menuRow)
+    }
+
+    func testManyProfilesDoNotMakeTheMenuTallerThanTheScreen() {
+        XCTAssertEqual(menuRows(profiles((1...60).map { "Profil \($0)" })).height, ProfileChipRows.maxHeight, accuracy: 0.5)
+    }
 }

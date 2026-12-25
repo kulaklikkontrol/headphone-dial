@@ -8,7 +8,7 @@ options:
 settings:
   base:
     MARKETING_VERSION: "1.8"
-    CURRENT_PROJECT_VERSION: "45"
+    CURRENT_PROJECT_VERSION: "46"
     SWIFT_VERSION: "5.0"
     DEVELOPMENT_TEAM: ""   # your own Apple developer team, needed for widgets
     CODE_SIGN_STYLE: Automatic

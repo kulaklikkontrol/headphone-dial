@@ -400,23 +400,49 @@ struct ProfileChips: View {
     @EnvironmentObject var store: ProfileStore
     var body: some View {
         if !store.profiles.isEmpty {
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 6) {
-                    ForEach(store.profiles) { p in
-                        let on = store.activeProfileID == p.id
-                        Button { store.apply(p) } label: {
-                            Label(p.name, systemImage: p.symbol)
-                                .font(.caption.weight(.medium))
-                                .padding(.horizontal, 9).padding(.vertical, 5)
-                                .background(on ? AnyShapeStyle(.tint) : AnyShapeStyle(.quaternary.opacity(0.7)), in: Capsule())
-                                .foregroundStyle(on ? .white : .primary)
-                        }
+            ProfileChipRows(profiles: store.profiles, activeID: store.activeProfileID) { store.apply($0) }
+        }
+    }
+}
+
+/// Every profile in view, on as many rows as the language needs. One row that scrolled sideways hid
+/// the fourth default profile in Spanish and French, with nothing to show that there was more.
+struct ProfileChipRows: View {
+    let profiles: [HeadphoneProfile]
+    let activeID: UUID?
+    let apply: (HeadphoneProfile) -> Void
+
+    /// Four rows and half of the fifth: with more profiles than that the rows scroll, so that the
+    /// menu still fits the screen, and the cut row shows that there is more.
+    static let maxHeight: CGFloat = 128
+
+    var body: some View {
+        ScrollView(.vertical) {
+            FlowLayout(spacing: 6) {
+                ForEach(profiles) { p in
+                    Button { apply(p) } label: { ProfileChip(profile: p, on: activeID == p.id) }
                         .buttonStyle(.plain)
-                        .accessibilityAddTraits(on ? .isSelected : [])
-                    }
+                        .help(p.name)
+                        .accessibilityAddTraits(activeID == p.id ? .isSelected : [])
                 }
             }
         }
+        .scrollBounceBehavior(.basedOnSize)
+        .frame(maxHeight: Self.maxHeight)
+        .fixedSize(horizontal: false, vertical: true)
+    }
+}
+
+struct ProfileChip: View {
+    let profile: HeadphoneProfile
+    let on: Bool
+    var body: some View {
+        Label(profile.name, systemImage: profile.symbol)
+            .font(.caption.weight(.medium))
+            .lineLimit(1)
+            .padding(.horizontal, 9).padding(.vertical, 5)
+            .background(on ? AnyShapeStyle(.tint) : AnyShapeStyle(.quaternary.opacity(0.7)), in: Capsule())
+            .foregroundStyle(on ? .white : .primary)
     }
 }
 
