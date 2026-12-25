@@ -84,6 +84,24 @@ final class WidgetSnapshotTests: XCTestCase {
         XCTAssertTrue(shared.contains("guard WidgetSnapshot.current().appRunning"))
     }
 
+    /// The lock is only worth something when the app holds it and says so; a snapshot without that counts as a crashed app's.
+    func testTheAppHoldsTheLockAndTheBatteryShortcutLooksAtIt() throws {
+        let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        let bridge = try String(contentsOf: root.appendingPathComponent("Sources/WidgetBridge.swift"), encoding: .utf8)
+        func body(_ from: String, _ to: String) throws -> Substring {
+            let start = try XCTUnwrap(bridge.range(of: from)), end = try XCTUnwrap(bridge.range(of: to))
+            return bridge[start.upperBound..<end.lowerBound]
+        }
+        let launch = try body("func start()", "func setNeedsUpdate()")
+        XCTAssertTrue(launch.contains("AppLock.shared.hold()"))
+        XCTAssertTrue(launch.contains("left.connected = false"), "a crash left it as connected")
+        XCTAssertTrue(try body("private func publish()", "static func snapshot(").contains("s.lockHeld = AppLock.shared.hold()"))
+        let intents = try String(contentsOf: root.appendingPathComponent("Shared/Intents.swift"), encoding: .utf8)
+        let battery = try XCTUnwrap(intents.range(of: "struct GetBatteryIntent").map { intents[$0.lowerBound...] })
+        XCTAssertTrue(battery.contains("WidgetSnapshot.current()"))
+        XCTAssertFalse(battery.contains("WidgetSnapshot.load()"))
+    }
+
     /// Long translations: one line, then smaller, then a second line; never a fixed single line.
     func testWidgetButtonsAndEarbudBatteriesMayUseASecondLine() throws {
         let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()

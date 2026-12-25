@@ -1,3 +1,4 @@
+import IOBluetooth
 import XCTest
 import SwiftUI
 
@@ -720,15 +721,32 @@ final class BrandDemoBadgeTests: XCTestCase {
         HeadphoneController.previewMode = true
         let hp = HeadphoneController()
         hp.userDisconnected = true      // should "Cancel" ever end the demo again, it must not connect real headphones here
-        hp.startDemo(brandID: "bose")
-        defer { hp.leaveDemo() }
-        hp.releaseToPhone()
-        hp.connectChosen()
-        XCTAssertEqual(hp.state, .connecting)
-        XCTAssertTrue(hp.audioDevices.isEmpty, "the paired headphones were not even listed")
-        hp.disconnect()
-        XCTAssertTrue(hp.isDemo)
-        XCTAssertEqual(hp.state, .disconnected("Bağlantı kesildi."))
+        let real = PagedDevice()
+        let looks = withPairedHeadphones([real]) {
+            hp.startDemo(brandID: "bose")
+            hp.releaseToPhone()
+            hp.connectChosen()
+            XCTAssertEqual(hp.state, .connecting)
+            XCTAssertTrue(hp.audioDevices.isEmpty, "the paired headphones were not even listed")
+            hp.disconnect()
+            XCTAssertTrue(hp.isDemo)
+            XCTAssertEqual(hp.state, .disconnected("Bağlantı kesildi."))
+            hp.leaveDemo()
+        }
+        XCTAssertEqual(looks, 0, "the demo looked for the real headphones")
+        XCTAssertEqual(real.targets.count + real.blockingPages, 0, "the demo connected the real headphones")
+    }
+
+    /// Runs `body` with these as the Mac's paired headphones and counts how often they were looked up. The real list
+    /// is not read: it differs from Mac to Mac, and macOS ends a test process that reads it without permission.
+    private func withPairedHeadphones(_ devices: [IOBluetoothDevice], _ body: () -> Void) -> Int {
+        var looks = 0
+        let list: @convention(block) (AnyObject) -> NSArray = { _ in looks += 1; return devices as NSArray }
+        let method = class_getClassMethod(IOBluetoothDevice.self, #selector(IOBluetoothDevice.pairedDevices))!
+        let original = method_setImplementation(method, imp_implementationWithBlock(list))
+        defer { method_setImplementation(method, original) }
+        body()
+        return looks
     }
 
     /// "The Headphones tab has the steps" was said for 193 models without any.

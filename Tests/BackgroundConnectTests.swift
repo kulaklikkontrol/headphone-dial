@@ -50,8 +50,12 @@ final class PagedDevice: IOBluetoothDevice {
     }
 
     /// macOS reports how a page ended (the last one unless told otherwise).
-    @MainActor func answer(_ status: IOReturn, page: Int? = nil) async {
-        let target = targets[page ?? targets.count - 1]
+    @MainActor func answer(_ status: IOReturn, page: Int? = nil, file: StaticString = #filePath, line: UInt = #line) async {
+        let page = page ?? targets.count - 1
+        guard targets.indices.contains(page) else {
+            return XCTFail("no page was started in the background", file: file, line: line)
+        }
+        let target = targets[page]
         let selector = NSSelectorFromString("connectionComplete:status:")
         typealias Call = @convention(c) (AnyObject, Selector, AnyObject, IOReturn) -> Void
         unsafeBitCast(target.method(for: selector), to: Call.self)(target, selector, self, status)
@@ -309,6 +313,45 @@ final class BackgroundConnectTests: XCTestCase {
         XCTAssertEqual(hp.state, .connecting)
         clock.advance(HeadphoneController.pageTimeout)
         XCTAssertEqual(hp.state, .disconnected(notFound))
+    }
+
+    /// macOS can answer a cancelled page late, when the next attempt already looks for the headphones.
+    func testACancelledPageThatEndsLateDoesNotEndTheNextAttempt() async {
+        hp.connectSony(device)
+        hp.disconnect()
+        hp.connectSony(device)
+        await device.answer(IOReturn(4), page: 0)
+        XCTAssertEqual(hp.state, .connecting)
+        clock.advance(HeadphoneController.pageTimeout)
+        XCTAssertEqual(hp.state, .disconnected(notFound), "the attempt still ends")
+    }
+
+    /// Shortcuts wait for the connection: the time macOS looks for the headphones comes on top.
+    func testShortcutsKeepWaitingWhileMacOSLooksForTheHeadphones() async throws {
+        hp.connectSony(device)
+        let hp = hp
+        var ended = false
+        let wait = Task { @MainActor in
+            let connected = await hp.waitUntilConnected(0.3)
+            ended = true
+            return connected
+        }
+        try await Task.sleep(nanoseconds: 1_000_000_000)
+        XCTAssertFalse(ended, "macOS still looks for them")
+        await device.answer(IOReturn(4))
+        let connected = await wait.value
+        XCTAssertFalse(connected)
+    }
+
+    /// The menu says that it connects and offers "Cancel"; afterwards it says why the attempt ended.
+    func testTheMenuShowsTheAttemptAndWhyItEnded() throws {
+        let views = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Sources/Views.swift")
+        let text = try String(contentsOf: views, encoding: .utf8)
+        let menu = try XCTUnwrap(text.range(of: "struct MenuBarView").map { String(text[$0.lowerBound...]) })
+        for part in [#"hp\.state == \.connecting \{[^}]*ProgressView\(\)[^}]*Button\("Vazgeç"\) \{ hp\.disconnect\(\) \}"#,
+                     #"case \.disconnected\(let reason\?\) = hp\.state \{\s*Text\(verbatim: reason\)"#] {
+            XCTAssertNotNil(menu.range(of: part, options: .regularExpression), part)
+        }
     }
 
     // MARK: Other headphones
