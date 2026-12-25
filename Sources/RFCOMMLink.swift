@@ -33,8 +33,19 @@ final class RFCOMMLink: NSObject {
     private(set) var device: IOBluetoothDevice?
     private(set) var session = 0
     private(set) var openAttempts = 0
-    /// macOS is looking for the headphones; nothing waits for it.
+    /// macOS is looking for the headphones, or first ends their old connection; nothing waits for it.
     private(set) var isPaging = false
+    /// The old connection is on its way out: its end is what `connect(to:renewing:)` waits for.
+    private var isEndingOldConnection = false
+    private var cancelRenewal: (() -> Void)?
+    /// macOS answers a request to disconnect at once, but the headphones went 0.6 s later, and once only
+    /// after a second request (WH-1000XM5, 25 December 2026).
+    static let disconnectTime: TimeInterval = 4
+    static let disconnectTries = 2
+    /// Between the end of the old connection and the page for the new one; 2 s worked with the WH-1000XM5.
+    static let pageGap: TimeInterval = 2
+    /// The longest time before the page of a renewed connection starts.
+    static let renewalLimit = disconnectTime * Double(disconnectTries) + pageGap
     /// The headphones have just connected; the control channel waits until macOS is done with them.
     var isSettling: Bool { cancelSettling != nil }
     private var cancelSettling: (() -> Void)?
@@ -66,17 +77,67 @@ final class RFCOMMLink: NSObject {
         return !LinkSettling.cameUp(LinkSettling.key(device), after: lost.at)
     }
 
-    func connect(to device: IOBluetoothDevice) {
+    /// `renewing`: ends the Bluetooth connection first and opens a new one (see `needsNewConnection`).
+    func connect(to device: IOBluetoothDevice, renewing: Bool = false) {
         close()
         let owner = beginSession()
         self.device = device
         let attempt = RFCOMMAttempt(link: self, session: owner)
         self.attempt = attempt
 
-        guard !device.isConnected() else {
+        guard device.isConnected() else {
+            page(device, session: owner)
+            return
+        }
+        guard renewing else {
             startSession(after: LinkSettling.remaining(LinkSettling.key(device)))
             return
         }
+        isPaging = true
+        isEndingOldConnection = true
+        disconnectNotification = device.register(forDisconnectNotification: attempt,
+            selector: #selector(RFCOMMAttempt.deviceLost(_:device:)))
+        endOldConnection(session: owner, tries: Self.disconnectTries)
+    }
+
+    /// Asking for the control channel or paging before the headphones are really gone uses the old
+    /// connection again, and macOS goes on refusing.
+    private func endOldConnection(session owner: Int, tries: Int) {
+        guard owner == session, isEndingOldConnection, let device else { return }
+        cancelRenewal = nil
+        guard device.isConnected() else {
+            oldConnectionEnded()
+            return
+        }
+        guard tries > 0 else {
+            fail(L("Kulaklık kontrol kanalı yanıt vermedi."))
+            return
+        }
+        _ = device.closeConnection()
+        cancelRenewal = wait(Self.disconnectTime) { [weak self] in
+            self?.endOldConnection(session: owner, tries: tries - 1)
+        }
+    }
+
+    private func oldConnectionEnded() {
+        isEndingOldConnection = false
+        disconnectNotification?.unregister()
+        disconnectNotification = nil
+        let owner = session
+        cancelRenewal?()
+        cancelRenewal = wait(Self.pageGap) { [weak self] in
+            guard let self, owner == self.session, let device = self.device else { return }
+            self.cancelRenewal = nil
+            // Headphones often come back by themselves.
+            if device.isConnected() {
+                self.pageEnded(session: owner, status: kIOReturnSuccess)
+            } else {
+                self.page(device, session: owner)
+            }
+        }
+    }
+
+    private func page(_ device: IOBluetoothDevice, session owner: Int) {
         // The synchronous call kept the main thread, and with it the menu, until macOS gave up on
         // headphones that are switched off.
         isPaging = true
@@ -112,9 +173,11 @@ final class RFCOMMLink: NSObject {
             return
         }
         let owner = session
-        cancelSettling = MainActor.assumeIsolated {
-            startTimer(delay) { [weak self] in self?.settled(session: owner) }
-        }
+        cancelSettling = wait(delay) { [weak self] in self?.settled(session: owner) }
+    }
+
+    private func wait(_ delay: TimeInterval, _ body: @escaping () -> Void) -> () -> Void {
+        MainActor.assumeIsolated { startTimer(delay) { body() } }
     }
 
     private func settled(session owner: Int) {
@@ -131,6 +194,9 @@ final class RFCOMMLink: NSObject {
         session &+= 1
         opened = false
         isPaging = false
+        isEndingOldConnection = false
+        cancelRenewal?()
+        cancelRenewal = nil
         cancelSettling?()
         cancelSettling = nil
         waitingForSDP = false
@@ -250,6 +316,12 @@ final class RFCOMMLink: NSObject {
 
     fileprivate func deviceEnded(session owner: Int) {
         guard owner == session else { return }
+        guard !isEndingOldConnection else {
+            oldConnectionEnded()
+            return
+        }
+        // Reported late: the pause before the new connection is already running.
+        guard cancelRenewal == nil else { return }
         fail(L("Kulaklık bağlantısı kesildi."))
     }
 

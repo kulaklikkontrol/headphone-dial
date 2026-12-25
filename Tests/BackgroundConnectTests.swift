@@ -16,7 +16,8 @@ final class PagedDevice: IOBluetoothDevice {
         if let target = target as? NSObject { targets.append(target) }
         return kIOReturnSuccess
     }
-    override func closeConnection() -> IOReturn { closes += 1; linked = false; return kIOReturnSuccess }
+    /// macOS only takes the request; the headphones go later (`drop`), or stay.
+    override func closeConnection() -> IOReturn { closes += 1; return kIOReturnSuccess }
     override var name: String! { "WH-1000XM5" }
     /// Every device has its own: a page that a test leaves without an answer belongs to that test only.
     nonisolated(unsafe) private static var made = 0
@@ -33,7 +34,20 @@ final class PagedDevice: IOBluetoothDevice {
         return kIOReturnSuccess
     }
     override func performSDPQuery(_ target: Any!) -> IOReturn { serviceQueries += 1; return kIOReturnSuccess }
-    override func register(forDisconnectNotification observer: Any!, selector: Selector!) -> IOBluetoothUserNotification! { nil }
+    private var disconnectObserver: (target: NSObject, selector: Selector)?
+    override func register(forDisconnectNotification observer: Any!, selector: Selector!) -> IOBluetoothUserNotification! {
+        disconnectObserver = (observer as? NSObject).map { ($0, selector) }
+        return nil
+    }
+
+    /// The headphones are gone, and macOS says so.
+    @MainActor func drop() async {
+        linked = false
+        guard let (target, selector) = disconnectObserver else { return }
+        typealias Call = @convention(c) (AnyObject, Selector, AnyObject?, AnyObject) -> Void
+        unsafeBitCast(target.method(for: selector), to: Call.self)(target, selector, nil, self)
+        await withCheckedContinuation { done in DispatchQueue.main.async { done.resume() } }
+    }
 
     /// macOS reports how a page ended (the last one unless told otherwise).
     @MainActor func answer(_ status: IOReturn, page: Int? = nil) async {
@@ -171,11 +185,101 @@ final class BackgroundConnectTests: XCTestCase {
         hp.connect(device)                                      // "Connect to WH-1000XM5"
         XCTAssertEqual(device.closes, 1)
         XCTAssertEqual(hp.state, .connecting)
+        XCTAssertEqual(device.channelRequests, 2, "1.8 (44) asked again before the headphones were gone")
+        XCTAssertEqual(device.targets.count, 0)
+        clock.advance(0.6)
+        await device.drop()
+        XCTAssertEqual(hp.state, .connecting, "this end was wanted")
+        clock.advance(RFCOMMLink.pageGap)
+        XCTAssertEqual(device.targets.count, 1, "one press is enough")
         device.linked = true
         await device.answer(kIOReturnSuccess)
         clock.advance(LinkSettling.time)
         XCTAssertEqual(device.channelRequests, 3)
+        XCTAssertEqual(device.closes, 1)
         XCTAssertFalse(hp.link.needsNewConnection(to: device), "this is the new connection")
+    }
+
+    /// Headphones that macOS refuses to reach until they disconnect.
+    private func loseARequest() {
+        device.linked = true
+        device.control = ControlRecord()
+        hp.connectSony(device)
+        clock.advance(8)
+        XCTAssertTrue(hp.link.needsNewConnection(to: device))
+        XCTAssertEqual(device.channelRequests, 1)
+    }
+
+    /// Seen on 25 December 2026: the first request ended the sound but not the connection.
+    func testHeadphonesThatStayConnectedAreDisconnectedOnceMore() async {
+        loseARequest()
+        hp.connect(device)
+        clock.advance(RFCOMMLink.disconnectTime)
+        XCTAssertEqual(device.closes, 2)
+        await device.drop()
+        clock.advance(RFCOMMLink.pageGap)
+        XCTAssertEqual(device.targets.count, 1)
+        XCTAssertEqual(device.channelRequests, 1)
+        XCTAssertEqual(hp.state, .connecting)
+    }
+
+    func testHeadphonesThatNeverDisconnectEndTheAttemptWithAReason() {
+        loseARequest()
+        hp.connect(device)
+        clock.advance(RFCOMMLink.disconnectTime)
+        clock.advance(RFCOMMLink.disconnectTime)
+        XCTAssertEqual(device.closes, 2)
+        XCTAssertEqual(device.targets.count, 0)
+        XCTAssertEqual(device.channelRequests, 1)
+        XCTAssertEqual(hp.state, .disconnected("Kulaklık kontrol kanalı yanıt vermedi."))
+        XCTAssertFalse(hp.link.isPaging)
+        XCTAssertTrue(hp.link.needsNewConnection(to: device), "the next press tries it again")
+    }
+
+    func testAnEndWithoutANotificationIsNoticedToo() {
+        loseARequest()
+        hp.connect(device)
+        device.linked = false
+        clock.advance(RFCOMMLink.disconnectTime)
+        XCTAssertEqual(device.closes, 1)
+        clock.advance(RFCOMMLink.pageGap)
+        XCTAssertEqual(device.targets.count, 1)
+    }
+
+    func testHeadphonesThatComeBackByThemselvesAreNotPaged() async {
+        loseARequest()
+        hp.connect(device)
+        await device.drop()
+        device.linked = true
+        clock.advance(RFCOMMLink.pageGap)
+        XCTAssertEqual(device.targets.count, 0)
+        XCTAssertTrue(hp.link.isSettling)
+        clock.advance(LinkSettling.time)
+        XCTAssertEqual(device.channelRequests, 2)
+    }
+
+    func testTheRenewedConnectionGetsTheWholePageTime() async {
+        loseARequest()
+        hp.connect(device)
+        clock.advance(RFCOMMLink.disconnectTime)
+        clock.advance(RFCOMMLink.disconnectTime - 0.1)
+        await device.drop()
+        clock.advance(RFCOMMLink.pageGap)
+        clock.advance(HeadphoneController.pageTimeout - 1)
+        XCTAssertEqual(hp.state, .connecting)
+        clock.advance(2)
+        XCTAssertEqual(hp.state, .disconnected(notFound))
+    }
+
+    func testCancelWhileTheOldConnectionEndsOpensNoNewOne() async {
+        loseARequest()
+        hp.connect(device)
+        hp.disconnect()
+        await device.drop()
+        clock.advance(60)
+        XCTAssertEqual(device.targets.count, 0)
+        XCTAssertEqual(device.closes, 1)
+        XCTAssertEqual(hp.state, .disconnected("Bağlantı kesildi."))
     }
 
     func testARefusedRequestDoesNotRenewTheConnection() {

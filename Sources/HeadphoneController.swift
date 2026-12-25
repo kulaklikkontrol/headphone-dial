@@ -416,8 +416,7 @@ final class HeadphoneController: ObservableObject {
         sonyFailedHandshakes = 0
         // macOS no longer lets the app reach the settings of these headphones: only a new connection helps.
         // It interrupts the sound, so it happens when the user connects, not in the automatic repeats.
-        if state != .connecting, link.needsNewConnection(to: device) { _ = device.close() }
-        connectSony(device)
+        connectSony(device, renewing: state != .connecting && link.needsNewConnection(to: device))
     }
 
 
@@ -499,7 +498,7 @@ final class HeadphoneController: ObservableObject {
         use(SonyHeadsetAdapter(device: nil, identity: DeviceIdentity(name: "WH-1000XM5", address: "", isAudio: true), controller: self))
         deviceName = "WH-1000XM5 (Demo)"
         model = .wh1000xm5
-        firmware = "2.5.1"; battery = 72; charging = false; codec = .ldac
+        firmware = "2.5.1"; battery = 72; charging = false; codec = .aac
         noiseMode = .noiseCancelling; ambientLevel = 14; focusOnVoice = false; autoAmbient = nil
         eqPresets = EqualizerPreset.xm5Defaults; eqPreset = .manual; eqHasClearBass = true; eqRange = 10
         clearBass = 2; eqBands = [0, 1, 3, 2, -1]
@@ -1186,7 +1185,7 @@ extension HeadphoneController {
         AdapterRegistry.kind(for: device.identity) == .sony
     }
 
-    func connectSony(_ device: IOBluetoothDevice) {
+    func connectSony(_ device: IOBluetoothDevice, renewing: Bool = false) {
         guard Self.isSupported(device) else {
             if Self.isGenericAudio(device) { connect(device) }
             return
@@ -1201,8 +1200,12 @@ extension HeadphoneController {
         DiagnosticsLog.shared.remember(name: device.identity.name, address: device.identity.address)
         prepareSony(identity: device.identity, device: device)
         log(String(format: L("Sony bağlantısı açılıyor: %@"), device.displayName))
-        if !device.isConnected() { startSonyPageTimer() }
-        link.connect(to: device)
+        if renewing {
+            startSonyPageTimer(RFCOMMLink.renewalLimit + Self.pageTimeout)
+        } else if !device.isConnected() {
+            startSonyPageTimer()
+        }
+        link.connect(to: device, renewing: renewing)
     }
 
     func prepareSony(identity: DeviceIdentity, device: BluetoothDeviceHandle? = nil) {
@@ -1232,9 +1235,9 @@ extension HeadphoneController {
     static let pageTimeout: TimeInterval = 15
 
     /// While macOS looks for the headphones there is no handshake to wait for: its 8 s start once they answer.
-    private func startSonyPageTimer() {
+    private func startSonyPageTimer(_ limit: TimeInterval = HeadphoneController.pageTimeout) {
         cancelSonyHandshake?()
-        cancelSonyHandshake = sonyLane.startTimer(Self.pageTimeout) { [weak self] in
+        cancelSonyHandshake = sonyLane.startTimer(limit) { [weak self] in
             guard let self, self.state == .connecting else { return }
             self.cancelSonyHandshake = nil
             self.link.pageTimedOut()
