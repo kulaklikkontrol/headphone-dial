@@ -50,7 +50,7 @@ There is also a battery history, low battery alerts, light and dark appearance, 
 
 Only one model has been tested on real hardware by this project: the **Sony WH-1000XM5**. Everything else is experimental, and reports are very welcome.
 
-The last build we tried on it is 1.8 (44). The code here is 1.8 (45), which changes what "Connect" does when macOS refuses the control channel. So far only the automated tests have checked that change.
+The code here is 1.8 (46), and we tried that build on it: connecting, noise mode, equalizer and widgets work. One part has only been checked by automated tests. When macOS refuses the control channel, "Connect" now renews the Bluetooth connection, but macOS did not refuse it while we tried the build.
 
 | Headphones | Status | From your Mac |
 |---|---|---|

@@ -50,7 +50,7 @@ Ayrıca pil geçmişi, düşük pil uyarısı, açık ve koyu görünüm ve seki
 
 Bu projede gerçek cihazda test edilen tek model **Sony WH-1000XM5**. Diğer her şey deneysel; geri bildiriminiz çok işe yarar.
 
-Bu kulaklıkta en son 1.8 (44) denendi. Buradaki kod 1.8 (45): macOS kontrol kanalını reddettiğinde "Bağlan" düğmesinin yaptığı değişti. Bu değişikliği şimdilik yalnız otomatik testler sınadı.
+Buradaki kod 1.8 (46) ve bu sürüm o kulaklıkta denendi: bağlantı, gürültü modu, ekolayzer ve widget'lar çalışıyor. Bir kısmı şimdilik yalnız otomatik testler sınadı: macOS kontrol kanalını reddederse "Bağlan" düğmesi Bluetooth bağlantısını yeniliyor, ama denediğimiz sırada macOS kanalı reddetmedi.
 
 | Kulaklık | Durum | Mac'ten |
 |---|---|---|
