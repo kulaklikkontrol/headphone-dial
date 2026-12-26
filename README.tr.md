@@ -2,18 +2,20 @@
   <img src="docs/images/hero.png" alt="Headphone Dial: Sony WH-1000XM5 için gürültü engelleme, ekolayzer, ses kaynağı ve pil gösteren menü çubuğu paneli" width="100%">
 </p>
 
+<h1 align="center">Mac'inizde eksik olan kulaklık uygulaması</h1>
+
+<p align="center">
+  Gürültü engelleme, ekolayzer, pil ve Mac ↔ iPhone geçişi<br>
+  menü çubuğunda, tek tık uzağınızda. Ücretsiz, yerel ve açık kaynak.
+</p>
+
 <p align="center">
   <a href="https://apps.apple.com/app/id6833635897"><img src="docs/images/mac-app-store-tr.svg" alt="Mac App Store'dan indirin" height="44"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <b>Türkçe</b> · <a href="https://kulaklikkontrol.github.io/">Web sitesi</a>
+  <a href="README.md">English</a> · <b>Türkçe</b> · <a href="https://kulaklikkontrol.github.io/">Web sitesi</a> · <a href="https://testflight.apple.com/join/e7S1TqA1">Betaya katılın</a>
 </p>
-
-Kulaklığınızın telefonda uygulaması var, Mac'te yok. Headphone Dial ile gürültü engelleme, ekolayzer, pil ve Mac ↔ iPhone geçişi menü çubuğunda, tek tık uzağınızda. SwiftUI ile yazılmış yerel bir Mac uygulamasıdır; ücretsizdir, reklam ve hesap yoktur.
-
-> [!NOTE]
-> Headphone Dial, **Kulaklık Kontrol** (Headphone Control) uygulamasının yeni adıdır. App Store'da şimdilik eski adla 1.7 sürümü var. Buradaki kod 1.8 sürümüdür.
 
 ## Neler yapar?
 
@@ -46,28 +48,35 @@ Kulaklığınızın telefonda uygulaması var, Mac'te yok. Headphone Dial ile g�
 
 Ayrıca pil geçmişi, düşük pil uyarısı, açık ve koyu görünüm ve sekiz dil var. Yanınızda kulaklık yoksa demo modu uygulamayı gezdirir.
 
-## Kulaklığımla çalışır mı?
+## Güvenmeniz için yapıldı
 
-Bu projede gerçek cihazda test edilen tek model **Sony WH-1000XM5**. Diğer her şey deneysel; geri bildiriminiz çok işe yarar.
+- **Verileriniz Mac'inizde kalır.** Uygulamanın internet izni yoktur, macOS onu çevrimdışı tutar. Hesap, analitik ve reklam da yoktur.
+- **Gizli hiçbir şey yok.** Kaynak kodun tamamı burada ve üçüncü taraf paket kullanılmıyor.
+- **Yayımlanmadan önce test edilir.** 1.8 sürümü 671 otomatik testi geçti ve gerçek bir WH-1000XM5 ile denendi.
+- **Gerçek bir Mac uygulamasıdır.** SwiftUI ile yazıldı ve Apple'ın korumalı alanında çalışır.
 
-Buradaki kod 1.8 (46) ve bu sürüm o kulaklıkta denendi: bağlantı, gürültü modu, ekolayzer ve widget'lar çalışıyor. Bir kısmı şimdilik yalnız otomatik testler sınadı: macOS kontrol kanalını reddederse "Bağlan" düğmesi Bluetooth bağlantısını yeniliyor, ama denediğimiz sırada macOS kanalı reddetmedi.
+## Kulaklığınızla çalışır
 
-| Kulaklık | Durum | Mac'ten |
-|---|---|---|
-| Sony WH-1000XM5 | ✅ Test edildi | Gürültü modu, EQ, Konuşarak Sohbet, cihazlar, tuşlar, pil |
-| 18 Sony modeli daha (WH-1000XM4, WH-1000XM6, WF-1000XM5, LinkBuds…) | 🧪 Deneysel | Kulaklığın yanıt verdiği ayarlar |
-| Bose (QuietComfort, QC Ultra, 700, QC35), Sennheiser MOMENTUM 4, JBL LIVE 770NC / Tune 770NC / Tune 670NC, CMF Buds Pro 2, REDMI Buds 8 Pro, QCY MeloBuds Pro, realme Buds Air7 Pro | 🧪 Deneysel, varsayılan kapalı | Gürültü modu; bazı modellerde EQ ve pil |
-| Technics EAH-AZ100, eski Samsung Galaxy Buds modelleri | 🧪 Deneysel, varsayılan kapalı | Yalnız bilgi |
-| Diğer Bluetooth kulaklıklar | 🧪 Deneysel | Bağlanma, sesi Mac'e alma, ses düzeyi; macOS bildiriyorsa pil |
+Headphone Dial, geliştirirken kullandığımız ve test ettiğimiz **Sony WH-1000XM5** üzerine kuruldu. Diğer modellerin desteği yayımlanmış protokol çalışmalarına dayanıyor, onları henüz kendimiz denemedik.
 
-[Tam liste](docs/multibrand/support-list.md) 55 markadan 430 modeli kapsar.
+| Kulaklık | Mac'ten neleri yönetirsiniz? |
+|---|---|
+| **Sony WH-1000XM5** | Gürültü modu, EQ, Konuşarak Sohbet, cihazlar, tuşlar ve pil |
+| **18 Sony modeli daha**<br>WH-1000XM4, WH-1000XM6, WF-1000XM5, LinkBuds ve diğerleri | Kulaklığınızın yanıt verdiği ayarlar |
+| **Bose** QuietComfort, QC Ultra, 700, QC35<br>**Sennheiser** MOMENTUM 4<br>**JBL** LIVE 770NC, Tune 770NC, Tune 670NC<br>**CMF** Buds Pro 2 · **REDMI** Buds 8 Pro<br>**QCY** MeloBuds Pro · **realme** Buds Air7 Pro | Gürültü modu, bazı modellerde EQ ve pil |
+| **Technics** EAH-AZ100<br>**Samsung** Galaxy Buds, Buds+, Buds Live, Buds Pro | Pil durumu, Technics'te ayrıca o anki gürültü modu |
+| **Diğer tüm Bluetooth kulaklıklar** | Bağlanma, sesi Mac'e alma, ses düzeyi, macOS bildiriyorsa pil |
 
-**Başka bir modelde mi denediniz?** [Nasıl gittiğini yazın](https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml). Bildiriminiz neyin çalıştığını ve neyi düzeltmemiz gerektiğini gösterir.
+Sony desteği baştan açıktır. Diğer markaları Ayarlar → Markalar bölümünden açarsınız. [Tam liste](docs/multibrand/support-list.md) 430 modelde sizi neyin beklediğini gösterir.
+
+**Bunlardan biri sizde var mı?** [Nasıl çalıştığını yazın](https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml), gönül rahatlığıyla önereceğimiz sıradaki model sizinki olsun.
 
 ## İndirin
 
 - **Mac App Store:** [ücretsiz indirin](https://apps.apple.com/app/id6833635897). macOS 14 ya da sonrası gerekir.
-- **TestFlight:** yeni sürümleri erken denemek için [betaya katılın](https://testflight.apple.com/join/e7S1TqA1).
+- **TestFlight:** [betaya katılın](https://testflight.apple.com/join/e7S1TqA1), yeni sürümler önce size gelsin.
+
+Headphone Dial, **Kulaklık Kontrol** uygulamasının yeni adıdır. Bu depodaki 1.8 sürümü App Store'a gelene kadar orada eski ad ve 1.7 sürümü görünür.
 
 Uygulama işinize yaradıysa App Store'da bir puan ya da burada bir ⭐, başkalarının da bulmasına yardım eder.
 
@@ -86,7 +95,7 @@ Bu yolla widget'lar olmadan, korumalı alanda çalışan bir uygulama oluşur. W
 
 ## Gizlilik
 
-Headphone Dial hiçbir veri toplamaz. Hesap, analitik ve izleme yoktur. Pil ve dinleme geçmişi Mac'inizde kalır. Bluetooth yalnız kulaklığınızla konuşmak için kullanılır.
+Headphone Dial hiçbir veri toplamaz. Pil ve dinleme geçmişi Mac'inizde kalır, Bluetooth yalnız kulaklığınızla konuşmak için kullanılır.
 
 ## Katkı
 

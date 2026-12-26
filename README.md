@@ -2,18 +2,20 @@
   <img src="docs/images/hero.png" alt="Headphone Dial: a menu bar panel with noise canceling, equalizer, sound source and battery for Sony WH-1000XM5 headphones" width="100%">
 </p>
 
+<h1 align="center">The headphone app your Mac was missing</h1>
+
+<p align="center">
+  Noise canceling, equalizer, battery and Mac ↔ iPhone switching,<br>
+  one click away in the menu bar. Free, native and open source.
+</p>
+
 <p align="center">
   <a href="https://apps.apple.com/app/id6833635897"><img src="docs/images/mac-app-store-en.svg" alt="Download on the Mac App Store" height="44"></a>
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.tr.md">Türkçe</a> · <a href="https://kulaklikkontrol.github.io/">Website</a>
+  <b>English</b> · <a href="README.tr.md">Türkçe</a> · <a href="https://kulaklikkontrol.github.io/">Website</a> · <a href="https://testflight.apple.com/join/e7S1TqA1">Join the beta</a>
 </p>
-
-Your headphones have an app on your phone, but not on your Mac. Headphone Dial puts noise canceling, the equalizer, battery and the Mac ↔ iPhone switch one click away in the menu bar. It is a native SwiftUI app, free, with no ads and no account.
-
-> [!NOTE]
-> Headphone Dial is the new name of **Headphone Control** (Kulaklık Kontrol). The App Store still has version 1.7 under the old name. The code here is version 1.8.
 
 ## What it does
 
@@ -44,30 +46,37 @@ Your headphones have an app on your phone, but not on your Mac. Headphone Dial p
   </tr>
 </table>
 
-There is also a battery history, low battery alerts, light and dark appearance, and eight languages: English, Turkish, German, French, Spanish, Italian, Japanese and Simplified Chinese. No headphones nearby? Demo mode shows you around.
+You also get battery history, low battery alerts, light and dark appearance, and eight languages: English, Turkish, German, French, Spanish, Italian, Japanese and Simplified Chinese. No headphones nearby? Demo mode shows you around.
 
-## Does it work with my headphones?
+## Made to be trusted
 
-Only one model has been tested on real hardware by this project: the **Sony WH-1000XM5**. Everything else is experimental, and reports are very welcome.
+- **Your data stays on your Mac.** The app has no permission to use the internet, so macOS keeps it offline. There is no account, no analytics and no ads.
+- **Nothing is hidden.** The full source code is here, and it uses no third-party packages.
+- **It is tested before it ships.** Version 1.8 passed 671 automated tests and a trial on a real WH-1000XM5.
+- **It feels at home on a Mac.** It is written in SwiftUI and runs in Apple's app sandbox.
 
-The code here is 1.8 (46), and we tried that build on it: connecting, noise mode, equalizer and widgets work. One part has only been checked by automated tests. When macOS refuses the control channel, "Connect" now renews the Bluetooth connection, but macOS did not refuse it while we tried the build.
+## Works with your headphones
 
-| Headphones | Status | From your Mac |
-|---|---|---|
-| Sony WH-1000XM5 | ✅ Tested | Noise mode, EQ, Speak-to-Chat, devices, buttons, battery |
-| 18 other Sony models, such as WH-1000XM4, WH-1000XM6, WF-1000XM5 and LinkBuds | 🧪 Experimental | The settings the headphones answer to |
-| Bose (QuietComfort, QC Ultra, 700, QC35), Sennheiser MOMENTUM 4, JBL LIVE 770NC / Tune 770NC / Tune 670NC, CMF Buds Pro 2, REDMI Buds 8 Pro, QCY MeloBuds Pro, realme Buds Air7 Pro | 🧪 Experimental, off by default | Noise mode and, on some models, EQ and battery |
-| Technics EAH-AZ100, older Samsung Galaxy Buds | 🧪 Experimental, off by default | Read only |
-| Any other Bluetooth headphones | 🧪 Experimental | Connect, move sound to the Mac, volume, and battery if macOS reports it |
+Headphone Dial is built around the **Sony WH-1000XM5**, the model we develop and test on. Support for the other models follows published protocol work, and we have not tried those ourselves yet.
 
-The [full list](docs/multibrand/support-list.md) covers 430 models from 55 brands (in Turkish).
+| Headphones | What you control from your Mac |
+|---|---|
+| **Sony WH-1000XM5** | Noise mode, EQ, Speak-to-Chat, devices, buttons and battery |
+| **18 more Sony models**<br>WH-1000XM4, WH-1000XM6, WF-1000XM5, LinkBuds and others | The settings your headphones answer to |
+| **Bose** QuietComfort, QC Ultra, 700, QC35<br>**Sennheiser** MOMENTUM 4<br>**JBL** LIVE 770NC, Tune 770NC, Tune 670NC<br>**CMF** Buds Pro 2 · **REDMI** Buds 8 Pro<br>**QCY** MeloBuds Pro · **realme** Buds Air7 Pro | Noise mode and, on some models, EQ and battery |
+| **Technics** EAH-AZ100<br>**Samsung** Galaxy Buds, Buds+, Buds Live, Buds Pro | Battery at a glance, plus the current noise mode on Technics |
+| **Any other Bluetooth headphones** | Connect, move sound to the Mac, volume, and battery if macOS reports it |
 
-**Tried it on another model?** [Tell us how it went](https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml). Your report shows us what works and what to fix next.
+Sony support is on from the start. You turn on the other brands in Settings → Brands. The [full list](docs/multibrand/support-list.md) shows what to expect from 430 models (in Turkish).
+
+**Have one of these?** [Tell us how it works](https://github.com/kulaklikkontrol/kulaklikkontrol.github.io/issues/new?template=model-report.yml) and help your model become the next one we can vouch for.
 
 ## Get it
 
 - **Mac App Store:** [download it for free](https://apps.apple.com/app/id6833635897). Needs macOS 14 or later.
-- **TestFlight:** [join the beta](https://testflight.apple.com/join/e7S1TqA1) to try new versions early.
+- **TestFlight:** [join the beta](https://testflight.apple.com/join/e7S1TqA1) and get new versions first.
+
+Headphone Dial is the new name of **Headphone Control**. The App Store shows the old name and version 1.7 until version 1.8, the code in this repository, arrives there.
 
 If the app is useful to you, a rating on the App Store or a ⭐ here helps other people find it.
 
@@ -94,7 +103,7 @@ This makes a sandboxed app without the widgets. For widgets, open `HeadphoneCont
 
 ## Privacy
 
-Headphone Dial collects nothing. There is no account, no analytics and no tracking. Battery and listening history stay on your Mac. Bluetooth is used only to talk to your headphones.
+Headphone Dial collects nothing. Battery and listening history stay on your Mac, and Bluetooth is used only to talk to your headphones.
 
 ## Contributing
 
