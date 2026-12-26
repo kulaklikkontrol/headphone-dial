@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6833635897"><img src="docs/images/mac-app-store-en.svg" alt="Download on the Mac App Store" height="44"></a>
+  <a href="https://apps.apple.com/app/id6833635897"><img src="docs/images/mac-app-store-en.svg" alt="Download on the Mac App Store" height="44"></a><br>
+  or <a href="https://github.com/kulaklikkontrol/headphone-dial/releases/latest/download/Headphone-Dial.dmg"><b>download the DMG</b></a>, no Apple account needed
 </p>
 
 <p align="center">
@@ -73,8 +74,11 @@ Sony support is on from the start. You turn on the other brands in Settings → 
 
 ## Get it
 
-- **Mac App Store:** [download it for free](https://apps.apple.com/app/id6833635897). Needs macOS 14 or later.
+- **Mac App Store:** [download it for free](https://apps.apple.com/app/id6833635897). Updates arrive by themselves.
+- **DMG:** [download Headphone-Dial.dmg](https://github.com/kulaklikkontrol/headphone-dial/releases/latest/download/Headphone-Dial.dmg), open it and drag the app to Applications. It is signed, notarized by Apple, and runs on Apple silicon and Intel. The app stays offline, so it can't look for updates: new versions are on the [releases page](https://github.com/kulaklikkontrol/headphone-dial/releases), and Watch → Custom → Releases sends you a note.
 - **TestFlight:** [join the beta](https://testflight.apple.com/join/e7S1TqA1) and get new versions first.
+
+All of them need macOS 14 or later, and you only need one.
 
 Headphone Dial is the new name of **Headphone Control**. The App Store shows the old name and version 1.7 until version 1.8, the code in this repository, arrives there.
 
@@ -99,7 +103,7 @@ This makes a sandboxed app without the widgets. For widgets, open `HeadphoneCont
 | `Widgets`, `Shared` | Desktop widgets, Control Center controls and the state they share with the app |
 | `Tests` | Unit tests. They use recorded and hand-written packets, so no headphones are needed |
 | `docs/protocols` | Protocol notes for each brand, with sources (in Turkish) |
-| `tools` | Scripts that build the model catalog and the translations |
+| `tools` | Scripts that build the model catalog, the translations and the DMG |
 
 ## Privacy
 

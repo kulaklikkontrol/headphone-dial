@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6833635897"><img src="docs/images/mac-app-store-tr.svg" alt="Mac App Store'dan indirin" height="44"></a>
+  <a href="https://apps.apple.com/app/id6833635897"><img src="docs/images/mac-app-store-tr.svg" alt="Mac App Store'dan indirin" height="44"></a><br>
+  ya da <a href="https://github.com/kulaklikkontrol/headphone-dial/releases/latest/download/Headphone-Dial.dmg"><b>DMG dosyasını indirin</b></a>, Apple hesabı gerekmez
 </p>
 
 <p align="center">
@@ -73,8 +74,11 @@ Sony desteği baştan açıktır. Diğer markaları Ayarlar → Markalar bölüm
 
 ## İndirin
 
-- **Mac App Store:** [ücretsiz indirin](https://apps.apple.com/app/id6833635897). macOS 14 ya da sonrası gerekir.
+- **Mac App Store:** [ücretsiz indirin](https://apps.apple.com/app/id6833635897). Güncellemeler kendiliğinden gelir.
+- **DMG:** [Headphone-Dial.dmg dosyasını indirin](https://github.com/kulaklikkontrol/headphone-dial/releases/latest/download/Headphone-Dial.dmg), açıp uygulamayı Applications klasörüne sürükleyin. İmzalıdır, Apple'ın güvenlik denetiminden geçmiştir, Apple çipli ve Intel Mac'lerde çalışır. Uygulama çevrimdışı kaldığı için güncellemeye bakamaz: yeni sürümler [sürümler sayfasında](https://github.com/kulaklikkontrol/headphone-dial/releases) çıkar, Watch → Custom → Releases seçerseniz GitHub size haber verir.
 - **TestFlight:** [betaya katılın](https://testflight.apple.com/join/e7S1TqA1), yeni sürümler önce size gelsin.
+
+Hepsi için macOS 14 ya da sonrası gerekir, birini kurmanız yeterlidir.
 
 Headphone Dial, **Kulaklık Kontrol** uygulamasının yeni adıdır. Bu depodaki 1.8 sürümü App Store'a gelene kadar orada eski ad ve 1.7 sürümü görünür.
 
