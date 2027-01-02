@@ -18,6 +18,14 @@
   <b>English</b> · <a href="README.tr.md">Türkçe</a> · <a href="https://kulaklikkontrol.github.io/">Website</a> · <a href="https://testflight.apple.com/join/e7S1TqA1">Join the beta</a>
 </p>
 
+<p align="center">
+  <img src="docs/images/before-after.gif" alt="Before and after: bringing the sound back to the Mac takes about 20 seconds in Bluetooth menus and one click in Headphone Dial. The left side is an illustration." width="800">
+</p>
+
+<p align="center">
+  ⭐ <b>If Headphone Dial is useful to you, please star this repo. It is how other Mac users find it.</b>
+</p>
+
 ## What it does
 
 <table>

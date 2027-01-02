@@ -18,6 +18,14 @@
   <a href="README.md">English</a> · <b>Türkçe</b> · <a href="https://kulaklikkontrol.github.io/">Web sitesi</a> · <a href="https://testflight.apple.com/join/e7S1TqA1">Betaya katılın</a>
 </p>
 
+<p align="center">
+  <img src="docs/images/before-after.gif" alt="Önce ve sonra: sesi Mac’e geri almak Bluetooth menülerinde yaklaşık 20 saniye, Headphone Dial’da tek tık. Sol taraf temsilidir." width="800">
+</p>
+
+<p align="center">
+  ⭐ <b>Headphone Dial işine yarıyorsa bu repoya yıldız ver. Diğer Mac kullanıcıları onu böyle buluyor.</b>
+</p>
+
 ## Neler yapar?
 
 <table>
