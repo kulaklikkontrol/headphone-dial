@@ -84,6 +84,7 @@ Sony support is on from the start. You turn on the other brands in Settings → 
 
 - **Mac App Store:** [download it for free](https://apps.apple.com/app/id6833635897). Updates arrive by themselves.
 - **DMG:** [download Headphone-Dial.dmg](https://github.com/kulaklikkontrol/headphone-dial/releases/latest/download/Headphone-Dial.dmg), open it and drag the app to Applications. It is signed, notarized by Apple, and runs on Apple silicon and Intel. The app stays offline, so it can't look for updates: new versions are on the [releases page](https://github.com/kulaklikkontrol/headphone-dial/releases), and Watch → Custom → Releases sends you a note.
+- **Homebrew:** `brew install --cask kulaklikkontrol/tap/headphone-dial` installs the same signed DMG.
 - **TestFlight:** [join the beta](https://testflight.apple.com/join/e7S1TqA1) and get new versions first.
 
 All of them need macOS 14 or later, and you only need one.

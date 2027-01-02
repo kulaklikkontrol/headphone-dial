@@ -84,6 +84,7 @@ Sony desteği baştan açıktır. Diğer markaları Ayarlar → Markalar bölüm
 
 - **Mac App Store:** [ücretsiz indirin](https://apps.apple.com/app/id6833635897). Güncellemeler kendiliğinden gelir.
 - **DMG:** [Headphone-Dial.dmg dosyasını indirin](https://github.com/kulaklikkontrol/headphone-dial/releases/latest/download/Headphone-Dial.dmg), açıp uygulamayı Applications klasörüne sürükleyin. İmzalıdır, Apple'ın güvenlik denetiminden geçmiştir, Apple çipli ve Intel Mac'lerde çalışır. Uygulama çevrimdışı kaldığı için güncellemeye bakamaz: yeni sürümler [sürümler sayfasında](https://github.com/kulaklikkontrol/headphone-dial/releases) çıkar, Watch → Custom → Releases seçerseniz GitHub size haber verir.
+- **Homebrew:** `brew install --cask kulaklikkontrol/tap/headphone-dial` aynı imzalı DMG'yi kurar.
 - **TestFlight:** [betaya katılın](https://testflight.apple.com/join/e7S1TqA1), yeni sürümler önce size gelsin.
 
 Hepsi için macOS 14 ya da sonrası gerekir, birini kurmanız yeterlidir.
